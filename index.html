@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Play Hockey for Android tablets</title>
+<meta name="description" content="5-on-5 arcade ice hockey for Android and Amazon Fire tablets. Free download, no ads, no sign-in.">
+<meta property="og:title" content="Power Play Hockey">
+<meta property="og:description" content="5-on-5 arcade ice hockey for Android and Amazon Fire tablets. Free download.">
+<meta property="og:image" content="https://alexcch-byte.github.io/power-play-hockey/img/gameplay.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='40' rx='26' ry='12' fill='%23111'/%3E%3Crect x='6' y='26' width='52' height='14' fill='%23111'/%3E%3Cellipse cx='32' cy='26' rx='26' ry='12' fill='%23333'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0b1526; --panel: #13243d; --panel-2: #1a3152; --text: #eef3fb; --muted: #a9b8cf;
+    --yellow: #f7e03c; --yellow-dark: #c9b41f; --blue: #3b82f6; --red: #e23b3b;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: #8ec5ff; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header {
+    background: radial-gradient(ellipse at 70% -20%, #243f69 0%, var(--bg) 60%);
+    padding: 44px 0 28px;
+  }
+  .logo { margin: 0; line-height: 1; }
+  .logo .pp {
+    display: block; font-size: clamp(42px, 9vw, 72px); font-weight: 900; font-style: italic;
+    letter-spacing: 1px; color: #fff;
+  }
+  .logo .hk {
+    display: inline-block; margin-top: 8px; padding: 4px 16px; background: var(--yellow); color: #111;
+    font-size: clamp(22px, 4.5vw, 34px); font-weight: 900; font-style: italic; letter-spacing: 6px;
+  }
+  .tagline { font-size: 20px; color: var(--muted); margin: 18px 0 26px; }
+  .download {
+    display: inline-flex; align-items: center; gap: 12px; padding: 16px 28px;
+    background: linear-gradient(#fbe94f, var(--yellow)); color: #111; text-decoration: none;
+    font-size: 21px; font-weight: 800; font-style: italic; letter-spacing: .5px;
+    border-radius: 12px; box-shadow: 0 5px 0 var(--yellow-dark), 0 10px 24px rgba(0,0,0,.35);
+  }
+  .download:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--yellow-dark); }
+  .download svg { width: 26px; height: 26px; }
+  .meta { margin: 14px 0 0; color: var(--muted); font-size: 15px; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 30px 0 8px; }
+  .shots img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #2a4468; }
+  @media (max-width: 700px) { .shots { grid-template-columns: 1fr; } }
+  section { margin: 34px 0; }
+  h2 { font-size: 24px; font-style: italic; margin: 0 0 14px; }
+  .card { background: var(--panel); border-radius: 14px; padding: 20px 24px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 700px) { .cols { grid-template-columns: 1fr; } }
+  .card h3 { margin: 0 0 10px; font-size: 19px; }
+  ol, ul { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .features { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
+  @media (max-width: 700px) { .features { grid-template-columns: 1fr; } }
+  .features li { padding-left: 26px; position: relative; margin: 0; }
+  .features li::before {
+    content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 9px;
+    background: #111; border-radius: 50%; box-shadow: 0 -3px 0 #3d3d3d;
+  }
+  .note { color: var(--muted); font-size: 15px; margin-top: 12px; }
+  kbd {
+    font: inherit; font-weight: 600; background: var(--panel-2); border-radius: 5px; padding: 1px 6px;
+    white-space: nowrap;
+  }
+  footer { color: var(--muted); font-size: 14px; padding: 26px 0 40px; border-top: 1px solid #1f3352; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1 class="logo"><span class="pp">POWER PLAY</span><span class="hk">HOCKEY</span></h1>
+    <p class="tagline">5-on-5 arcade ice hockey for Android and Amazon Fire tablets. No ads, no sign-in.</p>
+    <a class="download" id="download"
+       href="https://github.com/alexcch-byte/power-play-hockey/releases/latest/download/PowerPlayHockey.apk">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
+      Download for Android
+    </a>
+    <p class="meta" id="meta">Android 8.0 or newer &middot; about 17 MB</p>
+    <div class="shots">
+      <img src="img/gameplay.jpg" width="1280" height="800" alt="A game in progress: two teams of skaters on a rink, with the joystick and Pass, Shoot and Hit buttons">
+      <img src="img/menu.jpg" width="1280" height="733" alt="Main menu: Play Now, Tournament Playoffs, Shootout Showdown, Multiplayer, Customise Team, How to Play">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>What's in it</h2>
+    <div class="card">
+      <ul class="features">
+        <li>Play against the computer at Rookie, Pro or All-Star level</li>
+        <li>Tournaments, playoffs and jamborees</li>
+        <li>Shootout Showdown</li>
+        <li>Two-tablet multiplayer over WiFi or Bluetooth</li>
+        <li>Customise your team's colours and crest</li>
+        <li>Long view or side view of the rink</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to install</h2>
+    <p>The game isn't in the Amazon Appstore or Google Play, so you install it from this page.
+       Open this page <strong>on the tablet</strong>.</p>
+    <div class="cols">
+      <div class="card">
+        <h3>Amazon Fire tablet</h3>
+        <ol>
+          <li>In the <strong>Silk Browser</strong>, tap <strong>Download for Android</strong>. If Silk asks, confirm the download.</li>
+          <li>Open the downloaded file: tap <kbd>Open</kbd> when the download finishes, or find <strong>PowerPlayHockey.apk</strong> in the <strong>Files</strong> app under Downloads.</li>
+          <li>If the tablet says it can't install unknown apps from this source, tap <kbd>Settings</kbd>, turn on <strong>Allow from this source</strong>, then go back.</li>
+          <li>Tap <kbd>Install</kbd>, then <kbd>Open</kbd>.</li>
+        </ol>
+        <p class="note">Needs Fire OS 7 or newer (most Fire tablets from 2019 on). You can turn
+           &ldquo;Allow from this source&rdquo; off again afterwards.</p>
+      </div>
+      <div class="card">
+        <h3>Other Android tablets</h3>
+        <ol>
+          <li>In <strong>Chrome</strong>, tap <strong>Download for Android</strong>. If Chrome warns about the file type, tap <kbd>Download anyway</kbd>.</li>
+          <li>Tap <kbd>Open</kbd> when the download finishes (or open it from <strong>Downloads</strong>).</li>
+          <li>If asked, allow Chrome to <strong>install unknown apps</strong>, then go back.</li>
+          <li>Tap <kbd>Install</kbd>. If Play Protect warns about an app from an unknown developer, tap <kbd>More details</kbd> &rarr; <kbd>Install anyway</kbd>.</li>
+        </ol>
+        <p class="note">Needs Android 8.0 or newer. Made for tablets; it plays in landscape.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Updating and multiplayer</h2>
+    <div class="card">
+      <ul>
+        <li><strong>New version:</strong> come back here, download it again and tap <kbd>Install</kbd>. It installs over the old one and keeps your settings.</li>
+        <li><strong>Two-player games:</strong> both tablets need the game. Connect them to the same WiFi (or pair them over Bluetooth), pick <strong>Multiplayer</strong>, host on one tablet and join from the other.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Power Play Hockey is a fan-made game. It is not affiliated with or endorsed by the NHL, its
+    teams, Tim Hortons, or any hockey club or association.
+  </div>
+</footer>
+
+<script>
+  // Fill in the date and size of the newest release. The static text stays if this fails.
+  fetch("https://api.github.com/repos/alexcch-byte/power-play-hockey/releases/latest")
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    .then(function (rel) {
+      var apk = (rel.assets || []).filter(function (a) { return /\.apk$/i.test(a.name); })[0];
+      if (!apk) return;
+      var date = new Date(rel.published_at).toLocaleDateString(undefined,
+        { year: "numeric", month: "long", day: "numeric" });
+      var mb = Math.round(apk.size / 1048576);
+      document.getElementById("meta").textContent =
+        "Updated " + date + " · " + mb + " MB · Android 8.0 or newer";
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>
