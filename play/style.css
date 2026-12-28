@@ -4,7 +4,7 @@
   --cond: "sans-serif-condensed", "Roboto Condensed", "HelveticaNeue-CondensedBold", "Avenir Next Condensed", "Arial Narrow", "Bahnschrift SemiCondensed", Arial, sans-serif;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--text); overscroll-behavior: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #010306; color: var(--text); overscroll-behavior: none; }
 body { position: fixed; top: 0; left: 0; right: 0; bottom: 0; font: 17px/1.4 Roboto, "Helvetica Neue", Arial, sans-serif;
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-text-size-adjust: 100%; }
 [hidden] { display: none !important; }
@@ -12,7 +12,9 @@ button, select, input { font: inherit; color: inherit; }
 button { cursor: pointer; border: 0; touch-action: manipulation; }
 button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #7DD3FC; outline-offset: 2px; }
 
-#backdrop { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+/* The photo is as tall as the screen and sits on the right; on wide screens its left edge fades into the dark. */
+#backdrop { position: absolute; top: 0; right: 0; height: 100%; opacity: 0; transition: opacity .25s; }
+#backdrop.on { opacity: 1; }
 #ui { position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow-y: auto; -webkit-overflow-scrolling: touch;
   padding: max(14px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left)); }
 #ui.inside { background: rgba(10, 22, 34, .9); }
@@ -45,18 +47,35 @@ select { flex: 1; min-width: 0; height: 48px; margin: 0 6px; padding: 0 10px; bo
 .slider input { flex: 1; min-width: 0; height: 32px; accent-color: var(--yellow); }
 .grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-gap: 12px; }
 
-/* ---- menu */
-.menu { min-height: 100%; display: flex; align-items: center; justify-content: space-between; max-width: 1240px; margin: 0 auto; }
-.menu .title { flex: 1; padding-right: 24px; align-self: flex-start; padding-top: 1.5vh; }
-.menu h1 { margin: 0; font: italic 700 clamp(46px, 8.4vw, 104px)/.95 var(--cond); letter-spacing: -.01em; text-shadow: 0 4px 14px rgba(0, 0, 0, .6); }
-.menu h1 b { display: inline-block; margin-top: 6px; padding: 2px 18px 4px; background: var(--yellow); color: var(--ink); font-size: .52em; letter-spacing: .14em; transform: skewX(-8deg); text-shadow: none; }
-.menu p { margin: 12px 0 0; font-size: 19px; text-shadow: 0 1px 3px #000, 0 2px 8px #000; }
-.menu .club { display: flex; align-items: center; color: var(--yellow); font-weight: 700; }
-.menu .club canvas { width: 52px; height: 52px; margin-right: 10px; }
-.menu nav { width: 330px; flex: none; display: grid; grid-gap: 10px; }
-.menu nav .btn { font-size: 23px; min-height: 54px; text-align: left; background: rgba(19, 42, 64, .92); border-left: 6px solid var(--red); }
-.menu nav .btn.yellow { background: var(--yellow); min-height: 66px; font-size: 29px; border-left-color: var(--ink); }
-.menu .tip { font-size: 15px; max-width: 300px; }
+/* ---- home screen: laid out like a game cover (the app's activity_main.xml) */
+.home { --gold: #F5D130; --bar: #0A131D; --pad: 16px; --top: 10px; --barh: 60px; --gap: 14px;
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; font-family: var(--cond); font-weight: 700; line-height: 1.1; }
+.home button { font-weight: 700; color: var(--text); background: var(--bar); }
+.home button:active { filter: brightness(1.3); }
+.home b, .home small { font-weight: 700; white-space: nowrap; }
+.home svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.home .left { position: absolute; top: max(var(--top), env(safe-area-inset-top)); left: max(var(--pad), env(safe-area-inset-left)); width: 270px;
+  bottom: calc(var(--barh) + var(--gap) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: flex-start; }
+.home h1 { margin: 0 0 auto; font-weight: 700; color: #fff; white-space: nowrap; }
+.home h1 span { display: block; width: max-content; line-height: .84; }
+.home h1 span:last-child { font-size: .68em; line-height: .96; }
+.home .tip { margin: 8px 0; font: 15px/1.3 Roboto, "Helvetica Neue", Arial, sans-serif; text-shadow: 0 1px 3px #000; }
+.home .go { width: 100%; height: 74px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 18px; text-align: left; background: var(--gold); color: var(--ink); }
+.home .go b { display: block; font-size: 36px; line-height: 1; text-transform: uppercase; }
+.home .go small { font-size: 14px; }
+.home .go svg { width: 34px; height: 34px; }
+.home .corner { position: absolute; top: max(var(--top), env(safe-area-inset-top)); right: max(var(--pad), env(safe-area-inset-right)); display: flex; flex-direction: column; align-items: flex-end; }
+.home .corner button { height: 42px; min-width: 42px; padding: 0 9px; display: flex; align-items: center; }
+.home .corner div { display: flex; margin-top: 8px; }
+.home .corner div button + button { margin-left: 8px; }
+.home .club canvas { width: 32px; height: 32px; margin-right: 8px; flex: none; }
+.home .club span { max-width: 130px; text-align: left; }
+.home .club small, .home .club b { display: block; font-size: 12px; overflow: hidden; text-overflow: ellipsis; }
+.home .club b { font-size: 16px; }
+.home nav { position: absolute; left: 0; right: 0; bottom: 0; display: flex; background: var(--bar);
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.home nav button { flex: 1 1 0; min-width: 0; height: var(--barh); padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 15px; }
+.home nav svg { color: var(--gold); margin-bottom: 3px; }
 
 /* ---- tournament */
 .events { display: grid; grid-gap: 8px; }
@@ -125,18 +144,41 @@ select { flex: 1; min-width: 0; height: 48px; margin: 0 6px; padding: 0 10px; bo
 #turn { z-index: 9; background: var(--bg); text-align: center; font: italic 700 26px var(--cond); }
 
 @media (max-height: 560px) {
-  .menu nav { grid-gap: 6px; }
-  .menu nav .btn { min-height: 42px; font-size: 19px; padding: 4px 16px; }
-  .menu nav .btn.yellow { min-height: 50px; font-size: 24px; }
   .school .say { font-size: 17px; min-height: 48px; }
   .school aside { width: 210px; }
 }
 @media (max-width: 760px) {
-  .menu { flex-direction: column; justify-content: center; }
-  .menu .title { flex: none; align-self: auto; padding: 0; margin-bottom: 22px; text-align: center; }
-  .menu .club { justify-content: center; }
-  .menu nav { width: min(420px, 100%); }
   .grid2, .help { grid-template-columns: minmax(0, 1fr); }
   .help canvas { height: 60vw; }
   .choices.wrap { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---- home screen sizes */
+@media (min-aspect-ratio: 8/5) { #backdrop { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%); mask-image: linear-gradient(to right, transparent, #000 12%); } }
+/* Wide phones: the top right corner is the player's helmet, so the club goes left of the player. */
+@media (min-aspect-ratio: 2/1) { .home .corner { right: 91vh; } }
+@media (min-height: 480px) {
+  .home { --pad: 30px; --top: 20px; --barh: 82px; --gap: 34px; }
+  .home .left { width: clamp(270px, 29vw, 400px); }
+  .home .go { height: 100px; }
+  .home .go b { font-size: 46px; }
+  .home .go small { font-size: 15px; }
+  .home .corner button { height: 46px; min-width: 46px; padding: 0 11px; }
+  .home .club canvas { width: 36px; height: 36px; }
+  .home .club small { font-size: 13px; }
+  .home .club b { font-size: 18px; }
+  .home nav button { font-size: 20px; }
+  .home nav svg { width: 28px; height: 28px; }
+}
+/* Held upright: title across the top, the player under it, everything to tap at the bottom. */
+@media (max-aspect-ratio: 5/6) {
+  #backdrop { top: 16%; right: auto; left: 50%; height: 84%; transform: translateX(-69%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 12%); mask-image: linear-gradient(to bottom, transparent, #000 12%); }
+  .home { --pad: 16px; --gap: 16px; }
+  .home .left { width: auto; right: var(--pad); }
+  .home h1 span:first-child { display: inline-block; margin-right: .2em; }
+  .home h1 span:nth-child(2) { display: inline-block; }
+  .home .corner { top: auto; right: var(--pad); left: var(--pad); bottom: calc(var(--barh) + var(--gap) + 112px + env(safe-area-inset-bottom)); flex-direction: row; justify-content: space-between; }
+  .home .corner div { margin: 0; }
+  .home nav button { font-size: clamp(13px, 2.4vw, 20px); }
 }

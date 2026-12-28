@@ -92,19 +92,36 @@
 
   // ------------------------------------------------------------ main menu
 
-  var backdrop = H.backdrop($('backdrop'));
+  function drawCover() { window.Cover.draw($('backdrop'), H.favourite()); }
+
+  // The app's home icons (res/drawable/ic_home_*.xml).
+  var ICONS = {
+    tournament: 'M3 5h6v5h6M3 19h6v-5h6M15 12h6M15 10v4',
+    shootout: 'M3.5 12a8.5 8.5 0 1 0 17 0a8.5 8.5 0 1 0-17 0M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0M12 1.5v5M12 17.5v5M1.5 12h5M17.5 12h5',
+    school: 'M2.5 4h19v13h-19zM6 8l3 3M9 8l-3 3M12 12c2-4 4-3 6-4M8 21l2-4M16 21l-2-4',
+    customise: 'M8 3L2 6.5l2 6 3-1.2V21h10v-9.7l3 1.2 2-6L16 3c-1 2-7 2-8 0zM7 17h10',
+    help: 'M2.5 12a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0-19 0M9 9.5c0-4 6-4 6-.5 0 2.5-3 2.5-3 5M12 17.5v.5',
+    sound: 'M3 9v6h4l5 4V5L7 9zM16 8.5c2 2 2 5 0 7M19 5.5c4 4 4 9 0 13',
+    full: 'M9 3H3v6M15 3h6v6M9 21H3v-6M15 21h6v-6',
+    right: 'M9 4l8 8-8 8'
+  };
+  function icon(k) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + ICONS[k] + '"/></svg>'; }
 
   function menu() {
     var fav = H.team(H.favourite());
     var full = canFull() && !apple && !installed;
     show('menu',
-      '<div class="menu"><div class="title"><h1>' + S.menu_title_top + '<br><b>' + S.menu_hockey + '</b></h1><p>' + S.menu_tagline + '</p>' +
-      '<p class="club"><canvas></canvas><span>' + esc(S.menu_your_club.replace('%1$s', fav.name)) + '</span></p>' +
-      (apple && !installed ? '<p class="tip">For full screen: tap Share, then Add to Home Screen.</p>' : '') + '</div><nav>' +
-      [['play', S.menu_play_now], ['tournament', 'Tournament'], ['shootout', S.menu_shootout], ['school', S.menu_school], ['customise', S.menu_customise], ['help', S.menu_how_to_play]]
-        .concat(full ? [['full', 'Full Screen']] : []).map(function (b, i) { return '<button class="btn' + (i ? '' : ' yellow') + '" data-go="' + b[0] + '">' + b[1] + '</button>'; }).join('') +
+      '<div class="home"><div class="left"><h1 aria-label="Power Play Hockey"><span>POWER </span><span>PLAY</span><span>HOCKEY</span></h1>' +
+      (apple && !installed ? '<p class="tip">For full screen: tap Share, then Add to Home Screen.</p>' : '') +
+      '<button class="go" data-go="play"><span><b>Play Now</b><small>' + S.home_play_sub + '</small></span>' + icon('right') + '</button></div>' +
+      '<div class="corner"><button class="club" data-go="customise"><canvas></canvas><span>' + (fav.city ? '<small>' + esc(fav.city) + '</small>' : '') + '<b>' + esc(fav.nick) + '</b></span></button><div>' +
+      '<button data-go="sound" aria-label="' + S.home_sound + '">' + icon('sound') + '</button>' +
+      (full ? '<button data-go="full" aria-label="Full screen">' + icon('full') + '</button>' : '') + '</div></div><nav>' +
+      [['tournament', S.home_tournament], ['shootout', S.home_shootout], ['school', S.menu_school], ['customise', S.home_customise], ['help', S.home_how_to_play]]
+        .map(function (b) { return '<button data-go="' + b[0] + '">' + icon(b[0]) + '<span>' + b[1] + '</span></button>'; }).join('') +
       '</nav></div>');
     crest(ui.querySelector('.club canvas'), fav.i);
+    fitTitle();
     if (preloaded) H.menuMusic();
     on('[data-go]', function (b) {
       var go = b.getAttribute('data-go');
@@ -112,8 +129,27 @@
       else if (go === 'shootout') {
         var f = H.favourite();
         start({ mode: 'SHOOTOUT', home: f, away: H.shootoutRival(f), arena: H.settings().arena });
-      } else ({ play: setup, tournament: tournament, school: school, customise: customise, help: help })[go]();
+      } else ({ play: setup, tournament: tournament, school: school, customise: customise, help: help, sound: sound })[go]();
     });
+  }
+
+  // The title fills the space above Play Now. Tablets have different condensed fonts, so it is measured, not assumed.
+  function fitTitle() {
+    var h1 = ui.querySelector('.home h1');
+    if (!h1) return;
+    var left = h1.parentNode, room = left.clientHeight - 16;
+    all(left, '.tip, .go').forEach(function (e) { room -= e.offsetHeight; });
+    // held upright, the player's helmet starts a fifth of the way down
+    if (window.innerHeight * 5 >= window.innerWidth * 6) room = Math.min(room, window.innerHeight * 0.19 - h1.getBoundingClientRect().top);
+    h1.style.fontSize = '100px';
+    var size = Math.min(100 * left.clientWidth / h1.offsetWidth, 100 * room / h1.offsetHeight);
+    h1.style.fontSize = Math.max(24, Math.floor(size)) + 'px';
+  }
+
+  function sound() {
+    box('<h2>' + S.home_sound + '</h2>' + sliders() + btn('done', S.home_done, 'yellow'));
+    bindSliders(dialog);
+    $('done').onclick = function () { dialog.hidden = true; };
   }
 
   function canFull() { var d = document.documentElement; return !!(d.requestFullscreen || d.webkitRequestFullscreen); }
@@ -199,8 +235,7 @@
     closers.forEach(function (c) { c(); });
     closers = [];
     hush();
-    backdrop.close();
-    backdrop = null;
+    $('backdrop').style.visibility = 'hidden';
     ui.hidden = true;
     ui.innerHTML = '';
     screenName = 'match';
@@ -228,7 +263,7 @@
     play.hidden = true;
     rest();
     density();
-    backdrop = H.backdrop($('backdrop'));
+    $('backdrop').style.visibility = '';
     (then || menu)();
     H.menuMusic();
   }
@@ -293,7 +328,7 @@
     turn.hidden = !(portrait && (playing || screenName === 'school' || screenName === 'customise'));
     if (!turn.hidden) pauseGame();
   }
-  window.addEventListener('resize', function () { checkTurn(); if (playing) H.match.fit(); });
+  window.addEventListener('resize', function () { checkTurn(); fitTitle(); if (playing) H.match.fit(); });
 
   var lock = null;
   function stayAwake() {
@@ -506,7 +541,7 @@
     $('fav').onclick = function () { st = c.makeMine(); draw(); };
     $('stock').onclick = function () { st = c.stock(); draw(); };
     $('back').onclick = home;
-    $('ok').onclick = function () { c.confirm(); backdrop.close(); backdrop = H.backdrop($('backdrop')); home(); };
+    $('ok').onclick = function () { c.confirm(); drawCover(); home(); };
     draw();
   }
 
@@ -526,6 +561,7 @@
 
   if (/[?&]debug/.test(location.search)) H.debug(true);
   history.replaceState(null, '');
+  drawCover();
   menu();
   // Keeps a copy on the tablet, so the game also starts without internet.
   if ('serviceWorker' in navigator && (location.protocol === 'https:' && !/[?&]nosw/.test(location.search) || /[?&]sw/.test(location.search)))

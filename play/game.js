@@ -1,5 +1,5 @@
 window.STRATEGY_LESSONS="{\"version\": 1, \"lessons\": [{\"id\": \"positions\", \"title\": \"Know Your Spot\", \"goal\": \"What every position does\", \"view\": [-100, 100], \"steps\": [{\"say\": \"Every player has a job. This is how both teams line up for a faceoff. We are the circles, they are the X's. We shoot at the net on the RIGHT.\", \"p\": {\"G\": [-86, 0], \"LD\": [-30, -12], \"RD\": [-30, 12], \"LW\": [-6, -20], \"RW\": [-6, 20], \"C\": [-6, 0], \"XG\": [86, 0], \"X1\": [6, 0], \"X2\": [6, -20], \"X3\": [6, 20], \"X4\": [30, -12], \"X5\": [30, 12]}, \"puck\": [0, 0]}, {\"say\": \"C is the CENTRE. The centre takes faceoffs and helps everywhere, up and down the middle of the ice.\", \"focus\": [\"C\"], \"zones\": [[-95, -13, 95, 13]]}, {\"say\": \"LW and RW are the WINGERS. Stay on your own side, close to the boards, and be ready for a pass.\", \"focus\": [\"LW\", \"RW\"], \"zones\": [[-95, -42, 95, -15], [-95, 15, 95, 42]]}, {\"say\": \"LD and RD are the DEFENCE. Stay behind the forwards. You are the last skaters in front of our goalie.\", \"focus\": [\"LD\", \"RD\"]}, {\"say\": \"G is the GOALIE. The goalie stays in the blue crease and stops the puck.\", \"focus\": [\"G\"]}, {\"say\": \"When everyone plays their spot, someone is always open and someone is always back to help. So don't all chase the puck!\"}], \"quiz\": [{\"ask\": \"Faceoff at centre ice! Tap the spot where our LEFT WINGER lines up.\", \"p\": {\"G\": [-86, 0], \"LD\": [-30, -12], \"RD\": [-30, 12], \"RW\": [-6, 20], \"C\": [-6, 0], \"XG\": [86, 0], \"X1\": [6, 0], \"X2\": [6, -20], \"X3\": [6, 20], \"X4\": [30, -12], \"X5\": [30, 12]}, \"puck\": [0, 0], \"answer\": [[-7, -20, 10]], \"then\": {\"p\": {\"LW\": [-6, -20]}}, \"yes\": \"Yes! Beside the circle, on the left side. (Left is the TOP of this board, because we shoot to the right.)\", \"hint\": \"We shoot to the right, so left is the TOP of the board. Look beside the centre circle, across from RW.\"}, {\"ask\": \"Tap one of our players who stays back to help the goalie.\", \"p\": {\"G\": [-86, 0], \"LD\": [-40, -14], \"RD\": [-40, 14], \"LW\": [30, -26], \"RW\": [28, 24], \"C\": [22, 0], \"XG\": [86, 0], \"X1\": [40, -6], \"X2\": [52, -22], \"X3\": [50, 18]}, \"puck\": \"C\", \"answer\": [[-40, -14, 8], [-40, 14, 8]], \"yes\": \"Right! The defence, LD and RD, stay back.\", \"hint\": \"Who is closest to our own goalie? Look for LD or RD.\"}]}, {\"id\": \"spread\", \"title\": \"Spread Out\", \"goal\": \"Don't bunch up on the puck\", \"view\": [-50, 100], \"steps\": [{\"say\": \"Uh-oh, a bunch-up! When everyone crowds the puck, nobody is open for a pass.\", \"p\": {\"C\": [50, 0], \"LW\": [44, -8], \"RW\": [47, 9], \"LD\": [20, -16], \"RD\": [20, 16], \"X1\": [59, -5], \"X2\": [58, 6], \"XG\": [87, 0]}, \"puck\": \"C\", \"focus\": [\"LW\", \"RW\"], \"arrows\": [[\"skate\", \"LW\", [70, -28]], [\"skate\", \"RW\", [72, 24]]]}, {\"say\": \"Spread out! Make a big triangle with the player who has the puck. Now there are two open passes.\", \"p\": {\"LW\": [70, -28], \"RW\": [72, 24], \"C\": [46, 0], \"X1\": [57, -4], \"X2\": [62, 4]}, \"arrows\": [[\"pass\", \"C\", \"LW\"], [\"pass\", \"C\", \"RW\"]]}, {\"say\": \"Go where the puck carrier can SEE you, away from the X's. Put your stick on the ice and be ready.\", \"p\": {\"RW\": [76, 14], \"X1\": [54, -4], \"X2\": [58, -14]}, \"focus\": [\"RW\"], \"arrows\": [[\"pass\", \"C\", \"RW\"]]}, {\"say\": \"The pass is easy now, and RW gets a great shot!\", \"puck\": \"RW\", \"arrows\": [[\"shot\", \"RW\", [89, 1]]]}], \"quiz\": [{\"ask\": \"LW has the puck by the boards and two X's are close. Tap the best place for C to skate to get a pass.\", \"p\": {\"LW\": [68, -35], \"C\": [36, 8], \"RW\": [60, 30], \"X1\": [60, -30], \"X2\": [76, -31], \"X3\": [58, 22], \"XG\": [87, 0]}, \"puck\": \"LW\", \"focus\": [\"C\"], \"answer\": [[72, -3, 14]], \"then\": {\"p\": {\"C\": [72, -3]}, \"puck\": \"C\"}, \"yes\": \"Yes! Open ice in front of the net, where LW can see you.\", \"hint\": \"Find open ice, away from the X's. The middle, in front of the net, is a great spot.\"}, {\"ask\": \"One of our players is TOO CLOSE to the puck. Tap who should skate away to open ice.\", \"p\": {\"C\": [46, 0], \"RW\": [50, 9], \"LW\": [70, -28], \"LD\": [20, -16], \"RD\": [20, 16], \"X1\": [58, 2], \"X2\": [62, -18], \"XG\": [87, 0]}, \"puck\": \"C\", \"answer\": [[50, 9, 6]], \"then\": {\"p\": {\"RW\": [72, 24]}}, \"yes\": \"Right! RW should skate to open ice so C has someone to pass to.\", \"hint\": \"Who is standing right beside the player with the puck?\"}]}, {\"id\": \"givego\", \"title\": \"Give and Go\", \"goal\": \"Pass, then skate to open ice\", \"view\": [-50, 100], \"steps\": [{\"say\": \"C has the puck, but an X is right in the way. Time for a GIVE AND GO!\", \"p\": {\"C\": [36, 4], \"RW\": [48, 30], \"X1\": [50, 3], \"XG\": [87, 0]}, \"puck\": \"C\", \"arrows\": [[\"pass\", \"C\", \"RW\"]]}, {\"say\": \"GIVE: pass to your teammate. But don't stop and watch!\", \"puck\": \"RW\", \"p\": {\"C\": [40, 2]}, \"arrows\": [[\"skate\", \"C\", [68, -8]]]}, {\"say\": \"GO: skate hard past the X into open ice.\", \"p\": {\"C\": [68, -8], \"RW\": [54, 30], \"X1\": [54, 9]}, \"arrows\": [[\"pass\", \"RW\", \"C\"]]}, {\"say\": \"Get the puck back and shoot! That's a give and go.\", \"p\": {\"C\": [74, -5]}, \"puck\": \"C\", \"arrows\": [[\"shot\", \"C\", [89, 0]]]}], \"quiz\": [{\"ask\": \"You are C. You just passed the puck to RW. Tap where you should skate now.\", \"p\": {\"C\": [36, 4], \"RW\": [50, 30], \"X1\": [48, 3], \"XG\": [87, 0]}, \"puck\": \"RW\", \"focus\": [\"C\"], \"answer\": [[68, -6, 15]], \"then\": {\"p\": {\"C\": [68, -6]}, \"puck\": \"C\"}, \"yes\": \"Yes! Past the X, into open ice near the net. RW can pass it right back.\", \"hint\": \"Don't stand still. Skate past the X, toward their net.\"}, {\"ask\": \"C got past the X! RW has the puck. Tap who RW should pass to.\", \"p\": {\"RW\": [54, 30], \"C\": [70, -6], \"LD\": [24, -8], \"X1\": [54, 9], \"XG\": [87, 0]}, \"puck\": \"RW\", \"answer\": [[70, -6, 7]], \"then\": {\"puck\": \"C\"}, \"yes\": \"Perfect! C is open and close to the net.\", \"hint\": \"Who is open and closest to their net?\"}]}, {\"id\": \"twoonone\", \"title\": \"2-on-1\", \"goal\": \"Shoot or pass? Read the defender\", \"view\": [-50, 100], \"steps\": [{\"say\": \"A 2-on-1! Two of us against one X. Skate side by side with lots of space between you.\", \"p\": {\"C\": [38, -15], \"RW\": [38, 16], \"X1\": [56, 0], \"XG\": [87, 0]}, \"puck\": \"C\", \"arrows\": [[\"skate\", \"C\", [52, -15]], [\"skate\", \"RW\", [52, 16]]]}, {\"say\": \"Watch the X. If the X comes at YOU, pass to your teammate.\", \"p\": {\"C\": [52, -15], \"RW\": [54, 16], \"X1\": [63, -10]}, \"focus\": [\"X1\"], \"arrows\": [[\"pass\", \"C\", \"RW\"]]}, {\"say\": \"RW is wide open for the shot!\", \"p\": {\"RW\": [66, 13]}, \"puck\": \"RW\", \"arrows\": [[\"shot\", \"RW\", [89, 1]]]}, {\"say\": \"Let's try again. This time the X covers RW. So keep the puck and SHOOT!\", \"p\": {\"C\": [56, -13], \"RW\": [56, 16], \"X1\": [67, 10]}, \"puck\": \"C\", \"focus\": [\"X1\"], \"arrows\": [[\"shot\", \"C\", [89, -1]]]}], \"quiz\": [{\"ask\": \"C has the puck. Look at the X. Tap where the puck should go!\", \"p\": {\"C\": [56, -14], \"RW\": [58, 16], \"X1\": [68, 11], \"XG\": [87, 0]}, \"puck\": \"C\", \"answer\": [[89, 0, 9]], \"then\": {\"puck\": [91, 0]}, \"yes\": \"Great read! The X is covering RW, so C shoots.\", \"hint\": \"The X is covering RW. So what should C do?\"}, {\"ask\": \"C has the puck. Look at the X. Tap where the puck should go!\", \"p\": {\"C\": [54, -14], \"RW\": [58, 16], \"X1\": [63, -11], \"XG\": [87, 0]}, \"puck\": \"C\", \"answer\": [[58, 16, 8]], \"then\": {\"puck\": \"RW\"}, \"yes\": \"Great read! The X went to C, so RW was open.\", \"hint\": \"The X is right in front of C. Who is open?\"}]}, {\"id\": \"breakout\", \"title\": \"Breakout\", \"goal\": \"Get the puck out of our end\", \"view\": [-100, 50], \"steps\": [{\"say\": \"LD got the puck behind our net. Now we need to get it out of our end. That's called a BREAKOUT.\", \"p\": {\"G\": [-86, 0], \"LD\": [-96, -9], \"RD\": [-79, 11], \"C\": [-64, 2], \"LW\": [-52, -18], \"RW\": [-52, 20], \"X1\": [-76, -4], \"X2\": [-40, 2]}, \"puck\": \"LD\", \"arrows\": [[\"skate\", \"LW\", [-64, -37]], [\"skate\", \"RW\", [-62, 37]], [\"skate\", \"C\", [-68, -14]]]}, {\"say\": \"Wingers go to the boards, beside the faceoff circles. C swings low through the middle to help.\", \"p\": {\"LW\": [-64, -37], \"RW\": [-62, 37], \"C\": [-68, -14]}, \"focus\": [\"LW\", \"RW\"], \"arrows\": [[\"pass\", \"LD\", \"LW\"]]}, {\"say\": \"LD passes up the boards to LW. Never pass across the front of our own net!\", \"p\": {\"C\": [-58, -17], \"LD\": [-93, -14]}, \"puck\": \"LW\", \"arrows\": [[\"pass\", \"LW\", \"C\"]]}, {\"say\": \"LW makes a short pass to C, who is already skating fast.\", \"p\": {\"C\": [-44, -14], \"LW\": [-52, -36], \"RW\": [-44, 32]}, \"puck\": \"C\", \"arrows\": [[\"skate\", \"C\", [-14, -10]], [\"skate\", \"RW\", [-12, 28]], [\"skate\", \"LW\", [-22, -34]]]}, {\"say\": \"And we're out! Everyone skates up the ice together.\", \"p\": {\"C\": [-14, -10], \"RW\": [-12, 28], \"LW\": [-22, -34], \"LD\": [-52, -12], \"RD\": [-50, 14], \"X1\": [-60, -26], \"X2\": [-34, 6]}}], \"quiz\": [{\"ask\": \"LD has the puck behind our net. Tap where LW should wait for the pass.\", \"p\": {\"G\": [-86, 0], \"LD\": [-96, -9], \"RD\": [-79, 11], \"C\": [-68, -10], \"RW\": [-62, 37], \"X1\": [-77, -2], \"X2\": [-40, 2]}, \"puck\": \"LD\", \"answer\": [[-63, -36, 11]], \"then\": {\"p\": {\"LW\": [-63, -36]}, \"puck\": \"LW\"}, \"yes\": \"Yes! On the boards, beside the faceoff circle. That's a safe pass.\", \"hint\": \"By the boards on the LEFT side (the top), beside the faceoff circle.\"}, {\"ask\": \"LD has the puck. Tap the player who should get the first pass.\", \"p\": {\"G\": [-86, 0], \"LD\": [-96, -9], \"RD\": [-74, 6], \"C\": [-54, 4], \"LW\": [-64, -37], \"X1\": [-77, -5], \"X2\": [-65, 9]}, \"puck\": \"LD\", \"answer\": [[-64, -37, 8]], \"then\": {\"puck\": \"LW\"}, \"yes\": \"Smart! Up the boards is the safe way out.\", \"hint\": \"Passing through the middle, in front of our own net, is dangerous. Who is by the boards?\"}]}, {\"id\": \"protect\", \"title\": \"Protect Our Net\", \"goal\": \"Defending in our own end\", \"view\": [-100, 50], \"steps\": [{\"say\": \"They have the puck in our corner. Everyone has a job to protect our net.\", \"p\": {\"G\": [-86, 0], \"LD\": [-80, -12], \"RD\": [-78, 8], \"C\": [-64, -4], \"LW\": [-52, -18], \"RW\": [-52, 16], \"X1\": [-90, -29], \"X2\": [-70, 11], \"X3\": [-72, 29], \"X4\": [-30, -22], \"X5\": [-30, 20]}, \"puck\": \"X1\"}, {\"say\": \"The closest defender goes to the puck. Stay on the NET SIDE: between the X and our goal.\", \"p\": {\"LD\": [-86, -22]}, \"focus\": [\"LD\"]}, {\"say\": \"The other defender guards the front of our net. Don't leave it empty!\", \"p\": {\"RD\": [-79, 3]}, \"focus\": [\"RD\"], \"zones\": [[-79, 0, 10]]}, {\"say\": \"C helps down low and is ready to grab a loose puck.\", \"p\": {\"C\": [-72, -18]}, \"focus\": [\"C\"]}, {\"say\": \"The wingers watch the X's near the blue line. The winger far from the puck helps in the middle.\", \"p\": {\"LW\": [-40, -20], \"RW\": [-52, 8]}, \"focus\": [\"LW\", \"RW\"]}, {\"say\": \"We got the puck! Now start the breakout.\", \"puck\": \"LD\", \"p\": {\"X1\": [-94, -20]}}], \"quiz\": [{\"ask\": \"This X is skating at our net with the puck. You are RD. Tap where you should be.\", \"p\": {\"G\": [-87, 0], \"RD\": [-48, 28], \"X2\": [-58, 14], \"LD\": [-84, -20]}, \"puck\": \"X2\", \"focus\": [\"RD\"], \"answer\": [[-73, 7, 9]], \"then\": {\"p\": {\"RD\": [-73, 7], \"X2\": [-61, 12]}}, \"yes\": \"Yes! You are between the X and our goal. That's the net side.\", \"hint\": \"Get BETWEEN the X and our goal.\"}, {\"ask\": \"The puck is in the corner and LD is there. Tap where RD should be.\", \"p\": {\"G\": [-86, 0], \"LD\": [-86, -22], \"C\": [-72, -18], \"X1\": [-91, -29], \"X2\": [-68, 6], \"X4\": [-30, -22]}, \"puck\": \"X1\", \"answer\": [[-78, 2, 9]], \"then\": {\"p\": {\"RD\": [-78, 3]}}, \"yes\": \"Exactly! Someone always guards the front of our net.\", \"hint\": \"Who is guarding the front of our net? Nobody yet!\"}]}, {\"id\": \"forecheck\", \"title\": \"Forecheck\", \"goal\": \"Win the puck back in their end\", \"view\": [-50, 100], \"steps\": [{\"say\": \"They have the puck behind their own net. Let's win it back! That's called FORECHECKING.\", \"p\": {\"XG\": [86, 0], \"X1\": [96, -10], \"X2\": [80, 13], \"X3\": [64, -37], \"X4\": [64, 37], \"X5\": [68, 2], \"LW\": [66, -22], \"C\": [52, 0], \"RW\": [50, 24], \"LD\": [22, -14], \"RD\": [22, 14]}, \"puck\": \"X1\", \"arrows\": [[\"skate\", \"LW\", [91, -20]]]}, {\"say\": \"The CLOSEST forward goes after the puck, fast! Give them no time to think.\", \"p\": {\"LW\": [91, -20]}, \"focus\": [\"LW\"], \"arrows\": [[\"skate\", \"C\", [68, -30]]]}, {\"say\": \"The SECOND forward covers the nearest X they could pass to.\", \"p\": {\"C\": [68, -30]}, \"focus\": [\"C\"], \"arrows\": [[\"skate\", \"RW\", [56, 4]]]}, {\"say\": \"The THIRD forward stays HIGH in the middle. If they get out, you're already back to help.\", \"p\": {\"RW\": [56, 4]}, \"focus\": [\"RW\"], \"zones\": [[56, 4, 12]]}, {\"say\": \"The defence waits at the blue line to keep the puck in their end.\", \"p\": {\"LD\": [28, -18], \"RD\": [28, 14]}, \"focus\": [\"LD\", \"RD\"]}, {\"say\": \"They rushed the pass and C picked it off! Now we can score.\", \"puck\": \"C\", \"arrows\": [[\"shot\", \"C\", [89, -1]]]}], \"quiz\": [{\"ask\": \"The X has the puck. Tap our player who should chase it.\", \"p\": {\"XG\": [86, 0], \"X1\": [96, -10], \"X3\": [64, -37], \"X5\": [68, 6], \"LW\": [72, -20], \"C\": [52, 0], \"RW\": [50, 24], \"LD\": [24, -16], \"RD\": [24, 14]}, \"puck\": \"X1\", \"answer\": [[72, -20, 7]], \"then\": {\"p\": {\"LW\": [90, -18]}}, \"yes\": \"Yes! The closest forward goes first.\", \"hint\": \"Which one of our players is closest to the puck?\"}, {\"ask\": \"LW is chasing and C has the next X. Tap where RW should be.\", \"p\": {\"XG\": [86, 0], \"X1\": [96, -10], \"X2\": [80, 14], \"X3\": [64, -37], \"X4\": [66, 36], \"LW\": [91, -20], \"C\": [68, -30], \"LD\": [26, -18], \"RD\": [26, 16]}, \"puck\": \"X1\", \"answer\": [[56, 3, 13]], \"then\": {\"p\": {\"RW\": [56, 3]}}, \"yes\": \"Yes! Stay high in the middle. You can shoot, or get back on defence.\", \"hint\": \"Don't go behind the net too. Stay HIGH, in the middle of their end.\"}]}, {\"id\": \"offside\", \"title\": \"Offside\", \"goal\": \"Let the puck go in first\", \"view\": [-50, 100], \"steps\": [{\"say\": \"See their blue line? The PUCK has to cross it before our players do.\", \"p\": {\"C\": [4, 0], \"LW\": [14, -28], \"RW\": [14, 28], \"X1\": [46, -10], \"X2\": [46, 12], \"XG\": [87, 0]}, \"puck\": \"C\", \"zones\": [[25, -42, 100, 42]], \"arrows\": [[\"skate\", \"C\", [33, 0]]]}, {\"say\": \"C carries the puck over the line first. Now everyone can go in. That's ONSIDE!\", \"p\": {\"C\": [34, 0], \"LW\": [38, -28], \"RW\": [38, 28]}}, {\"say\": \"Oops! This time LW went in before the puck. That's OFFSIDE, and the whistle stops the play.\", \"p\": {\"C\": [4, 0], \"LW\": [42, -28], \"RW\": [14, 28]}, \"focus\": [\"LW\"], \"arrows\": [[\"skate\", \"LW\", [24, -28]]]}, {\"say\": \"If you go in too early, skate back to the blue line. That's called TAGGING UP. Then you can go again.\", \"p\": {\"LW\": [23, -28]}, \"focus\": [\"LW\"]}, {\"say\": \"Tip: skate along the line while you wait. Want to practise? Turn on Offsides in Match Setup.\", \"p\": {\"LW\": [20, -12]}, \"arrows\": [[\"skate\", \"C\", [33, 0]]]}], \"quiz\": [{\"ask\": \"C still has the puck outside the blue line. You are LW. Tap where you should be.\", \"p\": {\"C\": [4, 4], \"LW\": [48, -26], \"RW\": [16, 28], \"X1\": [52, -12], \"X2\": [46, 12], \"XG\": [87, 0]}, \"puck\": \"C\", \"focus\": [\"LW\"], \"answer\": [[-12, -42, 25, -6]], \"then\": {\"p\": {\"LW\": [20, -26]}}, \"yes\": \"Yes! Wait outside the blue line until the puck goes in.\", \"hint\": \"The puck isn't over the blue line yet, so you can't be either.\"}, {\"ask\": \"One of our players is OFFSIDE. Tap them.\", \"p\": {\"C\": [8, 0], \"LW\": [18, -28], \"RW\": [42, 22], \"X1\": [48, -8], \"X2\": [56, 14], \"XG\": [87, 0]}, \"puck\": \"C\", \"answer\": [[42, 22, 7]], \"then\": {\"p\": {\"RW\": [21, 22]}}, \"yes\": \"Right! RW is over the blue line before the puck.\", \"hint\": \"Who is past the blue line before the puck gets there?\"}]}, {\"id\": \"powerplay\", \"title\": \"Power Play\", \"goal\": \"Use your extra player\", \"view\": [-50, 100], \"steps\": [{\"say\": \"An X is in the penalty box, so we have one extra player! Spread out around them.\", \"p\": {\"LD\": [34, 0], \"LW\": [56, -29], \"RD\": [56, 29], \"C\": [62, 0], \"RW\": [78, 3], \"X1\": [50, -11], \"X2\": [50, 11], \"X3\": [72, -10], \"X4\": [72, 11], \"XG\": [87, 0]}, \"puck\": \"LD\", \"arrows\": [[\"pass\", \"LD\", \"LW\"]]}, {\"say\": \"Pass the puck around quickly. The X's have to skate to chase it.\", \"p\": {\"X1\": [59, -19], \"X2\": [49, -2], \"X3\": [71, -18], \"X4\": [71, -6]}, \"puck\": \"LW\", \"arrows\": [[\"pass\", \"LW\", \"LD\"]]}, {\"say\": \"Back to LD...\", \"puck\": \"LD\", \"arrows\": [[\"pass\", \"LD\", \"RD\"]]}, {\"say\": \"...and over to RD! The X's are still on the other side, so RD has time to shoot.\", \"p\": {\"RD\": [60, 25]}, \"puck\": \"RD\", \"focus\": [\"RD\"], \"arrows\": [[\"shot\", \"RD\", [89, 1]]]}, {\"say\": \"RW stands in front of the goalie so the goalie can't see the shot. That's a SCREEN. Watch for rebounds!\", \"focus\": [\"RW\"]}], \"quiz\": [{\"ask\": \"Power play! Tap where a player should stand to block the goalie's view.\", \"p\": {\"LD\": [34, 0], \"LW\": [56, -29], \"RD\": [56, 29], \"C\": [62, 0], \"X1\": [50, -11], \"X2\": [50, 11], \"X3\": [70, -12], \"X4\": [70, 13], \"XG\": [87, 0]}, \"puck\": \"LD\", \"answer\": [[80, 0, 8]], \"then\": {\"p\": {\"RW\": [78, 2]}}, \"yes\": \"Yes! Right in front of the goalie. That's a screen.\", \"hint\": \"Right in front of the goalie, just outside the blue crease.\"}, {\"ask\": \"All the X's moved to one side. LD has the puck. Tap who LD should pass to.\", \"p\": {\"LD\": [34, 0], \"LW\": [56, -30], \"RD\": [58, 28], \"C\": [64, -2], \"RW\": [80, 4], \"X1\": [53, -18], \"X2\": [50, -5], \"X3\": [70, -17], \"X4\": [73, -3], \"XG\": [87, 0]}, \"puck\": \"LD\", \"answer\": [[58, 28, 8]], \"then\": {\"puck\": \"RD\"}, \"yes\": \"Great pass! RD is wide open.\", \"hint\": \"Look at the side with NO X's. Who is there?\"}]}, {\"id\": \"penaltykill\", \"title\": \"Penalty Kill\", \"goal\": \"Play safe when you're short a player\", \"view\": [-100, 50], \"steps\": [{\"say\": \"LW got a penalty. They have five skaters and we have four. Make a BOX in front of our net.\", \"p\": {\"G\": [-86, 0], \"C\": [-56, -11], \"RW\": [-56, 11], \"LD\": [-75, -10], \"RD\": [-75, 10], \"X1\": [-32, 0], \"X2\": [-54, -31], \"X3\": [-54, 31], \"X4\": [-65, 0], \"X5\": [-92, -20]}, \"puck\": \"X1\", \"zones\": [[-79, -15, -52, 15]]}, {\"say\": \"When the puck moves, the whole box slides toward it. Keep the square shape.\", \"p\": {\"C\": [-55, -18], \"RW\": [-56, 4], \"LD\": [-76, -16], \"RD\": [-77, 5]}, \"puck\": \"X2\", \"zones\": [[-81, -21, -51, 9]]}, {\"say\": \"Sticks on the ice to block passes through the middle! Don't chase them out to the boards.\", \"p\": {\"C\": [-56, -4], \"RW\": [-55, 18], \"LD\": [-77, -5], \"RD\": [-76, 16]}, \"puck\": \"X3\", \"zones\": [[-81, -9, -51, 21]]}, {\"say\": \"We got the puck! Shoot it all the way down the ice. When you're short a player, that's allowed.\", \"p\": {\"RD\": [-71, 31], \"RW\": [-54, 10], \"X3\": [-60, 21]}, \"puck\": \"RD\", \"arrows\": [[\"shot\", \"RD\", [46, 36]]]}], \"quiz\": [{\"ask\": \"We're killing a penalty, but our box is missing a corner! Tap where the fourth player goes.\", \"p\": {\"G\": [-86, 0], \"C\": [-56, -11], \"RW\": [-56, 11], \"LD\": [-75, -10], \"X1\": [-32, 0], \"X2\": [-54, -31], \"X3\": [-54, 31], \"X4\": [-65, 0]}, \"puck\": \"X1\", \"answer\": [[-75, 10, 9]], \"then\": {\"p\": {\"RD\": [-75, 10]}}, \"yes\": \"Yes! Now the box protects the middle.\", \"hint\": \"Finish the square in front of our net.\"}, {\"ask\": \"LD got the puck while we're short a player. Tap where LD should send it.\", \"p\": {\"G\": [-86, 0], \"C\": [-56, -11], \"RW\": [-56, 11], \"LD\": [-74, -16], \"RD\": [-76, 9], \"X1\": [-34, 0], \"X2\": [-58, -28], \"X3\": [-54, 31], \"X4\": [-65, 0]}, \"puck\": \"LD\", \"answer\": [[-5, -42, 50, 42]], \"then\": {\"puck\": [46, -34]}, \"yes\": \"Yes! All the way down the ice. Now we can rest and change players.\", \"hint\": \"Get it FAR away from our net.\"}]}]}";
-window.STRINGS={"app_name": "Power Play Hockey", "menu_play_now": "Play Now", "menu_tournament": "Tournament Playoffs", "menu_shootout": "Shootout Showdown", "menu_school": "Hockey School", "menu_wifi_2p": "Multiplayer", "menu_how_to_play": "How to Play", "menu_exit": "Exit", "menu_customise": "Customise Team", "menu_hockey": "HOCKEY", "menu_your_club": "Your club: %1$s", "menu_title_top": "POWER PLAY", "customise_title": "Customise Team", "customise_tab_uniform": "Uniform", "customise_tab_logo": "Logo", "customise_cancel": "Cancel", "customise_confirm": "Confirm", "customise_reset": "Stock kit", "customise_fav": "Make my club", "customise_fav_on": "My club", "menu_tagline": "5-on-5 arcade ice hockey. Three periods. One winner.", "settings_title": "Match Setup", "settings_your_team": "Your Team", "settings_league": "LEAGUE", "league_timbits": "CALGARY TIMBITS", "league_nhl": "NHL", "league_ahl": "AHL", "league_whl": "WHL", "league_gthl": "GTHL (Toronto)", "league_parker_tobin": "Parker Tobin U7", "settings_anthem": "Play national anthem before the game", "settings_offsides": "Offsides (stop play when attackers enter early)", "clubs_follow_league": "Clubs follow the league chosen in Match Setup", "settings_opponent": "Opponent", "settings_period_length": "Period Length", "settings_difficulty": "Difficulty", "settings_sound": "Sound FX", "settings_music": "Music", "audio_title": "Volume", "audio_sfx": "Sound FX", "audio_music": "Music", "audio_off": "Off", "settings_arena": "Arena", "settings_view": "View", "view_long": "Long view", "view_side": "Side view", "arena_indoor": "Indoor Stadium", "arena_winter_pond": "Winter Pond", "settings_start": "Drop the Puck", "difficulty_easy": "Rookie", "difficulty_medium": "Pro", "difficulty_hard": "All-Star", "period_1": "1 min", "period_2": "2 min", "period_3": "3 min", "period_5": "5 min", "wifi_title": "Multiplayer", "mp_title": "Multiplayer", "mp_connection": "Connect via", "mp_wifi": "WiFi", "mp_bluetooth": "Bluetooth", "mp_internet": "Internet", "wifi_hint_join": "Both tablets must be on the same WiFi network.", "internet_hint_join": "Ask the host for their room code and enter it below.", "internet_room_code_hint": "Enter the host's room code", "internet_hosting_status": "Share this code with your opponent", "bt_hint_host": "Pair the two tablets in Bluetooth settings first, or tap Make Discoverable and scan from the other tablet.", "bt_hint_join": "Tap a paired tablet, or scan for one that has been made discoverable.", "bt_make_discoverable": "Make Discoverable", "bt_scan": "Scan for Devices", "bt_paired": "Paired and nearby tablets", "bt_scanning": "Scanning…", "bt_none_found": "No tablets found yet. Pair one in Bluetooth settings or scan.", "bt_hosting_status": "Hosting over Bluetooth as \"%1$s\"… waiting for an opponent", "bt_host_failed": "Could not start Bluetooth hosting. Check that Bluetooth is on.", "bt_scan_failed": "Could not start scanning.", "bt_unavailable": "Bluetooth is not available on this device.", "bt_enable": "Turn on Bluetooth to continue.", "bt_permission": "Bluetooth permission is needed to play over Bluetooth.", "connect_failed": "Connection failed: %1$s", "wifi_host": "Host Game", "wifi_join": "Join Game", "wifi_host_team": "Host Team", "wifi_guest_team": "Guest Team", "wifi_hosting_status": "Hosting… waiting for an opponent to join", "wifi_searching_status": "Searching for games on your WiFi…", "wifi_connecting_status": "Connecting…", "wifi_manual_ip_hint": "Or enter the host's IP address", "wifi_connect_button": "Connect", "wifi_cancel": "Cancel", "wifi_no_games_found": "No games found yet…", "game_paused": "Paused", "game_resume": "Resume", "game_restart": "Restart", "game_quit": "Quit", "game_over": "Final", "rematch": "Rematch", "you_win": "You Win!", "you_lose": "You Lose", "opponent_disconnected": "Opponent disconnected", "htp_title": "How to Play", "htp_skate": "SKATE", "htp_skate_body": "Touch anywhere on the left half of the screen and drag. Your skater follows the stick in that direction. Let go to glide. With the puck, flick the stick quickly to deke past a defender.", "htp_shoot": "SHOOT", "htp_shoot_body": "Hold to wind up, release to fire. Push the stick up or down while you shoot to aim for a corner.\nWithout the puck: poke-check the puck carrier.", "htp_pass": "PASS", "htp_pass_body": "Tap to pass to the teammate you are pointing at. Control switches to the receiver.\nWithout the puck: switch to the skater closest to the puck.", "htp_hit": "HIT", "htp_hit_body": "Tap to lunge into a body check. Knock the carrier down and the puck comes loose.", "htp_rules": "GAME FLOW", "htp_rules_body": "Three periods on the clock, faceoffs after every whistle, goalies freeze pucks. Pick CALGARY TIMBITS, NHL, AHL, WHL or GTHL (Toronto minor hockey) clubs under LEAGUE on Match Setup (Tournaments use that choice). A short national anthem plays before the opening faceoff; tap to skip, or turn it off in Match Setup. Offside: do not skate past the far blue line ahead of the puck, or play is stopped. Tied after three? Sudden-death overtime. Timbits and jamboree games are just for fun: no score, no winner.", "htp_tip": "The green ring marks the skater you control.", "htp_done": "Got it", "controls_help": "Left side: drag anywhere to skate.\n\nSHOOT: hold to wind up, release to fire. Push the stick up or down while shooting to pick a corner. Without the puck it pokes at the carrier.\n\nPASS: sends the puck to the teammate in the direction you are pushing. Without the puck it switches to the skater nearest the puck.\n\nHIT: lunge into a body check and knock the carrier off the puck.\n\nDeke: with the puck, flick the stick quickly. It dodges sideways.\n\nThree periods, sudden-death overtime if tied.", "school_title": "Hockey School", "school_close": "Menu", "school_read": "Read to me", "school_back": "Back", "school_replay": "Replay", "school_next": "Next", "school_quiz": "Your turn!", "school_next_lesson": "Next lesson", "school_row": "%1$d. %2$s", "school_step": "Step %1$d of %2$d", "school_question": "Your turn! Question %1$d of %2$d", "school_try_again": "Not quite. %1$s", "school_reveal": "Here it is, in green. %1$s", "school_try_again_button": "Try again", "school_first_lesson": "First lesson", "school_done": "Lesson done! Tap Try again to go for three stars.", "school_done_perfect": "Perfect! You got three stars!", "school_done_last": "That was the last lesson. Great work!", "school_no_speech": "This tablet can't read aloud: no voice is installed."};
+window.STRINGS={"app_name": "Power Play Hockey", "menu_play_now": "Play Now", "menu_tournament": "Tournament Playoffs", "menu_shootout": "Shootout Showdown", "menu_school": "Hockey School", "menu_wifi_2p": "Multiplayer", "menu_how_to_play": "How to Play", "menu_exit": "Exit", "menu_customise": "Customise Team", "menu_hockey": "HOCKEY", "menu_your_club": "Your club: %1$s", "menu_title_top": "POWER PLAY", "home_play_sub": "Pick your teams and drop the puck", "home_tournament": "Tournament", "home_shootout": "Shootout", "home_customise": "Customise team", "home_how_to_play": "How to play", "home_sound": "Sound", "home_done": "Done", "home_cover": "Hockey player in your club's jersey", "customise_title": "Customise Team", "customise_tab_uniform": "Uniform", "customise_tab_logo": "Logo", "customise_cancel": "Cancel", "customise_confirm": "Confirm", "customise_reset": "Stock kit", "customise_fav": "Make my club", "customise_fav_on": "My club", "menu_tagline": "5-on-5 arcade ice hockey. Three periods. One winner.", "settings_title": "Match Setup", "settings_your_team": "Your Team", "settings_league": "LEAGUE", "league_timbits": "CALGARY TIMBITS", "league_nhl": "NHL", "league_ahl": "AHL", "league_whl": "WHL", "league_gthl": "GTHL (Toronto)", "league_parker_tobin": "Parker Tobin U7", "settings_anthem": "Play national anthem before the game", "settings_offsides": "Offsides (stop play when attackers enter early)", "clubs_follow_league": "Clubs follow the league chosen in Match Setup", "settings_opponent": "Opponent", "settings_period_length": "Period Length", "settings_difficulty": "Difficulty", "settings_sound": "Sound FX", "settings_music": "Music", "audio_title": "Volume", "audio_sfx": "Sound FX", "audio_music": "Music", "audio_off": "Off", "settings_arena": "Arena", "settings_view": "View", "view_long": "Long view", "view_side": "Side view", "arena_indoor": "Indoor Stadium", "arena_winter_pond": "Winter Pond", "settings_start": "Drop the Puck", "difficulty_easy": "Rookie", "difficulty_medium": "Pro", "difficulty_hard": "All-Star", "period_1": "1 min", "period_2": "2 min", "period_3": "3 min", "period_5": "5 min", "wifi_title": "Multiplayer", "mp_title": "Multiplayer", "mp_connection": "Connect via", "mp_wifi": "WiFi", "mp_bluetooth": "Bluetooth", "mp_internet": "Internet", "wifi_hint_join": "Both tablets must be on the same WiFi network.", "internet_hint_join": "Ask the host for their room code and enter it below.", "internet_room_code_hint": "Enter the host's room code", "internet_hosting_status": "Share this code with your opponent", "bt_hint_host": "Pair the two tablets in Bluetooth settings first, or tap Make Discoverable and scan from the other tablet.", "bt_hint_join": "Tap a paired tablet, or scan for one that has been made discoverable.", "bt_make_discoverable": "Make Discoverable", "bt_scan": "Scan for Devices", "bt_paired": "Paired and nearby tablets", "bt_scanning": "Scanning…", "bt_none_found": "No tablets found yet. Pair one in Bluetooth settings or scan.", "bt_hosting_status": "Hosting over Bluetooth as \"%1$s\"… waiting for an opponent", "bt_host_failed": "Could not start Bluetooth hosting. Check that Bluetooth is on.", "bt_scan_failed": "Could not start scanning.", "bt_unavailable": "Bluetooth is not available on this device.", "bt_enable": "Turn on Bluetooth to continue.", "bt_permission": "Bluetooth permission is needed to play over Bluetooth.", "connect_failed": "Connection failed: %1$s", "wifi_host": "Host Game", "wifi_join": "Join Game", "wifi_host_team": "Host Team", "wifi_guest_team": "Guest Team", "wifi_hosting_status": "Hosting… waiting for an opponent to join", "wifi_searching_status": "Searching for games on your WiFi…", "wifi_connecting_status": "Connecting…", "wifi_manual_ip_hint": "Or enter the host's IP address", "wifi_connect_button": "Connect", "wifi_cancel": "Cancel", "wifi_no_games_found": "No games found yet…", "game_paused": "Paused", "game_resume": "Resume", "game_restart": "Restart", "game_quit": "Quit", "game_over": "Final", "rematch": "Rematch", "you_win": "You Win!", "you_lose": "You Lose", "opponent_disconnected": "Opponent disconnected", "htp_title": "How to Play", "htp_skate": "SKATE", "htp_skate_body": "Touch anywhere on the left half of the screen and drag. Your skater follows the stick in that direction. Let go to glide. With the puck, flick the stick quickly to deke past a defender.", "htp_shoot": "SHOOT", "htp_shoot_body": "Hold to wind up, release to fire. Push the stick up or down while you shoot to aim for a corner.\nWithout the puck: poke-check the puck carrier.", "htp_pass": "PASS", "htp_pass_body": "Tap to pass to the teammate you are pointing at. Control switches to the receiver.\nWithout the puck: switch to the skater closest to the puck.", "htp_hit": "HIT", "htp_hit_body": "Tap to lunge into a body check. Knock the carrier down and the puck comes loose.", "htp_rules": "GAME FLOW", "htp_rules_body": "Three periods on the clock, faceoffs after every whistle, goalies freeze pucks. Pick CALGARY TIMBITS, NHL, AHL, WHL or GTHL (Toronto minor hockey) clubs under LEAGUE on Match Setup (Tournaments use that choice). A short national anthem plays before the opening faceoff; tap to skip, or turn it off in Match Setup. Offside: do not skate past the far blue line ahead of the puck, or play is stopped. Tied after three? Sudden-death overtime. Timbits and jamboree games are just for fun: no score, no winner.", "htp_tip": "The green ring marks the skater you control.", "htp_done": "Got it", "controls_help": "Left side: drag anywhere to skate.\n\nSHOOT: hold to wind up, release to fire. Push the stick up or down while shooting to pick a corner. Without the puck it pokes at the carrier.\n\nPASS: sends the puck to the teammate in the direction you are pushing. Without the puck it switches to the skater nearest the puck.\n\nHIT: lunge into a body check and knock the carrier off the puck.\n\nDeke: with the puck, flick the stick quickly. It dodges sideways.\n\nThree periods, sudden-death overtime if tied.", "school_title": "Hockey School", "school_close": "Menu", "school_read": "Read to me", "school_back": "Back", "school_replay": "Replay", "school_next": "Next", "school_quiz": "Your turn!", "school_next_lesson": "Next lesson", "school_row": "%1$d. %2$s", "school_step": "Step %1$d of %2$d", "school_question": "Your turn! Question %1$d of %2$d", "school_try_again": "Not quite. %1$s", "school_reveal": "Here it is, in green. %1$s", "school_try_again_button": "Try again", "school_first_lesson": "First lesson", "school_done": "Lesson done! Tap Try again to go for three stars.", "school_done_perfect": "Perfect! You got three stars!", "school_done_last": "That was the last lesson. Great work!", "school_no_speech": "This tablet can't read aloud: no voice is installed."};
 //region block: polyfills
 if (typeof Math.imul === 'undefined') {
   Math.imul = function imul(a, b) {
@@ -48,17 +48,6 @@ if (typeof Math.sign === 'undefined') {
     return x > 0 ? 1 : -1;
   };
 }
-if (typeof Math.clz32 === 'undefined') {
-  Math.clz32 = function (log, LN2) {
-    return function (x) {
-      var asUint = x >>> 0;
-      if (asUint === 0) {
-        return 32;
-      }
-      return 31 - (log(asUint) / LN2 | 0) | 0; // the "| 0" acts like math.floor
-    };
-  }(Math.log, Math.LN2);
-}
 if (typeof Math.hypot === 'undefined') {
   Math.hypot = function () {
     var y = 0;
@@ -71,6 +60,17 @@ if (typeof Math.hypot === 'undefined') {
     }
     return Math.sqrt(y);
   };
+}
+if (typeof Math.clz32 === 'undefined') {
+  Math.clz32 = function (log, LN2) {
+    return function (x) {
+      var asUint = x >>> 0;
+      if (asUint === 0) {
+        return 32;
+      }
+      return 31 - (log(asUint) / LN2 | 0) | 0; // the "| 0" acts like math.floor
+    };
+  }(Math.log, Math.LN2);
 }
 if (typeof String.prototype.startsWith === 'undefined') {
   Object.defineProperty(String.prototype, 'startsWith', {value: function (searchString, position) {
@@ -2582,10 +2582,10 @@ var game = function (_) {
     pj(e) {
       return false;
     }
-    b29() {
+    k29() {
       this.ei_1 = true;
     }
-    m2b() {
+    p29() {
       this.ei_1 = true;
     }
     qj(w, h) {
@@ -11036,198 +11036,13 @@ var game = function (_) {
       return true;
     }
   }
-  class MenuBackdropView extends View {
-    constructor(ctx, attrs) {
-      attrs = attrs === VOID ? null : attrs;
-      super(ctx, attrs);
-      this.k27_1 = Companion_getInstance_23().r1p_1.w(Companion_getInstance_23().u1p_1);
-      this.l27_1 = Companion_instance_24.u24(this.k27_1);
-      this.m27_1 = new Paint(1);
-      this.n27_1 = new Path();
-      this.o27_1 = new RectF();
-      this.p27_1 = null;
-      this.q27_1 = null;
-      this.r27_1 = null;
-      this.s27_1 = null;
-      this.t27_1 = null;
-      this.u27_1 = null;
-      this.v27_1 = null;
-      this.w27_1 = null;
-      this.x27_1 = 0.0;
-      this.y27_1 = null;
-      this.z27_1 = 0.0;
-      this.a28_1 = new Paint(3);
-      this.b28_1 = new Float32Array(0);
-      this.c28_1 = new Int32Array(0);
-    }
-    a29(index) {
-      this.k27_1 = Companion_getInstance_23().r1p_1.w(coerceIn_0(index, 0, Companion_getInstance_23().r1p_1.x() - 1 | 0));
-      this.l27_1 = TeamStyleStore_getInstance().o25(this.k27_1);
-      buildHero(this);
-      this.b29();
-    }
-    oj(w, h, ow, oh) {
-      var horizon = h * 0.6;
-      var tmp = this;
-      // Inline function 'kotlin.intArrayOf' call
-      var tmp_0 = new Int32Array([-16579061, -16049362, -15320996]);
-      // Inline function 'kotlin.floatArrayOf' call
-      var tmp$ret$1 = new Float32Array([0.0, 0.7, 1.0]);
-      tmp.p27_1 = LinearGradient.mz(0.0, 0.0, 0.0, horizon, tmp_0, tmp$ret$1, TileMode_CLAMP_getInstance());
-      var tmp_1 = this;
-      var tmp_2 = h;
-      // Inline function 'kotlin.intArrayOf' call
-      var tmp_3 = new Int32Array([-4597778, -1444612, -6503454]);
-      // Inline function 'kotlin.floatArrayOf' call
-      var tmp$ret$3 = new Float32Array([0.0, 0.45, 1.0]);
-      tmp_1.q27_1 = LinearGradient.mz(0.0, horizon, 0.0, tmp_2, tmp_3, tmp$ret$3, TileMode_CLAMP_getInstance());
-      this.r27_1 = RadialGradient.e19(w * 0.3, h * 0.75, w * 0.38, 1728053247, 16777215, TileMode_CLAMP_getInstance());
-      this.s27_1 = LinearGradient.oz(0.0, h * 0.3, 0.0, horizon, 0, -872217077, TileMode_CLAMP_getInstance());
-      this.t27_1 = LinearGradient.oz(0.0, 0.0, 0.0, horizon + h * 0.12, 822083583, 16777215, TileMode_CLAMP_getInstance());
-      this.u27_1 = LinearGradient.oz(0.0, 0.0, 0.0, h * 0.2, -1442840576, 0, TileMode_CLAMP_getInstance());
-      this.v27_1 = LinearGradient.oz(0.0, 0.0, w * 0.7, 0.0, -587004405, 198155, TileMode_CLAMP_getInstance());
-      buildHero(this);
-      var rnd = new Random_0(new Long(7, 0));
-      var n = 1100;
-      this.b28_1 = new Float32Array(imul(n, 3));
-      this.c28_1 = new Int32Array(n);
-      // Inline function 'kotlin.intArrayOf' call
-      var palette = new Int32Array([-3657156, -1518924, -13738072, -870325, -12891554]);
-      var inductionVariable = 0;
-      if (inductionVariable < n)
-        do {
-          var i = inductionVariable;
-          inductionVariable = inductionVariable + 1 | 0;
-          this.b28_1[imul(i, 3)] = rnd.qd() * w;
-          this.b28_1[imul(i, 3) + 1 | 0] = h * (0.08 + 0.3 * rnd.qd());
-          this.b28_1[imul(i, 3) + 2 | 0] = h * (0.0022 + 0.0035 * rnd.qd());
-          this.c28_1[i] = palette[rnd.q1(palette.length)];
-        }
-         while (inductionVariable < n);
-    }
-    ej(c) {
-      var w = this.ai_1;
-      var h = this.bi_1;
-      var horizon = h * 0.6;
-      this.m27_1.eh_1 = this.p27_1;
-      c.nz(0.0, 0.0, w, horizon, this.m27_1);
-      this.m27_1.eh_1 = null;
-      this.m27_1.uh(255);
-      var inductionVariable = 0;
-      var last = this.c28_1.length - 1 | 0;
-      if (inductionVariable <= last)
-        do {
-          var i = inductionVariable;
-          inductionVariable = inductionVariable + 1 | 0;
-          this.m27_1.zg_1 = this.c28_1[i];
-          this.m27_1.uh(190);
-          c.vh(this.b28_1[imul(i, 3)], this.b28_1[imul(i, 3) + 1 | 0], this.b28_1[imul(i, 3) + 2 | 0], this.m27_1);
-        }
-         while (inductionVariable <= last);
-      this.m27_1.uh(255);
-      this.m27_1.eh_1 = this.s27_1;
-      c.nz(0.0, h * 0.3, w, horizon, this.m27_1);
-      this.m27_1.eh_1 = null;
-      // Inline function 'kotlin.floatArrayOf' call
-      var spots = new Float32Array([0.12, 0.36, 0.62, 0.88]);
-      var inductionVariable_0 = 0;
-      var last_0 = spots.length;
-      while (inductionVariable_0 < last_0) {
-        var sx = spots[inductionVariable_0];
-        inductionVariable_0 = inductionVariable_0 + 1 | 0;
-        this.n27_1.tg();
-        this.n27_1.ug(w * (sx - 0.015), 0.0);
-        this.n27_1.vg(w * (sx + 0.015), 0.0);
-        this.n27_1.vg(w * (sx + 0.17), horizon + h * 0.12);
-        this.n27_1.vg(w * (sx - 0.17), horizon + h * 0.12);
-        this.n27_1.wg();
-        this.m27_1.eh_1 = this.t27_1;
-        c.xg(this.n27_1, this.m27_1);
-      }
-      this.m27_1.eh_1 = null;
-      this.m27_1.zg_1 = -15915712;
-      c.nz(0.0, horizon - h * 0.035, w, horizon, this.m27_1);
-      this.m27_1.zg_1 = -663269;
-      c.nz(0.0, horizon - h * 0.038, w, horizon - h * 0.032, this.m27_1);
-      this.m27_1.zg_1 = -3137746;
-      c.nz(0.0, horizon - 0.004 * h, w, horizon + 0.004 * h, this.m27_1);
-      this.m27_1.eh_1 = this.q27_1;
-      c.nz(0.0, horizon, w, h, this.m27_1);
-      this.m27_1.eh_1 = null;
-      this.m27_1.ah_1 = Style_STROKE_getInstance();
-      this.m27_1.bh_1 = h * 0.008;
-      this.m27_1.zg_1 = -1725004033;
-      this.n27_1.tg();
-      this.n27_1.ug(w * 0.78, horizon);
-      this.n27_1.vg(w * 1.02, h);
-      c.xg(this.n27_1, this.m27_1);
-      this.m27_1.zg_1 = -1713884612;
-      this.n27_1.tg();
-      this.n27_1.ug(w * 0.54, horizon);
-      this.n27_1.vg(w * 0.62, h);
-      c.xg(this.n27_1, this.m27_1);
-      this.m27_1.zg_1 = -1999097284;
-      this.o27_1.jj(w * 0.05, h * 0.76, w * 0.55, h * 1.12);
-      c.l16(this.o27_1, this.m27_1);
-      this.m27_1.ah_1 = Style_FILL_getInstance();
-      this.m27_1.eh_1 = this.r27_1;
-      c.nz(0.0, horizon, w, h, this.m27_1);
-      this.m27_1.eh_1 = null;
-      this.m27_1.ah_1 = Style_STROKE_getInstance();
-      this.m27_1.ch_1 = Cap_ROUND_getInstance();
-      var inductionVariable_1 = 0;
-      if (inductionVariable_1 < 5)
-        do {
-          var i_0 = inductionVariable_1;
-          inductionVariable_1 = inductionVariable_1 + 1 | 0;
-          this.m27_1.bh_1 = h * (0.004 + 0.002 * i_0);
-          this.m27_1.zg_1 = Color_getInstance().ti(70 - imul(i_0, 8) | 0, 255, 255, 255);
-          var y = h * (0.7 + 0.045 * i_0);
-          c.nj(w * (0.02 + 0.02 * i_0), y, w * (0.18 + 0.03 * i_0), y - h * 0.02, this.m27_1);
-        }
-         while (inductionVariable_1 < 5);
-      this.m27_1.ah_1 = Style_FILL_getInstance();
-      this.m27_1.eh_1 = this.v27_1;
-      c.nz(0.0, 0.0, w * 0.62, h * 0.6, this.m27_1);
-      this.m27_1.eh_1 = null;
-      var gcx = w * 0.17;
-      var gfeet = h * 0.88;
-      var gu = this.z27_1;
-      this.m27_1.zg_1 = 1427122756;
-      this.o27_1.jj(gcx - gu * 36.0, gfeet - gu * 3.0, gcx + gu * 38.0, gfeet + gu * 4.0);
-      c.l16(this.o27_1, this.m27_1);
-      var tmp0_safe_receiver = this.y27_1;
-      if (tmp0_safe_receiver == null)
-        null;
-      else {
-        // Inline function 'kotlin.let' call
-        c.qz(tmp0_safe_receiver, gcx - tmp0_safe_receiver.cz_1 / 2.0, gfeet - 112.0 * gu, this.a28_1);
-      }
-      var cx = w * 0.45;
-      var feet = h * 0.95;
-      var hu = this.x27_1;
-      this.m27_1.zg_1 = 1712335428;
-      this.o27_1.jj(cx - hu * 30.0, feet - hu * 3.0, cx + hu * 36.0, feet + hu * 4.0);
-      c.l16(this.o27_1, this.m27_1);
-      var tmp1_safe_receiver = this.w27_1;
-      if (tmp1_safe_receiver == null)
-        null;
-      else {
-        // Inline function 'kotlin.let' call
-        c.qz(tmp1_safe_receiver, cx - tmp1_safe_receiver.cz_1 / 2.0, feet - 112.0 * hu, this.a28_1);
-      }
-      this.m27_1.eh_1 = this.u27_1;
-      c.nz(0.0, 0.0, w, h * 0.2, this.m27_1);
-      this.m27_1.eh_1 = null;
-    }
-  }
   class Companion_27 {
     constructor() {
       Companion_instance_27 = this;
-      this.e2b_1 = 1100.0;
+      this.g29_1 = 1100.0;
       var tmp = this;
       // Inline function 'kotlin.floatArrayOf' call
-      tmp.f2b_1 = new Float32Array([-1.0, 1.0]);
+      tmp.h29_1 = new Float32Array([-1.0, 1.0]);
     }
   }
   class StrategyBoardView extends View {
@@ -11235,55 +11050,55 @@ var game = function (_) {
       Companion_getInstance_27();
       attrs = attrs === VOID ? null : attrs;
       super(context, attrs);
-      this.i29_1 = null;
-      this.j29_1 = this.fi().yh_1.gi();
-      this.k29_1 = this.fi().g2b(13);
-      this.l29_1 = this.fi().g2b(22);
-      this.m29_1 = -100.0;
-      this.n29_1 = 100.0;
-      this.o29_1 = null;
-      this.p29_1 = emptyMap();
-      this.q29_1 = null;
-      this.r29_1 = null;
-      this.s29_1 = new Long(0, 0);
-      this.t29_1 = emptyList();
-      this.u29_1 = null;
-      this.v29_1 = 1.0;
-      this.w29_1 = 0.0;
-      this.x29_1 = 0.0;
-      this.y29_1 = new Float32Array(2);
-      this.z29_1 = new Float32Array(2);
-      this.a2a_1 = new RectF();
-      this.b2a_1 = new Path();
-      this.c2a_1 = fill_2(this, '#EEF5FA');
-      this.d2a_1 = line_0(this, '#F4C542', 3.0);
+      this.k27_1 = null;
+      this.l27_1 = this.fi().yh_1.gi();
+      this.m27_1 = this.fi().i29(13);
+      this.n27_1 = this.fi().i29(22);
+      this.o27_1 = -100.0;
+      this.p27_1 = 100.0;
+      this.q27_1 = null;
+      this.r27_1 = emptyMap();
+      this.s27_1 = null;
+      this.t27_1 = null;
+      this.u27_1 = new Long(0, 0);
+      this.v27_1 = emptyList();
+      this.w27_1 = null;
+      this.x27_1 = 1.0;
+      this.y27_1 = 0.0;
+      this.z27_1 = 0.0;
+      this.a28_1 = new Float32Array(2);
+      this.b28_1 = new Float32Array(2);
+      this.c28_1 = new RectF();
+      this.d28_1 = new Path();
+      this.e28_1 = fill_2(this, '#EEF5FA');
+      this.f28_1 = line_0(this, '#F4C542', 3.0);
       var tmp = this;
       // Inline function 'kotlin.apply' call
       var this_0 = line_0(this, '#1F5FBF', 4.0);
       this_0.ch_1 = Cap_BUTT_getInstance();
-      tmp.e2a_1 = this_0;
+      tmp.g28_1 = this_0;
       var tmp_0 = this;
       // Inline function 'kotlin.apply' call
       var this_1 = line_0(this, '#D7263D', 3.0);
       this_1.ch_1 = Cap_BUTT_getInstance();
-      tmp_0.f2a_1 = this_1;
-      this.g2a_1 = line_0(this, '#E58B97', 1.5);
-      this.h2a_1 = fill_2(this, '#D7263D');
-      this.i2a_1 = fill_2(this, '#9CCBEF');
-      this.j2a_1 = fill_2(this, '#66F5C518');
-      this.k2a_1 = fill_2(this, '#6622C55E');
-      this.l2a_1 = line_0(this, '#16A34A', 3.0);
-      this.m2a_1 = line_0(this, '#D01F2E', 3.0);
-      this.n2a_1 = line_0(this, '#F59E0B', 3.5);
-      this.o2a_1 = fill_2(this, '#0B6E3A');
-      this.p2a_1 = line_0(this, '#0F172A', 1.5);
-      this.q2a_1 = label(this, -1, 12.0);
-      this.r2a_1 = line_0(this, '#1F2937', 4.5);
-      this.s2a_1 = fill_2(this, '#1F2937');
-      this.t2a_1 = label(this, -1, 12.0);
-      this.u2a_1 = fill_2(this, '#0A0A0A');
-      this.v2a_1 = line_0(this, '#FFFFFF', 1.5);
-      this.w2a_1 = line_0(this, '#1F2937', 3.0);
+      tmp_0.h28_1 = this_1;
+      this.i28_1 = line_0(this, '#E58B97', 1.5);
+      this.j28_1 = fill_2(this, '#D7263D');
+      this.k28_1 = fill_2(this, '#9CCBEF');
+      this.l28_1 = fill_2(this, '#66F5C518');
+      this.m28_1 = fill_2(this, '#6622C55E');
+      this.n28_1 = line_0(this, '#16A34A', 3.0);
+      this.o28_1 = line_0(this, '#D01F2E', 3.0);
+      this.p28_1 = line_0(this, '#F59E0B', 3.5);
+      this.q28_1 = fill_2(this, '#0B6E3A');
+      this.r28_1 = line_0(this, '#0F172A', 1.5);
+      this.s28_1 = label(this, -1, 12.0);
+      this.t28_1 = line_0(this, '#1F2937', 4.5);
+      this.u28_1 = fill_2(this, '#1F2937');
+      this.v28_1 = label(this, -1, 12.0);
+      this.w28_1 = fill_2(this, '#0A0A0A');
+      this.x28_1 = line_0(this, '#FFFFFF', 1.5);
+      this.y28_1 = line_0(this, '#1F2937', 3.0);
       var tmp_1 = this;
       // Inline function 'kotlin.apply' call
       var this_2 = line_0(this, '#1F5FBF', 3.0);
@@ -11291,24 +11106,24 @@ var game = function (_) {
       // Inline function 'kotlin.floatArrayOf' call
       var tmp$ret$4 = new Float32Array([dp_2(this, 7.0), dp_2(this, 6.0)]);
       tmp_2.hh_1 = new DashPathEffect(tmp$ret$4, 0.0);
-      tmp_1.x2a_1 = this_2;
-      this.y2a_1 = line_0(this, '#E8590C', 5.5);
-      this.z2a_1 = new Paint(1);
+      tmp_1.z28_1 = this_2;
+      this.a29_1 = line_0(this, '#E8590C', 5.5);
+      this.b29_1 = new Paint(1);
       var tmp_3 = this;
       // Inline function 'kotlin.apply' call
       var this_3 = label(this, Color_getInstance().si('#9FB3C8'), 12.0);
       this_3.nh_1 = Align_LEFT_getInstance();
       this_3.dj(Companion_getInstance_32().aj_1);
-      tmp_3.a2b_1 = this_3;
-      this.b2b_1 = listOf_0([to('Skate', this.w2a_1), to('Pass', this.x2a_1), to('Shot', this.y2a_1)]);
+      tmp_3.c29_1 = this_3;
+      this.d29_1 = listOf_0([to('Skate', this.y28_1), to('Pass', this.z28_1), to('Shot', this.a29_1)]);
     }
-    h2b(t) {
-      this.o2a_1.zg_1 = t.my_1;
-      this.q2a_1.zg_1 = t.oy_1;
-      this.b29();
+    j29(t) {
+      this.q28_1.zg_1 = t.my_1;
+      this.s28_1.zg_1 = t.oy_1;
+      this.k29();
     }
-    i2b(b, x0, x1, glide, answer) {
-      var old = this.o29_1;
+    l29(b, x0, x1, glide, answer) {
+      var old = this.q27_1;
       if (glide && !(old == null)) {
         var t = progress(this);
         // Inline function 'kotlin.collections.associateWith' call
@@ -11329,53 +11144,53 @@ var game = function (_) {
         if (puckAt(this, t)) {
           // Inline function 'kotlin.collections.copyOf' call
           // Inline function 'kotlin.js.asDynamic' call
-          tmp_0 = this.z29_1.slice();
+          tmp_0 = this.b28_1.slice();
         } else {
           tmp_0 = null;
         }
-        tmp.q29_1 = tmp_0;
+        tmp.s27_1 = tmp_0;
         var tmp_1 = this;
         var tmp0_safe_receiver = old.q22_1;
-        tmp_1.r29_1 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i22_1;
-        this.p29_1 = now;
-        this.s29_1 = SystemClock_instance.d2b();
+        tmp_1.t27_1 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i22_1;
+        this.r27_1 = now;
+        this.u27_1 = SystemClock_instance.f29();
       } else {
-        this.p29_1 = b.p22_1;
-        this.q29_1 = null;
-        this.r29_1 = null;
-        this.s29_1 = new Long(0, 0);
+        this.r27_1 = b.p22_1;
+        this.s27_1 = null;
+        this.t27_1 = null;
+        this.u27_1 = new Long(0, 0);
       }
-      this.o29_1 = b;
-      this.m29_1 = x0;
-      this.n29_1 = x1;
-      this.t29_1 = answer;
-      this.u29_1 = null;
+      this.q27_1 = b;
+      this.o27_1 = x0;
+      this.p27_1 = x1;
+      this.v27_1 = answer;
+      this.w27_1 = null;
       this.di_1 = b.o22_1;
       layoutRink(this);
-      this.b29();
+      this.k29();
     }
-    j2b(b, x0, x1, glide, answer, $super) {
+    m29(b, x0, x1, glide, answer, $super) {
       answer = answer === VOID ? emptyList() : answer;
       var tmp;
       if ($super === VOID) {
-        this.i2b(b, x0, x1, glide, answer);
+        this.l29(b, x0, x1, glide, answer);
         tmp = Unit_instance;
       } else {
-        tmp = $super.i2b.call(this, b, x0, x1, glide, answer);
+        tmp = $super.l29.call(this, b, x0, x1, glide, answer);
       }
       return tmp;
     }
-    k2b(x, y) {
+    n29(x, y) {
       var tmp = this;
       // Inline function 'kotlin.floatArrayOf' call
-      tmp.u29_1 = new Float32Array([x, y]);
-      this.b29();
+      tmp.w27_1 = new Float32Array([x, y]);
+      this.k29();
     }
     oj(w, h, oldw, oldh) {
       return layoutRink(this);
     }
     ej(canvas) {
-      var tmp0_elvis_lhs = this.o29_1;
+      var tmp0_elvis_lhs = this.q27_1;
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -11385,7 +11200,7 @@ var game = function (_) {
       var b = tmp;
       var t = progress(this);
       canvas.mg();
-      canvas.l2b(px(this, this.m29_1) - this.d2a_1.bh_1, 0.0, px(this, this.n29_1) + this.d2a_1.bh_1, this.bi_1);
+      canvas.o29(px(this, this.o27_1) - this.f28_1.bh_1, 0.0, px(this, this.p27_1) + this.f28_1.bh_1, this.bi_1);
       drawRink(this, canvas, b);
       canvas.yg();
       if (t >= 1.0) {
@@ -11396,13 +11211,13 @@ var game = function (_) {
         }
       }
       // Inline function 'kotlin.Long.div' call
-      var this_0 = SystemClock_instance.d2b();
+      var this_0 = SystemClock_instance.f29();
       // Inline function 'kotlin.math.sin' call
       var x = toNumber(this_0) / 260.0;
       var pulse = 0.5 + 0.5 * Math.sin(x);
       var r = markerPx(this);
-      this.q2a_1.wh(r * 0.86);
-      this.t2a_1.wh(r * 0.95);
+      this.s28_1.wh(r * 0.86);
+      this.v28_1.wh(r * 0.95);
       var _iterator__ex2g4s_0 = b.p22_1.c2().t();
       while (_iterator__ex2g4s_0.u()) {
         var key = _iterator__ex2g4s_0.v();
@@ -11410,36 +11225,36 @@ var game = function (_) {
         var cx = px(this, p[0]);
         var cy = py(this, p[1]);
         if (b.r22_1.v1(key)) {
-          canvas.vh(cx, cy, r + dp_2(this, 4.0) + dp_2(this, 3.0) * pulse, this.n2a_1);
+          canvas.vh(cx, cy, r + dp_2(this, 4.0) + dp_2(this, 3.0) * pulse, this.p28_1);
         }
         if (key === 'XG') {
-          this.a2a_1.jj(cx - r * 0.85, cy - r * 0.85, cx + r * 0.85, cy + r * 0.85);
-          canvas.kj(this.a2a_1, r * 0.3, r * 0.3, this.s2a_1);
-          canvas.xh('G', cx, cy + this.t2a_1.qh_1 * 0.36, this.t2a_1);
+          this.c28_1.jj(cx - r * 0.85, cy - r * 0.85, cx + r * 0.85, cy + r * 0.85);
+          canvas.kj(this.c28_1, r * 0.3, r * 0.3, this.u28_1);
+          canvas.xh('G', cx, cy + this.v28_1.qh_1 * 0.36, this.v28_1);
         } else if (isThem(this, key)) {
           var d = r * 0.62;
-          canvas.nj(cx - d, cy - d, cx + d, cy + d, this.r2a_1);
-          canvas.nj(cx - d, cy + d, cx + d, cy - d, this.r2a_1);
+          canvas.nj(cx - d, cy - d, cx + d, cy + d, this.t28_1);
+          canvas.nj(cx - d, cy + d, cx + d, cy - d, this.t28_1);
         } else {
-          canvas.vh(cx, cy, r, this.o2a_1);
-          canvas.vh(cx, cy, r, this.p2a_1);
-          canvas.xh(key, cx, cy + this.q2a_1.qh_1 * 0.36, this.q2a_1);
+          canvas.vh(cx, cy, r, this.q28_1);
+          canvas.vh(cx, cy, r, this.r28_1);
+          canvas.xh(key, cx, cy + this.s28_1.qh_1 * 0.36, this.s28_1);
         }
       }
       if (puckAt(this, t)) {
-        var tmp0 = 1.3 * this.v29_1;
+        var tmp0 = 1.3 * this.x27_1;
         // Inline function 'kotlin.math.max' call
         var b_0 = dp_2(this, 5.0);
         var pr = Math.max(tmp0, b_0);
-        canvas.vh(px(this, this.z29_1[0]), py(this, this.z29_1[1]), pr, this.u2a_1);
-        canvas.vh(px(this, this.z29_1[0]), py(this, this.z29_1[1]), pr, this.v2a_1);
+        canvas.vh(px(this, this.b28_1[0]), py(this, this.b28_1[1]), pr, this.w28_1);
+        canvas.vh(px(this, this.b28_1[0]), py(this, this.b28_1[1]), pr, this.x28_1);
       }
-      var tmp1_safe_receiver = this.u29_1;
+      var tmp1_safe_receiver = this.w27_1;
       if (tmp1_safe_receiver == null)
         null;
       else {
         // Inline function 'kotlin.let' call
-        canvas.vh(px(this, tmp1_safe_receiver[0]), py(this, tmp1_safe_receiver[1]), dp_2(this, 16.0), this.m2a_1);
+        canvas.vh(px(this, tmp1_safe_receiver[0]), py(this, tmp1_safe_receiver[1]), dp_2(this, 16.0), this.o28_1);
       }
       drawLegend(this, canvas);
       var tmp_0;
@@ -11450,11 +11265,11 @@ var game = function (_) {
         tmp_0 = !b.r22_1.p1();
       }
       if (tmp_0) {
-        this.m2b();
+        this.p29();
       }
     }
     pj(e) {
-      var tmp0_elvis_lhs = this.i29_1;
+      var tmp0_elvis_lhs = this.k27_1;
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return false;
@@ -11463,11 +11278,11 @@ var game = function (_) {
       }
       var tap = tmp;
       if (e.t1x_1 === 1 && progress(this) >= 1.0) {
-        var x = this.m29_1 + (e.n2b() - this.w29_1) / this.v29_1;
-        var y = (e.o2b() - this.x29_1) / this.v29_1;
+        var x = this.o27_1 + (e.q29() - this.y27_1) / this.x27_1;
+        var y = (e.r29() - this.z27_1) / this.x27_1;
         var tmp_0;
-        var containsLower = this.m29_1;
-        if (x <= this.n29_1 ? containsLower <= x : false) {
+        var containsLower = this.o27_1;
+        if (x <= this.p27_1 ? containsLower <= x : false) {
           tmp_0 = -42.5 <= y ? y <= 42.5 : false;
         } else {
           tmp_0 = false;
@@ -11481,55 +11296,55 @@ var game = function (_) {
   class TeamArt {
     constructor() {
       TeamArt_instance = this;
-      this.d28_1 = new Paint(1);
-      this.e28_1 = new Paint(3);
-      this.f28_1 = new Paint(1);
+      this.s29_1 = new Paint(1);
+      this.t29_1 = new Paint(3);
+      this.u29_1 = new Paint(1);
       var tmp = this;
       // Inline function 'kotlin.apply' call
       var this_0 = new Paint(1);
       this_0.ah_1 = Style_STROKE_getInstance();
       this_0.ch_1 = Cap_ROUND_getInstance();
       this_0.dh_1 = Join_ROUND_getInstance();
-      tmp.g28_1 = this_0;
+      tmp.v29_1 = this_0;
       var tmp_0 = this;
       // Inline function 'kotlin.apply' call
       var this_1 = new Paint(1);
-      this_1.dj(Companion_getInstance_32().y2b('sans-serif-condensed', 1));
+      this_1.dj(Companion_getInstance_32().w2a('sans-serif-condensed', 1));
       this_1.nh_1 = Align_CENTER_getInstance();
       this_1.lh_1 = true;
       this_1.mh_1 = true;
-      tmp_0.h28_1 = this_1;
-      this.i28_1 = new Path();
-      this.j28_1 = new Path();
-      this.k28_1 = new Path();
-      this.l28_1 = new RectF();
-      this.m28_1 = -1723249;
-      this.n28_1 = -2761758;
-      this.o28_1 = -14999769;
-      this.p28_1 = 0;
-      this.q28_1 = 84.0;
-      this.r28_1 = 114.0;
-      this.s28_1 = 12.0;
-      this.t28_1 = 112.0;
+      tmp_0.w29_1 = this_1;
+      this.x29_1 = new Path();
+      this.y29_1 = new Path();
+      this.z29_1 = new Path();
+      this.a2a_1 = new RectF();
+      this.b2a_1 = -1723249;
+      this.c2a_1 = -2761758;
+      this.d2a_1 = -14999769;
+      this.e2a_1 = 0;
+      this.f2a_1 = 84.0;
+      this.g2a_1 = 114.0;
+      this.h2a_1 = 12.0;
+      this.i2a_1 = 112.0;
       var tmp_1 = this;
       // Inline function 'kotlin.apply' call
       var this_2 = new Paint(1);
       this_2.fh_1 = new PorterDuffXfermode(Mode_SRC_ATOP_getInstance());
-      tmp_1.u28_1 = this_2;
-      this.v28_1 = -0.62;
-      this.w28_1 = -0.78;
-      this.x28_1 = -6501377;
+      tmp_1.j2a_1 = this_2;
+      this.k2a_1 = -0.62;
+      this.l2a_1 = -0.78;
+      this.m2a_1 = -6501377;
     }
-    p2b(c, f) {
+    n2a(c, f) {
       return Color_getInstance().ti(Color_getInstance().wy(c), coerceIn_0(numberToInt(Color_getInstance().xy(c) * f), 0, 255), coerceIn_0(numberToInt(Color_getInstance().yy(c) * f), 0, 255), coerceIn_0(numberToInt(Color_getInstance().zy(c) * f), 0, 255));
     }
-    q2b(c, f) {
+    o2a(c, f) {
       return Color_getInstance().ti(Color_getInstance().wy(c), numberToInt(Color_getInstance().xy(c) + (255 - Color_getInstance().xy(c) | 0) * f), numberToInt(Color_getInstance().yy(c) + (255 - Color_getInstance().yy(c) | 0) * f), numberToInt(Color_getInstance().zy(c) + (255 - Color_getInstance().zy(c) | 0) * f));
     }
-    r2b(c) {
+    p2a(c) {
       return (0.299 * Color_getInstance().xy(c) + 0.587 * Color_getInstance().yy(c) + 0.114 * Color_getInstance().zy(c)) / 255.0;
     }
-    t2b(c, l, t, r, b, st, pattern) {
+    r2a(c, l, t, r, b, st, pattern) {
       var w = r - l;
       var h = b - t;
       var cx = (l + r) / 2.0;
@@ -11568,44 +11383,44 @@ var game = function (_) {
           break;
       }
     }
-    z2b(c, cx, cy, r, st, pattern) {
-      this.l28_1.jj(cx - r, cy - r, cx + r, cy + r);
-      this.k28_1.tg();
-      this.k28_1.lj(this.l28_1, r * 0.25, r * 0.25, Direction_CW_getInstance());
+    x2a(c, cx, cy, r, st, pattern) {
+      this.a2a_1.jj(cx - r, cy - r, cx + r, cy + r);
+      this.z29_1.tg();
+      this.z29_1.lj(this.a2a_1, r * 0.25, r * 0.25, Direction_CW_getInstance());
       c.mg();
-      c.mj(this.k28_1);
-      c.o16(this.l28_1, color(this, st.v24_1));
-      this.t2b(c, cx - r, cy - r, cx + r, cy + r, st, pattern);
-      c.o16(this.l28_1, lin(this, cx - r, cy - r, cx + r, cy + r, 872415231, 1140850688));
+      c.mj(this.z29_1);
+      c.o16(this.a2a_1, color(this, st.v24_1));
+      this.r2a(c, cx - r, cy - r, cx + r, cy + r, st, pattern);
+      c.o16(this.a2a_1, lin(this, cx - r, cy - r, cx + r, cy + r, 872415231, 1140850688));
       c.yg();
     }
-    a2c(c, cx, cy, r, bmp) {
-      this.l28_1.jj(cx - r, cy - r, cx + r, cy + r);
-      c.b17(bmp, null, this.l28_1, this.e28_1);
+    y2a(c, cx, cy, r, bmp) {
+      this.a2a_1.jj(cx - r, cy - r, cx + r, cy + r);
+      c.b17(bmp, null, this.a2a_1, this.t29_1);
     }
-    u2b(c, cx, cy, r, st, abbr) {
+    s2a(c, cx, cy, r, st, abbr) {
       // Inline function 'kotlin.text.isNotEmpty' call
       var this_0 = st.g25_1;
       if (charSequenceLength(this_0) > 0) {
         var bmp = TeamLogoStore_getInstance().j25(st.g25_1);
         if (!(bmp == null)) {
-          this.a2c(c, cx, cy, r * 1.15, bmp);
+          this.y2a(c, cx, cy, r * 1.15, bmp);
           return Unit_instance;
         }
       }
-      c.xg(drawCrest$frame(r, st, cx, cy, 1.0), lin(this, cx - r, cy - r, cx + r, cy + r, this.q2b(st.f25_1, 0.35), this.p2b(st.f25_1, 0.7)));
-      c.xg(drawCrest$frame(r, st, cx, cy, 0.86), rad(this, cx - r * 0.3, cy - r * 0.35, r * 1.3, this.q2b(st.e25_1, 0.3), this.p2b(st.e25_1, 0.75)));
+      c.xg(drawCrest$frame(r, st, cx, cy, 1.0), lin(this, cx - r, cy - r, cx + r, cy + r, this.o2a(st.f25_1, 0.35), this.n2a(st.f25_1, 0.7)));
+      c.xg(drawCrest$frame(r, st, cx, cy, 0.86), rad(this, cx - r * 0.3, cy - r * 0.35, r * 1.3, this.o2a(st.e25_1, 0.3), this.n2a(st.e25_1, 0.75)));
       var ey = cy + (st.c25_1.equals(CrestFrame_SHIELD_getInstance()) ? r * 0.05 : 0.0);
       drawEmblem(this, c, cx + r * 0.03, ey + r * 0.05, r * 0.5, st, abbr, 1711276032);
       drawEmblem(this, c, cx, ey, r * 0.5, st, abbr, st.d25_1);
     }
-    y28(st, abbr, hPx) {
+    z2a(st, abbr, hPx) {
       return renderBitmap(this, hPx, st, TeamArt$skaterBitmap$lambda(st, abbr));
     }
-    z28(st, abbr, hPx) {
+    a2b(st, abbr, hPx) {
       return renderBitmap(this, hPx, st, TeamArt$goalieBitmap$lambda(st, abbr));
     }
-    b2c(c, cx, cy, r, st, abbr) {
+    b2b(c, cx, cy, r, st, abbr) {
       c.mg();
       c.ng(cx, cy);
       c.vz(r / 20.0, r / 20.0);
@@ -11616,28 +11431,28 @@ var game = function (_) {
       while (inductionVariable < last) {
         var s = indexedObject[inductionVariable];
         inductionVariable = inductionVariable + 1 | 0;
-        this.i28_1.tg();
-        this.i28_1.ug(s * 9.0, -15.0);
-        this.i28_1.vg(s * 21.0, -6.0);
-        this.i28_1.vg(s * 17.0, 2.0);
-        this.i28_1.vg(s * 9.0, -3.0);
-        this.i28_1.wg();
-        c.xg(this.i28_1, color(this, st.v24_1));
+        this.x29_1.tg();
+        this.x29_1.ug(s * 9.0, -15.0);
+        this.x29_1.vg(s * 21.0, -6.0);
+        this.x29_1.vg(s * 17.0, 2.0);
+        this.x29_1.vg(s * 9.0, -3.0);
+        this.x29_1.wg();
+        c.xg(this.x29_1, color(this, st.v24_1));
         c.xg(poly(this, new Float32Array([s * 19.6, -3.6, s * 21.4, -5.8, s * 17.4, 2.4, s * 15.6, 0.2])), color(this, st.w24_1));
       }
-      this.i28_1.tg();
-      this.i28_1.ug(-9.0, -15.5);
-      this.i28_1.vg(-3.5, -16.5);
-      this.i28_1.m16(0.0, -11.0, 3.5, -16.5);
-      this.i28_1.vg(9.0, -15.5);
-      this.i28_1.vg(10.5, 17.0);
-      this.i28_1.m16(0.0, 19.0, -10.5, 17.0);
-      this.i28_1.wg();
-      this.k28_1.s2b(this.i28_1);
-      c.xg(this.k28_1, color(this, st.v24_1));
+      this.x29_1.tg();
+      this.x29_1.ug(-9.0, -15.5);
+      this.x29_1.vg(-3.5, -16.5);
+      this.x29_1.m16(0.0, -11.0, 3.5, -16.5);
+      this.x29_1.vg(9.0, -15.5);
+      this.x29_1.vg(10.5, 17.0);
+      this.x29_1.m16(0.0, 19.0, -10.5, 17.0);
+      this.x29_1.wg();
+      this.z29_1.q2a(this.x29_1);
+      c.xg(this.z29_1, color(this, st.v24_1));
       c.mg();
-      c.mj(this.k28_1);
-      this.t2b(c, -12.0, -16.5, 12.0, 18.0, st, st.a25_1);
+      c.mj(this.z29_1);
+      this.r2a(c, -12.0, -16.5, 12.0, 18.0, st, st.a25_1);
       c.nz(-12.0, 12.0, 12.0, 15.0, color(this, st.w24_1));
       c.nz(-12.0, 15.0, 12.0, 18.0, color(this, st.x24_1));
       var tmp = -12.0;
@@ -11649,28 +11464,28 @@ var game = function (_) {
       var tmp$ret$2 = new Float32Array([0.0, 0.5, 1.0]);
       c.nz(tmp, tmp_0, 12.0, 19.0, linN(this, tmp_1, 0.0, 12.0, 0.0, tmp_2, tmp$ret$2));
       c.yg();
-      c.xg(poly(this, new Float32Array([-3.5, -16.5, 0.0, -10.5, 3.5, -16.5])), color(this, this.p2b(st.v24_1, 0.4)));
-      this.u2b(c, 0.0, -2.0, 6.0, st, abbr);
+      c.xg(poly(this, new Float32Array([-3.5, -16.5, 0.0, -10.5, 3.5, -16.5])), color(this, this.n2a(st.v24_1, 0.4)));
+      this.s2a(c, 0.0, -2.0, 6.0, st, abbr);
       c.yg();
     }
-    c2c(c, cx, cy, r, st) {
+    c2b(c, cx, cy, r, st) {
       c.mg();
       c.ng(cx, cy);
       c.vz(r / 20.0, r / 20.0);
       var h = st.y24_1;
-      this.i28_1.tg();
-      this.i28_1.ug(-17.0, 8.0);
-      this.i28_1.g19(-19.0, -22.0, 19.0, -22.0, 17.0, 8.0);
-      this.i28_1.vg(15.0, 11.0);
-      this.i28_1.vg(-15.0, 11.0);
-      this.i28_1.wg();
+      this.x29_1.tg();
+      this.x29_1.ug(-17.0, 8.0);
+      this.x29_1.g19(-19.0, -22.0, 19.0, -22.0, 17.0, 8.0);
+      this.x29_1.vg(15.0, 11.0);
+      this.x29_1.vg(-15.0, 11.0);
+      this.x29_1.wg();
       var tmp = -6.0;
       var tmp_0 = -9.0;
       // Inline function 'kotlin.intArrayOf' call
-      var tmp_1 = new Int32Array([this.q2b(h, 0.6), this.q2b(h, 0.1), h, this.p2b(h, 0.45)]);
+      var tmp_1 = new Int32Array([this.o2a(h, 0.6), this.o2a(h, 0.1), h, this.n2a(h, 0.45)]);
       // Inline function 'kotlin.floatArrayOf' call
       var tmp$ret$1 = new Float32Array([0.0, 0.3, 0.6, 1.0]);
-      c.xg(this.i28_1, radN(this, tmp, tmp_0, 36.0, tmp_1, tmp$ret$1));
+      c.xg(this.x29_1, radN(this, tmp, tmp_0, 36.0, tmp_1, tmp$ret$1));
       c.nj(0.0, -19.0, 0.0, -2.0, stroke(this, st.x24_1, 3.2));
       // Inline function 'kotlin.intArrayOf' call
       var indexedObject = new Int32Array([-1, 1]);
@@ -11679,8 +11494,8 @@ var game = function (_) {
       while (inductionVariable < last) {
         var s = indexedObject[inductionVariable];
         inductionVariable = inductionVariable + 1 | 0;
-        this.l28_1.jj(s * 17.0 - 3.0, -2.0, s * 17.0 + 3.0, 12.0);
-        c.l16(this.l28_1, color(this, this.p2b(h, 0.65)));
+        this.a2a_1.jj(s * 17.0 - 3.0, -2.0, s * 17.0 + 3.0, 12.0);
+        c.l16(this.a2a_1, color(this, this.n2a(h, 0.65)));
       }
       c.kj(new RectF(-14.0, 0.0, 14.0, 15.0), 7.0, 7.0, color(this, 1441117327));
       var inductionVariable_0 = -2;
@@ -11702,7 +11517,7 @@ var game = function (_) {
       c.vh(-8.0, -12.0, 2.6, rad(this, -8.0, -12.0, 2.6, -855638017, 0));
       c.yg();
     }
-    d2c(c, cx, cy, r, st) {
+    d2b(c, cx, cy, r, st) {
       c.mg();
       c.ng(cx, cy);
       c.vz(r / 20.0, r / 20.0);
@@ -11714,18 +11529,18 @@ var game = function (_) {
         var s = indexedObject[inductionVariable];
         inductionVariable = inductionVariable + 1 | 0;
         var x = s * 8.5;
-        this.i28_1.tg();
-        this.i28_1.ug(x - 5.5, -18.0);
-        this.i28_1.vg(x + 5.5, -18.0);
-        this.i28_1.vg(x + 4.6, 8.0);
-        this.i28_1.m16(x + 10.0, 11.0, x + 9.0, 17.0);
-        this.i28_1.vg(x - 7.0, 17.0);
-        this.i28_1.m16(x - 8.0, 10.0, x - 4.6, 8.0);
-        this.i28_1.wg();
-        this.k28_1.s2b(this.i28_1);
-        c.xg(this.k28_1, cyl(this, x, 6.0, st.z24_1));
+        this.x29_1.tg();
+        this.x29_1.ug(x - 5.5, -18.0);
+        this.x29_1.vg(x + 5.5, -18.0);
+        this.x29_1.vg(x + 4.6, 8.0);
+        this.x29_1.m16(x + 10.0, 11.0, x + 9.0, 17.0);
+        this.x29_1.vg(x - 7.0, 17.0);
+        this.x29_1.m16(x - 8.0, 10.0, x - 4.6, 8.0);
+        this.x29_1.wg();
+        this.z29_1.q2a(this.x29_1);
+        c.xg(this.z29_1, cyl(this, x, 6.0, st.z24_1));
         c.mg();
-        c.mj(this.k28_1);
+        c.mj(this.z29_1);
         c.nz(x - 10.0, -12.0, x + 10.0, -8.5, cyl(this, x, 6.0, st.x24_1));
         c.nz(x - 10.0, -5.0, x + 10.0, -2.5, cyl(this, x, 6.0, st.x24_1));
         c.yg();
@@ -11737,68 +11552,68 @@ var game = function (_) {
     constructor(ctx, attrs) {
       attrs = attrs === VOID ? null : attrs;
       super(ctx, attrs);
-      this.k2c_1 = null;
-      this.l2c_1 = null;
-      this.m2c_1 = '';
-      this.n2c_1 = ctx.s1w_1.yh_1.gi();
-      this.o2c_1 = new Paint(1);
-      this.p2c_1 = new Paint(3);
+      this.k2b_1 = null;
+      this.l2b_1 = null;
+      this.m2b_1 = '';
+      this.n2b_1 = ctx.s1w_1.yh_1.gi();
+      this.o2b_1 = new Paint(1);
+      this.p2b_1 = new Paint(3);
       var tmp = this;
       // Inline function 'kotlin.apply' call
       var this_0 = new Paint(3);
       this_0.uh(120);
-      tmp.q2c_1 = this_0;
+      tmp.q2b_1 = this_0;
       var tmp_0 = this;
       // Inline function 'kotlin.apply' call
       var this_1 = new Paint(1);
       this_1.zg_1 = -1;
       this_1.nh_1 = Align_CENTER_getInstance();
-      this_1.dj(Companion_getInstance_32().y2b('sans-serif-condensed', 3));
-      tmp_0.r2c_1 = this_1;
+      this_1.dj(Companion_getInstance_32().w2a('sans-serif-condensed', 3));
+      tmp_0.r2b_1 = this_1;
       var tmp_1 = this;
       // Inline function 'kotlin.apply' call
       var this_2 = new Paint(1);
       this_2.zg_1 = -6310968;
       this_2.nh_1 = Align_CENTER_getInstance();
-      this_2.dj(Companion_getInstance_32().y2b('sans-serif-condensed', 1));
+      this_2.dj(Companion_getInstance_32().w2a('sans-serif-condensed', 1));
       this_2.ph_1 = 0.12;
-      tmp_1.s2c_1 = this_2;
-      this.t2c_1 = new Path();
-      this.u2c_1 = new RectF();
-      this.v2c_1 = null;
-      this.w2c_1 = null;
-      this.x2c_1 = null;
-      this.y2c_1 = null;
-      this.z2c_1 = '';
-      this.a2d_1 = true;
-      this.b2d_1 = null;
-      this.c2d_1 = null;
-      this.d2d_1 = null;
-      this.e2d_1 = 0.0;
-      this.f2d_1 = 0.0;
-      this.g2d_1 = 0.0;
-      this.h2d_1 = 0.0;
-      this.i2d_1 = 0.0;
-      this.j2d_1 = 0.0;
+      tmp_1.s2b_1 = this_2;
+      this.t2b_1 = new Path();
+      this.u2b_1 = new RectF();
+      this.v2b_1 = null;
+      this.w2b_1 = null;
+      this.x2b_1 = null;
+      this.y2b_1 = null;
+      this.z2b_1 = '';
+      this.a2c_1 = true;
+      this.b2c_1 = null;
+      this.c2c_1 = null;
+      this.d2c_1 = null;
+      this.e2c_1 = 0.0;
+      this.f2c_1 = 0.0;
+      this.g2c_1 = 0.0;
+      this.h2c_1 = 0.0;
+      this.i2c_1 = 0.0;
+      this.j2c_1 = 0.0;
     }
-    k2d(v) {
-      if (!equals(this.k2c_1, v)) {
-        this.k2c_1 = v;
-        this.a2d_1 = true;
-        this.b29();
+    k2c(v) {
+      if (!equals(this.k2b_1, v)) {
+        this.k2b_1 = v;
+        this.a2c_1 = true;
+        this.k29();
       }
     }
-    l2d(v) {
-      if (!equals(this.l2c_1, v)) {
-        this.l2c_1 = v;
-        this.a2d_1 = true;
-        this.b29();
+    l2c(v) {
+      if (!equals(this.l2b_1, v)) {
+        this.l2b_1 = v;
+        this.a2c_1 = true;
+        this.k29();
       }
     }
-    m2d(v) {
-      if (!(this.m2c_1 === v)) {
-        this.m2c_1 = v;
-        this.b29();
+    m2c(v) {
+      if (!(this.m2b_1 === v)) {
+        this.m2b_1 = v;
+        this.k29();
       }
     }
     oj(w, h, ow, oh) {
@@ -11810,65 +11625,65 @@ var game = function (_) {
       var tmp_2 = new Int32Array([-14007712, -16116704, -16513011]);
       // Inline function 'kotlin.floatArrayOf' call
       var tmp$ret$1 = new Float32Array([0.0, 0.6, 1.0]);
-      tmp.v2c_1 = RadialGradient.uz(cx, tmp_0, tmp_1, tmp_2, tmp$ret$1, TileMode_CLAMP_getInstance());
-      this.w2c_1 = LinearGradient.oz(0.0, 0.0, 0.0, h * 0.85, 1728053247, 16777215, TileMode_CLAMP_getInstance());
-      this.x2c_1 = RadialGradient.e19(cx, h * 0.88, w * 0.55, 1723851775, 12575743, TileMode_CLAMP_getInstance());
-      this.y2c_1 = null;
-      this.a2d_1 = true;
+      tmp.v2b_1 = RadialGradient.uz(cx, tmp_0, tmp_1, tmp_2, tmp$ret$1, TileMode_CLAMP_getInstance());
+      this.w2b_1 = LinearGradient.oz(0.0, 0.0, 0.0, h * 0.85, 1728053247, 16777215, TileMode_CLAMP_getInstance());
+      this.x2b_1 = RadialGradient.e19(cx, h * 0.88, w * 0.55, 1723851775, 12575743, TileMode_CLAMP_getInstance());
+      this.y2b_1 = null;
+      this.a2c_1 = true;
     }
     ej(c) {
       var w = this.ai_1;
       var h = this.bi_1;
-      if (this.k2c_1 == null || this.l2c_1 == null)
+      if (this.k2b_1 == null || this.l2b_1 == null)
         return Unit_instance;
-      if (this.a2d_1) {
+      if (this.a2c_1) {
         rebuild(this);
       }
-      this.o2c_1.eh_1 = this.v2c_1;
-      this.u2c_1.jj(0.0, 0.0, w, h);
-      c.kj(this.u2c_1, 14 * this.n2c_1, 14 * this.n2c_1, this.o2c_1);
-      this.t2c_1.tg();
-      this.t2c_1.ug(w * 0.4, 0.0);
-      this.t2c_1.vg(w * 0.6, 0.0);
-      this.t2c_1.vg(w * 0.98, h * 0.9);
-      this.t2c_1.vg(w * 0.02, h * 0.9);
-      this.t2c_1.wg();
-      this.o2c_1.eh_1 = this.w2c_1;
-      c.xg(this.t2c_1, this.o2c_1);
-      this.o2c_1.eh_1 = this.x2c_1;
-      this.u2c_1.jj(w * 0.02, h * 0.82, w * 0.98, h * 0.99);
-      c.l16(this.u2c_1, this.o2c_1);
-      this.o2c_1.eh_1 = null;
-      this.o2c_1.zg_1 = 1996488704;
-      this.u2c_1.jj(this.f2d_1 - this.j2d_1 * 30.0, this.h2d_1 - h * 0.012, this.f2d_1 + this.j2d_1 * 30.0, this.h2d_1 + h * 0.018);
-      c.l16(this.u2c_1, this.o2c_1);
-      this.u2c_1.jj(this.e2d_1 - this.i2d_1 * 22.0, this.g2d_1 - h * 0.014, this.e2d_1 + this.i2d_1 * 26.0, this.g2d_1 + h * 0.022);
-      c.l16(this.u2c_1, this.o2c_1);
-      var tmp0_safe_receiver = this.c2d_1;
+      this.o2b_1.eh_1 = this.v2b_1;
+      this.u2b_1.jj(0.0, 0.0, w, h);
+      c.kj(this.u2b_1, 14 * this.n2b_1, 14 * this.n2b_1, this.o2b_1);
+      this.t2b_1.tg();
+      this.t2b_1.ug(w * 0.4, 0.0);
+      this.t2b_1.vg(w * 0.6, 0.0);
+      this.t2b_1.vg(w * 0.98, h * 0.9);
+      this.t2b_1.vg(w * 0.02, h * 0.9);
+      this.t2b_1.wg();
+      this.o2b_1.eh_1 = this.w2b_1;
+      c.xg(this.t2b_1, this.o2b_1);
+      this.o2b_1.eh_1 = this.x2b_1;
+      this.u2b_1.jj(w * 0.02, h * 0.82, w * 0.98, h * 0.99);
+      c.l16(this.u2b_1, this.o2b_1);
+      this.o2b_1.eh_1 = null;
+      this.o2b_1.zg_1 = 1996488704;
+      this.u2b_1.jj(this.f2c_1 - this.j2c_1 * 30.0, this.h2c_1 - h * 0.012, this.f2c_1 + this.j2c_1 * 30.0, this.h2c_1 + h * 0.018);
+      c.l16(this.u2b_1, this.o2b_1);
+      this.u2b_1.jj(this.e2c_1 - this.i2c_1 * 22.0, this.g2c_1 - h * 0.014, this.e2c_1 + this.i2c_1 * 26.0, this.g2c_1 + h * 0.022);
+      c.l16(this.u2b_1, this.o2b_1);
+      var tmp0_safe_receiver = this.c2c_1;
       if (tmp0_safe_receiver == null)
         null;
       else {
         // Inline function 'kotlin.let' call
-        c.qz(tmp0_safe_receiver, this.f2d_1 - tmp0_safe_receiver.cz_1 / 2.0, this.h2d_1 - 112.0 * this.j2d_1, this.p2c_1);
+        c.qz(tmp0_safe_receiver, this.f2c_1 - tmp0_safe_receiver.cz_1 / 2.0, this.h2c_1 - 112.0 * this.j2c_1, this.p2b_1);
       }
-      var tmp1_safe_receiver = this.b2d_1;
+      var tmp1_safe_receiver = this.b2c_1;
       if (tmp1_safe_receiver == null)
         null;
       else {
         // Inline function 'kotlin.let' call
-        c.qz(tmp1_safe_receiver, this.e2d_1 - tmp1_safe_receiver.cz_1 / 2.0, this.g2d_1 - 112.0 * this.i2d_1, this.p2c_1);
+        c.qz(tmp1_safe_receiver, this.e2c_1 - tmp1_safe_receiver.cz_1 / 2.0, this.g2c_1 - 112.0 * this.i2c_1, this.p2b_1);
       }
-      this.r2c_1.wh(h * 0.06);
-      c.xh(this.z2c_1, w * 0.5, h * 0.955, this.r2c_1);
-      this.s2c_1.wh(h * 0.026);
-      c.xh(this.m2c_1, w * 0.5, h * 0.99, this.s2c_1);
+      this.r2b_1.wh(h * 0.06);
+      c.xh(this.z2b_1, w * 0.5, h * 0.955, this.r2b_1);
+      this.s2b_1.wh(h * 0.026);
+      c.xh(this.m2b_1, w * 0.5, h * 0.99, this.s2b_1);
     }
   }
   class Resources {
     constructor() {
       this.yh_1 = new DisplayMetrics();
     }
-    g2b(id) {
+    i29(id) {
       return id * this.yh_1.gi();
     }
     m25(name, type, pkg) {
@@ -11877,7 +11692,7 @@ var game = function (_) {
   }
   class Companion_28 {
     constructor() {
-      this.n2d_1 = 0;
+      this.n2c_1 = 0;
     }
   }
   class Context {
@@ -11900,20 +11715,20 @@ var game = function (_) {
       if (v == null)
         this.h22(k);
       else {
-        Store_getInstance().r2d(key(this.s20_1, k), v);
+        Store_getInstance().r2c(key(this.s20_1, k), v);
       }
       return this;
     }
     t20(k, v) {
-      Store_getInstance().r2d(key(this.s20_1, k), v.toString());
+      Store_getInstance().r2c(key(this.s20_1, k), v.toString());
       return this;
     }
     f21(k, v) {
-      Store_getInstance().r2d(key(this.s20_1, k), v.toString());
+      Store_getInstance().r2c(key(this.s20_1, k), v.toString());
       return this;
     }
     h22(k) {
-      Store_getInstance().r2d(key(this.s20_1, k), null);
+      Store_getInstance().r2c(key(this.s20_1, k), null);
       return this;
     }
     u20() {
@@ -11922,7 +11737,7 @@ var game = function (_) {
   class Store {
     constructor() {
       Store_instance = this;
-      this.o2d_1 = HashMap.y5();
+      this.o2c_1 = HashMap.y5();
       var tmp = this;
       var tmp_0;
       try {
@@ -11937,10 +11752,10 @@ var game = function (_) {
         }
         tmp_0 = tmp_1;
       }
-      tmp.p2d_1 = tmp_0;
+      tmp.p2c_1 = tmp_0;
     }
-    q2d(k) {
-      var tmp0_safe_receiver = this.o2d_1.b2(k);
+    q2c(k) {
+      var tmp0_safe_receiver = this.o2c_1.b2(k);
       if (tmp0_safe_receiver == null)
         null;
       else {
@@ -11949,7 +11764,7 @@ var game = function (_) {
       }
       var tmp;
       try {
-        var tmp1_safe_receiver = this.p2d_1;
+        var tmp1_safe_receiver = this.p2c_1;
         // Inline function 'kotlin.js.unsafeCast' call
         tmp = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.getItem(k);
       } catch ($p) {
@@ -11964,21 +11779,21 @@ var game = function (_) {
       }
       return tmp;
     }
-    r2d(k, v) {
+    r2c(k, v) {
       try {
         if (v == null)
-          this.p2d_1.removeItem(k);
+          this.p2c_1.removeItem(k);
         else
-          this.p2d_1.setItem(k, v);
-        this.o2d_1.f5(k);
+          this.p2c_1.setItem(k, v);
+        this.o2c_1.f5(k);
       } catch ($p) {
         if ($p instanceof Error) {
           var e = $p;
           if (v == null)
-            this.o2d_1.f5(k);
+            this.o2c_1.f5(k);
           else {
             // Inline function 'kotlin.collections.set' call
-            this.o2d_1.e5(k, v);
+            this.o2c_1.e5(k, v);
           }
         } else {
           throw $p;
@@ -12019,7 +11834,7 @@ var game = function (_) {
     p1x() {
       return numberToLong(nowMs());
     }
-    d2b() {
+    f29() {
       return numberToLong(nowMs());
     }
   }
@@ -12033,10 +11848,10 @@ var game = function (_) {
   class Companion_29 {
     constructor() {
       Companion_instance_29 = this;
-      this.s2d_1 = new Looper();
+      this.s2c_1 = new Looper();
     }
-    t2d() {
-      return this.s2d_1;
+    t2c() {
+      return this.s2c_1;
     }
   }
   class Looper {
@@ -12046,7 +11861,7 @@ var game = function (_) {
   }
   class HandlerThread {
     constructor(name) {
-      this.p1w_1 = Companion_getInstance_29().t2d();
+      this.p1w_1 = Companion_getInstance_29().t2c();
     }
     l1m() {
     }
@@ -12093,15 +11908,15 @@ var game = function (_) {
   }
   class Companion_30 {
     constructor() {
-      this.u2d_1 = 1.0;
+      this.u2c_1 = 1.0;
     }
   }
   class DisplayMetrics {
     gi() {
-      return Companion_instance_30.u2d_1;
+      return Companion_instance_30.u2c_1;
     }
-    c2b() {
-      return Companion_instance_30.u2d_1;
+    e29() {
+      return Companion_instance_30.u2c_1;
     }
   }
   class Log {
@@ -12120,12 +11935,12 @@ var game = function (_) {
   }
   class Companion_31 {
     constructor() {
-      this.v2d_1 = 0;
-      this.w2d_1 = 1;
-      this.x2d_1 = 2;
-      this.y2d_1 = 3;
-      this.z2d_1 = 5;
-      this.a2e_1 = 6;
+      this.v2c_1 = 0;
+      this.w2c_1 = 1;
+      this.x2c_1 = 2;
+      this.y2c_1 = 3;
+      this.z2c_1 = 5;
+      this.a2d_1 = 6;
     }
   }
   class MotionEvent {
@@ -12136,10 +11951,10 @@ var game = function (_) {
       this.w1x_1 = xs;
       this.x1x_1 = ys;
     }
-    n2b() {
+    q29() {
       return this.w1x_1[0];
     }
-    o2b() {
+    r29() {
       return this.x1x_1[0];
     }
     y1x(i) {
@@ -12158,22 +11973,22 @@ var game = function (_) {
   class AudioEngine {
     constructor() {
       AudioEngine_instance = this;
-      this.b2e_1 = null;
-      this.d2e_1 = HashMap.y5();
-      this.e2e_1 = HashMap.y5();
-      this.f2e_1 = HashSet.p7();
-      this.g2e_1 = false;
+      this.b2d_1 = null;
+      this.d2d_1 = HashMap.y5();
+      this.e2d_1 = HashMap.y5();
+      this.f2d_1 = HashSet.p7();
+      this.g2d_1 = false;
     }
-    h2e() {
-      var tmp = this.c2e_1;
+    h2d() {
+      var tmp = this.c2d_1;
       if (!(tmp == null))
         return tmp;
       else {
         throwUninitializedPropertyAccessException('output');
       }
     }
-    i2e() {
-      if (this.b2e_1 == null) {
+    i2d() {
+      if (this.b2d_1 == null) {
         var tmp0_elvis_lhs = window.AudioContext || window.webkitAudioContext;
         var tmp;
         if (tmp0_elvis_lhs == null) {
@@ -12182,17 +11997,17 @@ var game = function (_) {
           tmp = tmp0_elvis_lhs;
         }
         var c = tmp;
-        this.b2e_1 = new c({latencyHint: 'interactive'});
-        var g = this.b2e_1.createGain();
-        g.connect(this.b2e_1.destination);
+        this.b2d_1 = new c({latencyHint: 'interactive'});
+        var g = this.b2d_1.createGain();
+        g.connect(this.b2d_1.destination);
         var tmp_0 = this;
         // Inline function 'kotlin.js.unsafeCast' call
-        tmp_0.c2e_1 = g;
+        tmp_0.c2d_1 = g;
       }
-      return this.b2e_1;
+      return this.b2d_1;
     }
-    j2e() {
-      var tmp0_elvis_lhs = this.i2e();
+    j2d() {
+      var tmp0_elvis_lhs = this.i2d();
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -12200,37 +12015,37 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var c = tmp;
-      if (c.state != 'running' && !this.g2e_1) {
+      if (c.state != 'running' && !this.g2d_1) {
         c.resume();
       }
     }
-    k2e(h) {
-      this.g2e_1 = h;
-      if (this.b2e_1 == null)
+    k2d(h) {
+      this.g2d_1 = h;
+      if (this.b2d_1 == null)
         return Unit_instance;
       if (h)
-        this.b2e_1.suspend();
+        this.b2d_1.suspend();
       else
-        this.b2e_1.resume();
+        this.b2d_1.resume();
     }
-    l2e() {
-      return this.b2e_1 != null && this.b2e_1.state == 'running' ? this.b2e_1 : null;
+    l2d() {
+      return this.b2d_1 != null && this.b2d_1.state == 'running' ? this.b2d_1 : null;
     }
-    m2e() {
+    m2d() {
       var tmp;
-      if (this.b2e_1 == null) {
+      if (this.b2d_1 == null) {
         tmp = 0.0;
       } else {
         // Inline function 'kotlin.js.unsafeCast' call
-        tmp = this.b2e_1.currentTime;
+        tmp = this.b2d_1.currentTime;
       }
       return tmp;
     }
-    n2e(id) {
-      return this.d2e_1.b2(id);
+    n2d(id) {
+      return this.d2d_1.b2(id);
     }
-    o2e(id) {
-      var tmp0_elvis_lhs = this.i2e();
+    o2d(id) {
+      var tmp0_elvis_lhs = this.i2d();
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -12241,11 +12056,11 @@ var game = function (_) {
       var tmp_0;
       // Inline function 'kotlin.collections.contains' call
       // Inline function 'kotlin.collections.containsKey' call
-      var this_0 = this.d2e_1;
+      var this_0 = this.d2d_1;
       if ((isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).z1(id)) {
         tmp_0 = true;
       } else {
-        tmp_0 = !this.f2e_1.p(id);
+        tmp_0 = !this.f2d_1.p(id);
       }
       if (tmp_0)
         return Unit_instance;
@@ -12253,16 +12068,16 @@ var game = function (_) {
       var decoded = AudioEngine$load$lambda_0(id);
       window.fetch('audio/' + raw_getInstance().ul_1.b2(id)).then(AudioEngine$load$lambda_1).then(AudioEngine$load$lambda_2(c, decoded, failed)).catch(failed);
     }
-    p2e(id, then) {
+    p2d(id, then) {
       // Inline function 'kotlin.collections.contains' call
       // Inline function 'kotlin.collections.containsKey' call
-      var this_0 = this.d2e_1;
+      var this_0 = this.d2d_1;
       if ((isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).z1(id)) {
         then();
         return Unit_instance;
       }
       // Inline function 'kotlin.collections.getOrPut' call
-      var this_1 = this.e2e_1;
+      var this_1 = this.e2d_1;
       var value = this_1.b2(id);
       var tmp;
       if (value == null) {
@@ -12273,10 +12088,10 @@ var game = function (_) {
         tmp = value;
       }
       tmp.p(then);
-      this.o2e(id);
+      this.o2d(id);
     }
-    q2e(id) {
-      this.d2e_1.f5(id);
+    q2d(id) {
+      this.d2d_1.f5(id);
     }
   }
   class Color {
@@ -12316,7 +12131,7 @@ var game = function (_) {
       var v = toLong(substring_0(s, 1), 16);
       return s.length === 7 ? convertToInt(bitwiseOr(v, new Long(-16777216, 0))) : convertToInt(v);
     }
-    r2e(c) {
+    r2d(c) {
       var hit = this.ri_1.get(c);
       if (hit != null) {
         // Inline function 'kotlin.js.unsafeCast' call
@@ -12379,16 +12194,16 @@ var game = function (_) {
       top = top === VOID ? 0 : top;
       right = right === VOID ? 0 : right;
       bottom = bottom === VOID ? 0 : bottom;
-      this.s2e_1 = left;
-      this.t2e_1 = top;
-      this.u2e_1 = right;
-      this.v2e_1 = bottom;
+      this.s2d_1 = left;
+      this.t2d_1 = top;
+      this.u2d_1 = right;
+      this.v2d_1 = bottom;
     }
     q19() {
-      return this.u2e_1 - this.s2e_1 | 0;
+      return this.u2d_1 - this.s2d_1 | 0;
     }
     r19() {
-      return this.v2e_1 - this.t2e_1 | 0;
+      return this.v2d_1 - this.t2d_1 | 0;
     }
   }
   class Matrix {
@@ -12415,7 +12230,7 @@ var game = function (_) {
   }
   class TileMode extends Enum {}
   class Shader {
-    static w2e() {
+    static w2d() {
       var $this = createThis(this);
       $this.e1m_1 = null;
       $this.f1m_1 = null;
@@ -12424,7 +12239,7 @@ var game = function (_) {
     g1m(m) {
       this.f1m_1 = m;
     }
-    x2e(g, colors, pos) {
+    x2d(g, colors, pos) {
       var n = colors.length;
       var last = 0.0;
       var inductionVariable = 0;
@@ -12438,7 +12253,7 @@ var game = function (_) {
           // Inline function 'kotlin.math.min' call
           var b = Math.max(a, p);
           last = Math.min(1.0, b);
-          g.addColorStop(last, Color_getInstance().r2e(colors[i]));
+          g.addColorStop(last, Color_getInstance().r2d(colors[i]));
         }
          while (inductionVariable < n);
       this.e1m_1 = g;
@@ -12446,8 +12261,8 @@ var game = function (_) {
   }
   class LinearGradient extends Shader {
     static mz(x0, y0, x1, y1, colors, pos, tile) {
-      var $this = this.w2e();
-      $this.x2e(get_scratch().createLinearGradient(ok(x0), ok(y0), ok(x1), ok(y1)), colors, pos);
+      var $this = this.w2d();
+      $this.x2d(get_scratch().createLinearGradient(ok(x0), ok(y0), ok(x1), ok(y1)), colors, pos);
       return $this;
     }
     static oz(x0, y0, x1, y1, c0, c1, tile) {
@@ -12458,7 +12273,7 @@ var game = function (_) {
   }
   class RadialGradient extends Shader {
     static uz(cx, cy, r, colors, pos, tile) {
-      var $this = this.w2e();
+      var $this = this.w2d();
       var tmp = ok(cx);
       var tmp_0 = ok(cy);
       var tmp_1 = ok(cx);
@@ -12466,7 +12281,7 @@ var game = function (_) {
       // Inline function 'kotlin.math.max' call
       var b = ok(r);
       var tmp$ret$0 = Math.max(1.0E-4, b);
-      $this.x2e(get_scratch().createRadialGradient(tmp, tmp_0, 0, tmp_1, tmp_2, tmp$ret$0), colors, pos);
+      $this.x2d(get_scratch().createRadialGradient(tmp, tmp_0, 0, tmp_1, tmp_2, tmp$ret$0), colors, pos);
       return $this;
     }
     static e19(cx, cy, r, c0, c1, tile) {
@@ -12477,7 +12292,7 @@ var game = function (_) {
   }
   class BitmapShader extends Shader {
     static m1z(bitmap, tileX, tileY) {
-      var $this = this.w2e();
+      var $this = this.w2d();
       $this.j1z_1 = bitmap;
       $this.k1z_1 = tileX;
       $this.l1z_1 = tileY;
@@ -12488,45 +12303,45 @@ var game = function (_) {
   class PorterDuffColorFilter extends ColorFilter {
     constructor(color, mode) {
       super();
-      this.y2e_1 = color;
-      this.z2e_1 = mode;
+      this.y2d_1 = color;
+      this.z2d_1 = mode;
     }
   }
   class LightingColorFilter extends ColorFilter {
     constructor(mul, add) {
       super();
-      this.a2f_1 = mul;
-      this.b2f_1 = add;
+      this.a2e_1 = mul;
+      this.b2e_1 = add;
     }
   }
   class ColorMatrix {
     constructor(values) {
-      this.c2f_1 = values;
+      this.c2e_1 = values;
     }
   }
   class ColorMatrixColorFilter extends ColorFilter {
     constructor(m) {
       super();
-      this.d2f_1 = m.c2f_1[18];
+      this.d2e_1 = m.c2e_1[18];
     }
   }
   class Mode extends Enum {
     constructor(name, ordinal, css) {
       super(name, ordinal);
-      this.g2f_1 = css;
+      this.g2e_1 = css;
     }
   }
   class PorterDuffXfermode {
     constructor(mode) {
-      this.h2f_1 = mode;
+      this.h2e_1 = mode;
     }
   }
   class PathEffect {}
   class DashPathEffect extends PathEffect {
     constructor(intervals, phase) {
       super();
-      this.i2f_1 = intervals;
-      this.j2f_1 = phase;
+      this.i2e_1 = intervals;
+      this.j2e_1 = phase;
     }
   }
   class Companion_32 {
@@ -12542,49 +12357,49 @@ var game = function (_) {
       this.bj_1 = new Typeface('Roboto,"Helvetica Neue",Arial,sans-serif', true, false);
       this.cj_1 = this.aj_1;
     }
-    y2b(name, style) {
+    w2a(name, style) {
       return new Typeface(!(name == null) && contains(name, 'condensed') ? 'sans-serif-condensed,"Roboto Condensed","HelveticaNeue-CondensedBold","Avenir Next Condensed","Arial Narrow","Bahnschrift SemiCondensed",Arial,sans-serif' : 'Roboto,"Helvetica Neue",Arial,sans-serif', !((style & 1) === 0), !((style & 2) === 0));
     }
     f19(t, style) {
-      var tmp1_elvis_lhs = t == null ? null : t.k2f_1;
+      var tmp1_elvis_lhs = t == null ? null : t.k2e_1;
       return new Typeface(tmp1_elvis_lhs == null ? 'Roboto,"Helvetica Neue",Arial,sans-serif' : tmp1_elvis_lhs, !((style & 1) === 0), !((style & 2) === 0));
     }
   }
   class Typeface {
     constructor(family, bold, italic) {
       Companion_getInstance_32();
-      this.k2f_1 = family;
-      this.l2f_1 = bold;
-      this.m2f_1 = italic;
+      this.k2e_1 = family;
+      this.l2e_1 = bold;
+      this.m2e_1 = italic;
     }
   }
   class Style extends Enum {}
   class Cap extends Enum {
     constructor(name, ordinal, css) {
       super(name, ordinal);
-      this.p2f_1 = css;
+      this.p2e_1 = css;
     }
   }
   class Join extends Enum {
     constructor(name, ordinal, css) {
       super(name, ordinal);
-      this.s2f_1 = css;
+      this.s2e_1 = css;
     }
   }
   class Align extends Enum {
     constructor(name, ordinal, css) {
       super(name, ordinal);
-      this.v2f_1 = css;
+      this.v2e_1 = css;
     }
   }
   class Companion_33 {
     constructor() {
-      this.w2f_1 = 1;
-      this.x2f_1 = 2;
-      this.y2f_1 = 4;
-      this.z2f_1 = 64;
-      this.a2g_1 = 128;
-      this.b2g_1 = '';
+      this.w2e_1 = 1;
+      this.x2e_1 = 2;
+      this.y2e_1 = 4;
+      this.z2e_1 = 64;
+      this.a2f_1 = 128;
+      this.b2f_1 = '';
     }
   }
   class Paint {
@@ -12615,7 +12430,7 @@ var game = function (_) {
     uh(v) {
       this.zg_1 = this.zg_1 & 16777215 | v << 24;
     }
-    c2g() {
+    c2f() {
       return this.zg_1 >>> 24 | 0;
     }
     wh(v) {
@@ -12630,17 +12445,17 @@ var game = function (_) {
         this.th_1 = null;
       }
     }
-    d2g() {
+    d2f() {
       var tmp0_elvis_lhs = this.th_1;
       var tmp;
       if (tmp0_elvis_lhs == null) {
         // Inline function 'kotlin.run' call
         var tmp0_elvis_lhs_0 = this.rh_1;
         var t = tmp0_elvis_lhs_0 == null ? Companion_getInstance_32().aj_1 : tmp0_elvis_lhs_0;
-        var tmp_0 = (t.m2f_1 ? 'italic ' : '') + (t.l2f_1 || this.sh_1 ? 'bold ' : '');
+        var tmp_0 = (t.m2e_1 ? 'italic ' : '') + (t.l2e_1 || this.sh_1 ? 'bold ' : '');
         // Inline function 'kotlin.math.floor' call
         var x = this.qh_1 * 20.0 + 0.5;
-        var s = tmp_0 + (Math.floor(x) / 20.0).toString() + 'px ' + t.k2f_1;
+        var s = tmp_0 + (Math.floor(x) / 20.0).toString() + 'px ' + t.k2e_1;
         this.th_1 = s;
         tmp = s;
       } else {
@@ -12649,9 +12464,9 @@ var game = function (_) {
       return tmp;
     }
     z18(s) {
-      if (!(Companion_instance_33.b2g_1 === this.d2g())) {
-        Companion_instance_33.b2g_1 = this.d2g();
-        get_scratch().font = this.d2g();
+      if (!(Companion_instance_33.b2f_1 === this.d2f())) {
+        Companion_instance_33.b2f_1 = this.d2f();
+        get_scratch().font = this.d2f();
       }
       // Inline function 'kotlin.js.unsafeCast' call
       return get_scratch().measureText(s).width + this.ph_1 * this.qh_1 * s.length;
@@ -12671,7 +12486,7 @@ var game = function (_) {
       this.qg_1 = 0.0;
       this.rg_1 = 0.0;
     }
-    s2b(o) {
+    q2a(o) {
       this.tg();
       if (o.pg_1 != null)
         this.pg_1 = scratchPath(o.pg_1);
@@ -12707,17 +12522,17 @@ var game = function (_) {
         this.pg_1.closePath();
       }
     }
-    x2b(x, y, r, d) {
+    v2a(x, y, r, d) {
       q(this).moveTo(x + r, y);
       // Inline function 'kotlin.math.max' call
       var tmp$ret$0 = Math.max(0.0, r);
       this.pg_1.arc(x, y, tmp$ret$0, 0, 2 * 3.141592653589793);
       this.pg_1.closePath();
     }
-    w2b(r, d) {
-      return this.e2g(r.fj_1, r.gj_1, r.hj_1, r.ij_1, d);
+    u2a(r, d) {
+      return this.e2f(r.fj_1, r.gj_1, r.hj_1, r.ij_1, d);
     }
-    e2g(l, t, r, b, d) {
+    e2f(l, t, r, b, d) {
       q(this).moveTo(r, (t + b) / 2);
       var tmp = (l + r) / 2;
       var tmp_0 = (t + b) / 2;
@@ -12731,9 +12546,9 @@ var game = function (_) {
       this.pg_1.closePath();
     }
     lj(r, rx, ry, d) {
-      return this.f2g(r.fj_1, r.gj_1, r.hj_1, r.ij_1, rx, ry, d);
+      return this.f2f(r.fj_1, r.gj_1, r.hj_1, r.ij_1, rx, ry, d);
     }
-    f2g(l, t, r, b, rx, ry, d) {
+    f2f(l, t, r, b, rx, ry, d) {
       return roundRect(q(this), l, t, r, b, rx, ry);
     }
   }
@@ -12772,7 +12587,7 @@ var game = function (_) {
       if (this.jz_1)
         return Unit_instance;
       this.jz_1 = true;
-      MeshGl_getInstance().u2g(this);
+      MeshGl_getInstance().u2f(this);
       this.ez_1.width = 0;
       this.ez_1.height = 0;
     }
@@ -12782,7 +12597,7 @@ var game = function (_) {
       this.fz_1.setTransform(1, 0, 0, 1, 0, 0);
       this.fz_1.clearRect(0, 0, this.cz_1, this.dz_1);
       if (!(c === 0)) {
-        this.fz_1.fillStyle = Color_getInstance().r2e(c);
+        this.fz_1.fillStyle = Color_getInstance().r2d(c);
         this.fz_1.fillRect(0, 0, this.cz_1, this.dz_1);
       }
       this.fz_1.restore();
@@ -12840,24 +12655,24 @@ var game = function (_) {
   class VertexMode extends Enum {}
   class Layer_0 {
     constructor(parent, el, x, y, w, h, alpha) {
-      this.w2g_1 = parent;
-      this.x2g_1 = el;
-      this.y2g_1 = x;
-      this.z2g_1 = y;
-      this.a2h_1 = w;
-      this.b2h_1 = h;
-      this.c2h_1 = alpha;
+      this.w2f_1 = parent;
+      this.x2f_1 = el;
+      this.y2f_1 = x;
+      this.z2f_1 = y;
+      this.a2g_1 = w;
+      this.b2g_1 = h;
+      this.c2g_1 = alpha;
     }
   }
   class Companion_36 {
     constructor() {
       Companion_instance_36 = this;
-      this.d2h_1 = new Paint();
-      this.e2h_1 = ArrayList.o1();
+      this.d2g_1 = new Paint();
+      this.e2g_1 = ArrayList.o1();
     }
   }
   class Canvas {
-    static i2h(ctx, width, height) {
+    static i2g(ctx, width, height) {
       Companion_getInstance_36();
       var $this = createThis(this);
       $this.uf_1 = ctx;
@@ -12882,11 +12697,11 @@ var game = function (_) {
     }
     static bz(b) {
       Companion_getInstance_36();
-      var $this = this.i2h(b.fz_1, b.cz_1, b.dz_1);
+      var $this = this.i2g(b.fz_1, b.cz_1, b.dz_1);
       b.gz_1 = b.gz_1 + 1 | 0;
       return $this;
     }
-    j2h() {
+    j2g() {
       if (this.hg_1) {
         flushMeshes(this);
       }
@@ -12906,16 +12721,16 @@ var game = function (_) {
       var l = removeLastOrNull(this.ig_1);
       this.uf_1.restore();
       if (!(l == null)) {
-        this.uf_1 = l.w2g_1;
+        this.uf_1 = l.w2f_1;
         this.uf_1.save();
         this.uf_1.setTransform(1, 0, 0, 1, 0, 0);
-        this.uf_1.globalAlpha = l.c2h_1;
+        this.uf_1.globalAlpha = l.c2g_1;
         this.uf_1.globalCompositeOperation = 'source-over';
-        this.uf_1.drawImage(l.x2g_1, 0, 0, l.a2h_1, l.b2h_1, l.y2g_1, l.z2g_1, l.a2h_1, l.b2h_1);
+        this.uf_1.drawImage(l.x2f_1, 0, 0, l.a2g_1, l.b2g_1, l.y2f_1, l.z2f_1, l.a2g_1, l.b2g_1);
         this.uf_1.restore();
-        var tmp = Companion_getInstance_36().e2h_1;
+        var tmp = Companion_getInstance_36().e2g_1;
         // Inline function 'kotlin.js.unsafeCast' call
-        var tmp$ret$0 = l.x2g_1;
+        var tmp$ret$0 = l.x2f_1;
         tmp.p(tmp$ret$0);
       }
       forget(this);
@@ -12940,7 +12755,7 @@ var game = function (_) {
       var tmp_0 = r == null ? null : r.gj_1;
       var tmp_1 = r == null ? null : r.hj_1;
       var tmp_2 = r == null ? null : r.ij_1;
-      var tmp5_elvis_lhs = p == null ? null : p.c2g();
+      var tmp5_elvis_lhs = p == null ? null : p.c2f();
       return layer(this, tmp, tmp_0, tmp_1, tmp_2, (tmp5_elvis_lhs == null ? 255 : tmp5_elvis_lhs) / 255.0);
     }
     a19(l, t, r, b, a) {
@@ -12969,12 +12784,12 @@ var game = function (_) {
       }
       this.uf_1.rotate(d * 3.141592653589793 / 180);
     }
-    v2b(d, px, py) {
+    t2a(d, px, py) {
       this.ng(px, py);
       this.uf_1.rotate(d * 3.141592653589793 / 180);
       this.uf_1.translate(-px, -py);
     }
-    l2b(l, t, r, b) {
+    o29(l, t, r, b) {
       if (this.hg_1) {
         flushMeshes(this);
       }
@@ -13002,7 +12817,7 @@ var game = function (_) {
       this.uf_1.setTransform(1, 0, 0, 1, 0, 0);
       this.uf_1.globalAlpha = 1;
       this.uf_1.globalCompositeOperation = 'source-over';
-      this.uf_1.fillStyle = Color_getInstance().r2e(c);
+      this.uf_1.fillStyle = Color_getInstance().r2d(c);
       this.uf_1.fillRect(0, 0, this.vf_1, this.wf_1);
       this.uf_1.restore();
       forget(this);
@@ -13018,7 +12833,7 @@ var game = function (_) {
       }
       if (tmp_0) {
         var tmp1_safe_receiver = p.fh_1;
-        tmp = !equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.h2f_1, Mode_DST_IN_getInstance());
+        tmp = !equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.h2e_1, Mode_DST_IN_getInstance());
       } else {
         tmp = false;
       }
@@ -13049,7 +12864,7 @@ var game = function (_) {
       this.uf_1.arc(x, y, r, 0, 2 * 3.141592653589793);
       paintPath(this, p);
     }
-    k2h(l, t, r, b, p) {
+    k2g(l, t, r, b, p) {
       // Inline function 'kotlin.math.abs' call
       var x = r - l;
       var rx = Math.abs(x) / 2;
@@ -13063,12 +12878,12 @@ var game = function (_) {
       paintPath(this, p);
     }
     l16(r, p) {
-      return this.k2h(r.fj_1, r.gj_1, r.hj_1, r.ij_1, p);
+      return this.k2g(r.fj_1, r.gj_1, r.hj_1, r.ij_1, p);
     }
     y18(r, start, sweep, useCenter, p) {
-      return this.l2h(r.fj_1, r.gj_1, r.hj_1, r.ij_1, start, sweep, useCenter, p);
+      return this.l2g(r.fj_1, r.gj_1, r.hj_1, r.ij_1, start, sweep, useCenter, p);
     }
-    l2h(l, t, r, b, start, sweep, useCenter, p) {
+    l2g(l, t, r, b, start, sweep, useCenter, p) {
       // Inline function 'kotlin.math.abs' call
       var x = r - l;
       var rx = Math.abs(x) / 2;
@@ -13141,7 +12956,7 @@ var game = function (_) {
       } else {
         setFill(this, p);
       }
-      var f = p.d2g();
+      var f = p.d2f();
       if (!(f === this.bg_1)) {
         this.bg_1 = f;
         this.uf_1.font = f;
@@ -13149,7 +12964,7 @@ var game = function (_) {
       var align = !(p.ph_1 === 0.0) ? Align_LEFT_getInstance() : p.nh_1;
       if (!align.equals(this.cg_1)) {
         this.cg_1 = align;
-        this.uf_1.textAlign = align.v2f_1;
+        this.uf_1.textAlign = align.v2e_1;
       }
       if (!(p.ph_1 === 0.0)) {
         var gap = p.ph_1 * p.qh_1;
@@ -13203,7 +13018,7 @@ var game = function (_) {
       return image(this, b, dst.fj_1, dst.gj_1, dst.q19(), dst.r19(), p);
     }
     p1z(b, src, dst, p) {
-      return image(this, b, dst.s2e_1, dst.t2e_1, dst.q19(), dst.r19(), p);
+      return image(this, b, dst.s2d_1, dst.t2d_1, dst.q19(), dst.r19(), p);
     }
     x1y(mode, n, v, vo, t, to, c, co, idx, io, ni, p) {
       var tmp = p.eh_1;
@@ -13220,7 +13035,7 @@ var game = function (_) {
       var tmp_2 = ensureNotNull(t);
       var tmp_3;
       if (f instanceof LightingColorFilter) {
-        tmp_3 = f.a2f_1;
+        tmp_3 = f.a2e_1;
       } else {
         tmp_3 = -1;
       }
@@ -13296,9 +13111,9 @@ var game = function (_) {
   class Companion_38 {
     constructor() {
       Companion_instance_38 = this;
-      this.m2h_1 = 1.6777216E7;
-      this.n2h_1 = 1.5525485E7;
-      this.o2h_1 = 1502.0;
+      this.m2g_1 = 1.6777216E7;
+      this.n2g_1 = 1.5525485E7;
+      this.o2g_1 = 1502.0;
       var tmp = this;
       // Inline function 'kotlin.also' call
       var this_0 = new Float64Array(49);
@@ -13311,7 +13126,7 @@ var game = function (_) {
           this_0[i] = this_0[i - 1 | 0] * 2;
         }
          while (inductionVariable <= 48);
-      tmp.p2h_1 = this_0;
+      tmp.p2g_1 = this_0;
     }
   }
   class Random_0 {
@@ -13321,9 +13136,9 @@ var game = function (_) {
       this.r16_1 = 0.0;
       this.s16_1 = 0.0;
       this.t16_1 = NaN;
-      this.q2h(seed);
+      this.q2g(seed);
     }
-    q2h(seed) {
+    q2g(seed) {
       var tmp = bitwiseXor(seed, new Long(-554899859, 5));
       // Inline function 'kotlin.Long.minus' call
       var this_0 = new Long(0, 65536);
@@ -13363,14 +13178,14 @@ var game = function (_) {
     }
   }
   class JSONException extends Exception {
-    static t2h(m) {
+    static t2g(m) {
       var $this = this.s2(m);
-      captureStack($this, $this.s2h_1);
+      captureStack($this, $this.s2g_1);
       return $this;
     }
   }
   class JSONObject {
-    static u2h(raw) {
+    static u2g(raw) {
       var $this = createThis(this);
       $this.g23_1 = raw;
       return $this;
@@ -13378,10 +13193,10 @@ var game = function (_) {
     static m23() {
       // Inline function 'kotlin.js.unsafeCast' call
       var tmp$ret$0 = {};
-      return this.u2h(tmp$ret$0);
+      return this.u2g(tmp$ret$0);
     }
     static h23(s) {
-      return this.u2h(parse_0(s));
+      return this.u2g(parse_0(s));
     }
     c26(k) {
       return this.g23_1[k] !== undefined;
@@ -13389,11 +13204,11 @@ var game = function (_) {
     j23(k) {
       return wrap(this.g23_1[k]);
     }
-    q2d(k) {
+    q2c(k) {
       var tmp0_elvis_lhs = this.j23(k);
       var tmp;
       if (tmp0_elvis_lhs == null) {
-        throw JSONException.t2h('No value for ' + k);
+        throw JSONException.t2g('No value for ' + k);
       } else {
         tmp = tmp0_elvis_lhs;
       }
@@ -13404,18 +13219,18 @@ var game = function (_) {
       return this;
     }
     k23(k) {
-      return toString_1(this.q2d(k));
+      return toString_1(this.q2c(k));
     }
     o26(k) {
-      var tmp = this.q2d(k);
+      var tmp = this.q2c(k);
       return numberToInt(isNumber(tmp) ? tmp : THROW_CCE());
     }
     i23(k) {
-      var tmp = this.q2d(k);
+      var tmp = this.q2c(k);
       return tmp instanceof JSONArray ? tmp : THROW_CCE();
     }
     x26(k) {
-      var tmp = this.q2d(k);
+      var tmp = this.q2c(k);
       return tmp instanceof JSONObject ? tmp : THROW_CCE();
     }
     b26(k, d) {
@@ -13456,7 +13271,7 @@ var game = function (_) {
     }
   }
   class JSONArray {
-    static v2h(raw) {
+    static v2g(raw) {
       var $this = createThis(this);
       $this.o23_1 = raw;
       return $this;
@@ -13464,20 +13279,20 @@ var game = function (_) {
     static p23() {
       // Inline function 'kotlin.js.unsafeCast' call
       var tmp$ret$0 = [];
-      return this.v2h(tmp$ret$0);
+      return this.v2g(tmp$ret$0);
     }
     q23() {
       // Inline function 'kotlin.js.unsafeCast' call
       return this.o23_1.length;
     }
-    w2h(i) {
+    w2g(i) {
       return wrap(this.o23_1[i]);
     }
     w(i) {
-      var tmp0_elvis_lhs = this.w2h(i);
+      var tmp0_elvis_lhs = this.w2g(i);
       var tmp;
       if (tmp0_elvis_lhs == null) {
-        throw JSONException.t2h('No value at ' + i);
+        throw JSONException.t2g('No value at ' + i);
       } else {
         tmp = tmp0_elvis_lhs;
       }
@@ -13561,27 +13376,27 @@ var game = function (_) {
   }
   class ViewHost {
     constructor(el, view) {
-      this.x2h_1 = el;
-      this.y2h_1 = view;
-      this.z2h_1 = true;
-      this.a2i_1 = null;
-      this.b2i_1 = new Touches(this.x2h_1);
+      this.x2g_1 = el;
+      this.y2g_1 = view;
+      this.z2g_1 = true;
+      this.a2h_1 = null;
+      this.b2h_1 = new Touches(this.x2g_1);
       loop(this, 0.0);
     }
-    c2i(kind, e) {
-      var r = this.x2h_1.getBoundingClientRect();
+    c2h(kind, e) {
+      var r = this.x2g_1.getBoundingClientRect();
       // Inline function 'kotlin.js.unsafeCast' call
-      var tmp$ret$0 = this.x2h_1.width / r.width;
-      var tmp0_safe_receiver = this.b2i_1.h2i(kind, e, tmp$ret$0);
+      var tmp$ret$0 = this.x2g_1.width / r.width;
+      var tmp0_safe_receiver = this.b2h_1.h2h(kind, e, tmp$ret$0);
       if (tmp0_safe_receiver == null)
         null;
       else {
         // Inline function 'kotlin.let' call
-        this.y2h_1.pj(tmp0_safe_receiver);
+        this.y2g_1.pj(tmp0_safe_receiver);
       }
     }
     wg() {
-      this.z2h_1 = false;
+      this.z2g_1 = false;
     }
   }
   class Companion_39 {
@@ -13598,22 +13413,22 @@ var game = function (_) {
         var tmp$ret$0 = Color_getInstance().si(item);
         destination.p(tmp$ret$0);
       }
-      tmp.d2l_1 = destination;
+      tmp.d2k_1 = destination;
     }
   }
   class Customise {
     constructor(ctx, el) {
       Companion_getInstance_39();
-      this.v2k_1 = ctx;
-      this.w2k_1 = new TeamPreviewView(this.v2k_1);
-      this.x2k_1 = new ViewHost(el, this.w2k_1);
-      this.y2k_1 = TeamStyleStore_getInstance().l26(this.v2k_1);
-      this.z2k_1 = this.y2k_1;
-      this.a2l_1 = TeamStyleStore_getInstance().o25(_get_base__d46q3e(this));
-      this.b2l_1 = HashMap.y5();
-      this.c2l_1 = new Paint(1);
+      this.v2j_1 = ctx;
+      this.w2j_1 = new TeamPreviewView(this.v2j_1);
+      this.x2j_1 = new ViewHost(el, this.w2j_1);
+      this.y2j_1 = TeamStyleStore_getInstance().l26(this.v2j_1);
+      this.z2j_1 = this.y2j_1;
+      this.a2k_1 = TeamStyleStore_getInstance().o25(_get_base__d46q3e(this));
+      this.b2k_1 = HashMap.y5();
+      this.c2k_1 = new Paint(1);
     }
-    e2l() {
+    e2k() {
       var tmp = to('state', Customise$api$lambda(this));
       var tmp_0 = to('club', Customise$api$lambda_0(this));
       var tmp_1 = to('colour', Customise$api$lambda_1(this));
@@ -13680,8 +13495,8 @@ var game = function (_) {
   }
   class Companion_40 {
     constructor() {
-      this.z2l_1 = 14;
-      this.a2m_1 = 4;
+      this.z2k_1 = 14;
+      this.a2l_1 = 4;
     }
   }
   class AudioAttributes {}
@@ -13702,11 +13517,11 @@ var game = function (_) {
   }
   class Stream {
     constructor(id, src, left, right, priority) {
-      this.b2m_1 = id;
-      this.c2m_1 = src;
-      this.d2m_1 = left;
-      this.e2m_1 = right;
-      this.f2m_1 = priority;
+      this.b2l_1 = id;
+      this.c2l_1 = src;
+      this.d2l_1 = left;
+      this.e2l_1 = right;
+      this.f2l_1 = priority;
     }
   }
   class SoundPool {
@@ -13722,11 +13537,11 @@ var game = function (_) {
     }
     y1v(c, res, priority) {
       var tmp = AudioEngine_getInstance();
-      tmp.p2e(res, SoundPool$load$lambda(this, res));
+      tmp.p2d(res, SoundPool$load$lambda(this, res));
       return res;
     }
     h1w(id, l, r, priority, loop, rate) {
-      var tmp0_elvis_lhs = AudioEngine_getInstance().l2e();
+      var tmp0_elvis_lhs = AudioEngine_getInstance().l2d();
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return 0;
@@ -13734,7 +13549,7 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var ctx = tmp;
-      var tmp1_elvis_lhs = AudioEngine_getInstance().n2e(id);
+      var tmp1_elvis_lhs = AudioEngine_getInstance().n2d(id);
       var tmp_0;
       if (tmp1_elvis_lhs == null) {
         return 0;
@@ -13750,7 +13565,7 @@ var game = function (_) {
         var _iterator__ex2g4s = tmp0.t();
         while (_iterator__ex2g4s.u()) {
           var element = _iterator__ex2g4s.v();
-          if (element.f2m_1 <= priority) {
+          if (element.f2l_1 <= priority) {
             destination.p(element);
           }
         }
@@ -13767,10 +13582,10 @@ var game = function (_) {
             tmp$ret$3 = minElem;
             break $l$block_0;
           }
-          var minValue = minElem.f2m_1;
+          var minValue = minElem.f2l_1;
           do {
             var e = iterator.v();
-            var v = e.f2m_1;
+            var v = e.f2l_1;
             if (compareTo(minValue, v) > 0) {
               minElem = e;
               minValue = v;
@@ -13787,7 +13602,7 @@ var game = function (_) {
           tmp_1 = tmp2_elvis_lhs;
         }
         var victim = tmp_1;
-        this.j1w(victim.b2m_1);
+        this.j1w(victim.b2l_1);
       }
       var src = ctx.createBufferSource();
       src.buffer = buf;
@@ -13810,7 +13625,7 @@ var game = function (_) {
       }
       gl.connect(out, 0, 0);
       gr.connect(out, 0, 1);
-      out.connect(AudioEngine_getInstance().h2e());
+      out.connect(AudioEngine_getInstance().h2d());
       var _unary__edvuaz = this.v1v_1;
       this.v1v_1 = _unary__edvuaz + 1 | 0;
       var id2 = _unary__edvuaz;
@@ -13831,9 +13646,9 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var s = tmp;
-      var t = AudioEngine_getInstance().m2e();
-      s.d2m_1.gain.setTargetAtTime(l, t, 0.03);
-      s.e2m_1.gain.setTargetAtTime(r, t, 0.03);
+      var t = AudioEngine_getInstance().m2d();
+      s.d2l_1.gain.setTargetAtTime(l, t, 0.03);
+      s.e2l_1.gain.setTargetAtTime(r, t, 0.03);
     }
     g1w(stream, rate) {
       var tmp0_safe_receiver = this.u1v_1.b2(stream);
@@ -13841,7 +13656,7 @@ var game = function (_) {
         null;
       else {
         // Inline function 'kotlin.let' call
-        tmp0_safe_receiver.c2m_1.playbackRate.value = rate;
+        tmp0_safe_receiver.c2l_1.playbackRate.value = rate;
       }
     }
     j1w(stream) {
@@ -13854,7 +13669,7 @@ var game = function (_) {
       }
       var s = tmp;
       try {
-        s.c2m_1.stop();
+        s.c2l_1.stop();
       } catch ($p) {
         if ($p instanceof Error) {
           var _unused_var__etf5q3 = $p;
@@ -13875,90 +13690,90 @@ var game = function (_) {
   class MeshGl {
     constructor() {
       MeshGl_instance = this;
-      this.h2g_1 = null;
-      this.i2g_1 = false;
-      this.j2g_1 = null;
-      this.k2g_1 = null;
-      this.l2g_1 = null;
-      this.m2g_1 = null;
-      this.n2g_1 = null;
-      this.o2g_1 = null;
-      this.p2g_1 = null;
-      this.q2g_1 = null;
-      this.r2g_1 = 0;
-      this.s2g_1 = false;
+      this.h2f_1 = null;
+      this.i2f_1 = false;
+      this.j2f_1 = null;
+      this.k2f_1 = null;
+      this.l2f_1 = null;
+      this.m2f_1 = null;
+      this.n2f_1 = null;
+      this.o2f_1 = null;
+      this.p2f_1 = null;
+      this.q2f_1 = null;
+      this.r2f_1 = 0;
+      this.s2f_1 = false;
       var tmp = this;
-      tmp.t2g_1 = lazy(MeshGl$started$delegate$lambda);
+      tmp.t2f_1 = lazy(MeshGl$started$delegate$lambda);
     }
-    v2g() {
-      var tmp = this.g2g_1;
+    v2f() {
+      var tmp = this.g2f_1;
       if (!(tmp == null))
         return tmp;
       else {
         throwUninitializedPropertyAccessException('canvas');
       }
     }
-    f2h() {
-      return _get_started__e3clzk(this) && !this.s2g_1;
+    f2g() {
+      return _get_started__e3clzk(this) && !this.s2f_1;
     }
-    g2h(w, h) {
-      var c = this.v2g();
+    g2g(w, h) {
+      var c = this.v2f();
       if (c.width != w || c.height != h) {
         c.width = w;
         c.height = h;
       }
-      this.h2g_1.viewport(0, 0, w, h);
-      this.h2g_1.uniform2f(this.m2g_1, w, h);
-      this.h2g_1.clearColor(0, 0, 0, 0);
-      this.h2g_1.clear(this.h2g_1.COLOR_BUFFER_BIT);
+      this.h2f_1.viewport(0, 0, w, h);
+      this.h2f_1.uniform2f(this.m2f_1, w, h);
+      this.h2f_1.clearColor(0, 0, 0, 0);
+      this.h2f_1.clear(this.h2f_1.COLOR_BUFFER_BIT);
     }
-    h2h(b, repeat, v, t, n, idx, ni, mul) {
+    h2g(b, repeat, v, t, n, idx, ni, mul) {
       if (b.jz_1)
         return Unit_instance;
       bind(this, b, repeat);
-      this.h2g_1.uniform2f(this.n2g_1, b.cz_1, b.dz_1);
-      this.h2g_1.uniform1f(this.p2g_1, repeat && !this.i2g_1 ? 1 : 0);
-      this.h2g_1.uniform4f(this.o2g_1, Color_getInstance().xy(mul) / 255.0, Color_getInstance().yy(mul) / 255.0, Color_getInstance().zy(mul) / 255.0, 1);
+      this.h2f_1.uniform2f(this.n2f_1, b.cz_1, b.dz_1);
+      this.h2f_1.uniform1f(this.p2f_1, repeat && !this.i2f_1 ? 1 : 0);
+      this.h2f_1.uniform4f(this.o2f_1, Color_getInstance().xy(mul) / 255.0, Color_getInstance().yy(mul) / 255.0, Color_getInstance().zy(mul) / 255.0, 1);
       var vd = v;
       var td = t;
-      this.h2g_1.bindBuffer(this.h2g_1.ARRAY_BUFFER, this.j2g_1);
-      this.h2g_1.bufferData(this.h2g_1.ARRAY_BUFFER, vd.subarray(0, n), this.h2g_1.STREAM_DRAW);
-      this.h2g_1.vertexAttribPointer(0, 2, this.h2g_1.FLOAT, false, 0, 0);
-      this.h2g_1.bindBuffer(this.h2g_1.ARRAY_BUFFER, this.k2g_1);
-      this.h2g_1.bufferData(this.h2g_1.ARRAY_BUFFER, td.subarray(0, n), this.h2g_1.STREAM_DRAW);
-      this.h2g_1.vertexAttribPointer(1, 2, this.h2g_1.FLOAT, false, 0, 0);
+      this.h2f_1.bindBuffer(this.h2f_1.ARRAY_BUFFER, this.j2f_1);
+      this.h2f_1.bufferData(this.h2f_1.ARRAY_BUFFER, vd.subarray(0, n), this.h2f_1.STREAM_DRAW);
+      this.h2f_1.vertexAttribPointer(0, 2, this.h2f_1.FLOAT, false, 0, 0);
+      this.h2f_1.bindBuffer(this.h2f_1.ARRAY_BUFFER, this.k2f_1);
+      this.h2f_1.bufferData(this.h2f_1.ARRAY_BUFFER, td.subarray(0, n), this.h2f_1.STREAM_DRAW);
+      this.h2f_1.vertexAttribPointer(1, 2, this.h2f_1.FLOAT, false, 0, 0);
       if (!(idx == null)) {
-        this.h2g_1.bindBuffer(this.h2g_1.ELEMENT_ARRAY_BUFFER, this.l2g_1);
-        this.h2g_1.bufferData(this.h2g_1.ELEMENT_ARRAY_BUFFER, idx, this.h2g_1.STREAM_DRAW);
-        this.h2g_1.drawElements(this.h2g_1.TRIANGLES, ni, this.h2g_1.UNSIGNED_SHORT, 0);
+        this.h2f_1.bindBuffer(this.h2f_1.ELEMENT_ARRAY_BUFFER, this.l2f_1);
+        this.h2f_1.bufferData(this.h2f_1.ELEMENT_ARRAY_BUFFER, idx, this.h2f_1.STREAM_DRAW);
+        this.h2f_1.drawElements(this.h2f_1.TRIANGLES, ni, this.h2f_1.UNSIGNED_SHORT, 0);
       } else
-        this.h2g_1.drawArrays(this.h2g_1.TRIANGLES, 0, n / 2 | 0);
+        this.h2f_1.drawArrays(this.h2f_1.TRIANGLES, 0, n / 2 | 0);
     }
-    u2g(b) {
-      if (b.hz_1 != null && this.h2g_1 != null) {
-        this.h2g_1.deleteTexture(b.hz_1);
+    u2f(b) {
+      if (b.hz_1 != null && this.h2f_1 != null) {
+        this.h2f_1.deleteTexture(b.hz_1);
       }
       b.hz_1 = null;
     }
   }
   class Track {
     constructor(res, volume, loop) {
-      this.g2m_1 = res;
-      this.h2m_1 = volume;
-      this.i2m_1 = loop;
-      this.j2m_1 = null;
-      this.k2m_1 = AudioEngine_getInstance().i2e().createGain();
-      this.k2m_1.gain.value = 0;
-      this.k2m_1.connect(AudioEngine_getInstance().h2e());
-      this.l2m_1 = 0.0;
-      this.m2m_1 = 0.0;
-      this.n2m_1 = false;
-      this.o2m_1 = null;
+      this.g2l_1 = res;
+      this.h2l_1 = volume;
+      this.i2l_1 = loop;
+      this.j2l_1 = null;
+      this.k2l_1 = AudioEngine_getInstance().i2d().createGain();
+      this.k2l_1.gain.value = 0;
+      this.k2l_1.connect(AudioEngine_getInstance().h2d());
+      this.l2l_1 = 0.0;
+      this.m2l_1 = 0.0;
+      this.n2l_1 = false;
+      this.o2l_1 = null;
     }
     l1m() {
-      if (this.j2m_1 != null || this.n2m_1)
+      if (this.j2l_1 != null || this.n2l_1)
         return Unit_instance;
-      var tmp0_elvis_lhs = AudioEngine_getInstance().n2e(this.g2m_1);
+      var tmp0_elvis_lhs = AudioEngine_getInstance().n2d(this.g2l_1);
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -13966,17 +13781,17 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var b = tmp;
-      var s = AudioEngine_getInstance().i2e().createBufferSource();
+      var s = AudioEngine_getInstance().i2d().createBufferSource();
       s.buffer = b;
       // Inline function 'kotlin.js.unsafeCast' call
       var len = b.duration - 2 * 0.5;
-      if (this.i2m_1) {
+      if (this.i2l_1) {
         s.loop = true;
         s.loopStart = 0.5 / 2;
         var tmp_0 = 0.5 / 2;
         var tmp0 = _get_SECONDS__7bo9ym(MusicManager_instance);
         // Inline function 'kotlin.collections.getOrElse' call
-        var key = this.g2m_1;
+        var key = this.g2l_1;
         var tmp0_elvis_lhs_0 = tmp0.b2(key);
         var tmp_1;
         if (tmp0_elvis_lhs_0 == null) {
@@ -13988,13 +13803,13 @@ var game = function (_) {
       } else {
         s.onended = MusicManager$Track$start$lambda(this, s);
       }
-      s.connect(this.k2m_1);
-      s.start(0, this.i2m_1 ? 0.5 + this.l2m_1 : this.l2m_1);
-      this.j2m_1 = s;
-      this.m2m_1 = AudioEngine_getInstance().m2e() - this.l2m_1;
+      s.connect(this.k2l_1);
+      s.start(0, this.i2l_1 ? 0.5 + this.l2l_1 : this.l2l_1);
+      this.j2l_1 = s;
+      this.m2l_1 = AudioEngine_getInstance().m2d() - this.l2l_1;
     }
-    i2l() {
-      var tmp0_elvis_lhs = this.j2m_1;
+    i2k() {
+      var tmp0_elvis_lhs = this.j2l_1;
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -14002,13 +13817,13 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var s = tmp;
-      this.l2m_1 = AudioEngine_getInstance().m2e() - this.m2m_1;
-      if (this.i2m_1) {
+      this.l2l_1 = AudioEngine_getInstance().m2d() - this.m2l_1;
+      if (this.i2l_1) {
         var tmp_0 = this;
-        var tmp_1 = this.l2m_1;
+        var tmp_1 = this.l2l_1;
         var tmp0 = _get_SECONDS__7bo9ym(MusicManager_instance);
         // Inline function 'kotlin.collections.getOrElse' call
-        var key = this.g2m_1;
+        var key = this.g2l_1;
         var tmp0_elvis_lhs_0 = tmp0.b2(key);
         var tmp_2;
         if (tmp0_elvis_lhs_0 == null) {
@@ -14016,20 +13831,20 @@ var game = function (_) {
         } else {
           tmp_2 = tmp0_elvis_lhs_0;
         }
-        tmp_0.l2m_1 = tmp_1 % tmp_2;
+        tmp_0.l2l_1 = tmp_1 % tmp_2;
       }
-      this.j2m_1 = null;
+      this.j2l_1 = null;
       s.stop();
     }
-    p2m(v, seconds) {
-      var t = AudioEngine_getInstance().m2e();
-      this.k2m_1.gain.cancelScheduledValues(t);
-      this.k2m_1.gain.setTargetAtTime(v, t, seconds / 3);
+    p2l(v, seconds) {
+      var t = AudioEngine_getInstance().m2d();
+      this.k2l_1.gain.cancelScheduledValues(t);
+      this.k2l_1.gain.setTargetAtTime(v, t, seconds / 3);
     }
-    q2m() {
-      this.n2m_1 = true;
-      var s = this.j2m_1;
-      this.j2m_1 = null;
+    q2l() {
+      this.n2l_1 = true;
+      var s = this.j2l_1;
+      this.j2l_1 = null;
       try {
         if (s == null)
           null;
@@ -14042,23 +13857,23 @@ var game = function (_) {
           throw $p;
         }
       }
-      this.k2m_1.disconnect();
+      this.k2l_1.disconnect();
     }
   }
   class MusicManager {
     constructor() {
-      this.i2i_1 = 0.85;
-      this.j2i_1 = 0.55;
-      this.k2i_1 = 0.5;
-      this.l2i_1 = null;
-      this.m2i_1 = null;
-      this.n2i_1 = false;
-      this.o2i_1 = 1.0;
-      this.p2i_1 = 0;
-      this.q2i_1 = false;
-      this.r2i_1 = 1.0;
+      this.i2h_1 = 0.85;
+      this.j2h_1 = 0.55;
+      this.k2h_1 = 0.5;
+      this.l2h_1 = null;
+      this.m2h_1 = null;
+      this.n2h_1 = false;
+      this.o2h_1 = 1.0;
+      this.p2h_1 = 0;
+      this.q2h_1 = false;
+      this.r2h_1 = 1.0;
     }
-    r2m(resId) {
+    r2l(resId) {
       switch (resId) {
         case 23:
           return 0.55 * 1.15;
@@ -14069,50 +13884,50 @@ var game = function (_) {
       }
     }
     c1w() {
-      return this.r2i_1 > 0.0;
+      return this.r2h_1 > 0.0;
     }
-    u2i(context, v) {
-      this.r2i_1 = coerceIn(v, 0.0, 1.0);
+    u2h(context, v) {
+      this.r2h_1 = coerceIn(v, 0.0, 1.0);
       if (!this.c1w()) {
-        this.t2i();
+        this.t2h();
       } else {
         apply$default(this);
-        if (this.q2i_1) {
-          this.s2m(context, 24, 0.85);
+        if (this.q2h_1) {
+          this.s2l(context, 24, 0.85);
         }
       }
     }
-    s2m(context, resId, volume) {
+    s2l(context, resId, volume) {
       return change(this, resId, volume, 0.05);
     }
-    t2m(context, resId, volume) {
+    t2l(context, resId, volume) {
       return change(this, resId, volume, 1.2);
     }
-    i2l() {
-      this.n2i_1 = true;
-      var tmp0_safe_receiver = this.l2i_1;
+    i2k() {
+      this.n2h_1 = true;
+      var tmp0_safe_receiver = this.l2h_1;
       if (tmp0_safe_receiver == null)
         null;
       else {
-        tmp0_safe_receiver.i2l();
+        tmp0_safe_receiver.i2k();
       }
-      var tmp1_safe_receiver = this.m2i_1;
+      var tmp1_safe_receiver = this.m2h_1;
       if (tmp1_safe_receiver == null)
         null;
       else {
-        tmp1_safe_receiver.i2l();
+        tmp1_safe_receiver.i2k();
       }
     }
-    j2l() {
-      this.n2i_1 = false;
-      var tmp0_safe_receiver = this.m2i_1;
+    j2k() {
+      this.n2h_1 = false;
+      var tmp0_safe_receiver = this.m2h_1;
       if (tmp0_safe_receiver == null)
         null;
       else {
         tmp0_safe_receiver.l1m();
       }
       if (this.c1w()) {
-        var tmp1_safe_receiver = this.l2i_1;
+        var tmp1_safe_receiver = this.l2h_1;
         if (tmp1_safe_receiver == null)
           null;
         else {
@@ -14120,9 +13935,9 @@ var game = function (_) {
         }
       }
     }
-    t2i() {
+    t2h() {
       endAnthem(this);
-      var tmp0_elvis_lhs = this.l2i_1;
+      var tmp0_elvis_lhs = this.l2h_1;
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -14130,34 +13945,34 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var c = tmp;
-      this.l2i_1 = null;
+      this.l2h_1 = null;
       fadeOut(this, c, 0.1);
     }
-    g2l(level, millis) {
-      this.o2i_1 = level;
+    g2k(level, millis) {
+      this.o2h_1 = level;
       apply$default(this);
-      window.clearTimeout(this.p2i_1);
+      window.clearTimeout(this.p2h_1);
       var tmp = this;
       // Inline function 'kotlin.js.unsafeCast' call
-      tmp.p2i_1 = window.setTimeout(MusicManager$duck$lambda, convertToInt(millis));
+      tmp.p2h_1 = window.setTimeout(MusicManager$duck$lambda, convertToInt(millis));
     }
-    u2m(context) {
+    u2l(context) {
       endAnthem(this);
-      if (!this.c1w() || AudioEngine_getInstance().l2e() == null || AudioEngine_getInstance().n2e(1) == null)
+      if (!this.c1w() || AudioEngine_getInstance().l2d() == null || AudioEngine_getInstance().n2d(1) == null)
         return false;
       var t = new Track(1, 0.9, false);
       var tmp = t;
-      tmp.o2m_1 = MusicManager$playAnthem$lambda;
-      this.m2i_1 = t;
-      t.p2m(coerceIn(this.r2i_1 * 0.9, 0.0, 1.0), 0.01);
-      if (!this.n2i_1) {
+      tmp.o2l_1 = MusicManager$playAnthem$lambda;
+      this.m2h_1 = t;
+      t.p2l(coerceIn(this.r2h_1 * 0.9, 0.0, 1.0), 0.01);
+      if (!this.n2h_1) {
         t.l1m();
       }
       apply$default(this);
       return true;
     }
-    v2m() {
-      var tmp0_elvis_lhs = this.m2i_1;
+    v2l() {
+      var tmp0_elvis_lhs = this.m2h_1;
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -14165,39 +13980,39 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var t = tmp;
-      this.m2i_1 = null;
-      t.p2m(0.0, 0.4);
+      this.m2h_1 = null;
+      t.p2l(0.0, 0.4);
       window.setTimeout(MusicManager$stopAnthem$lambda(t), 600);
       apply(this, 0.4);
     }
-    f2l(context) {
-      this.q2i_1 = true;
-      this.r2i_1 = Prefs_instance.p20(context) / 100.0;
+    f2k(context) {
+      this.q2h_1 = true;
+      this.r2h_1 = Prefs_instance.p20(context) / 100.0;
       if (this.c1w()) {
-        this.s2m(context, 24, 0.85);
+        this.s2l(context, 24, 0.85);
       } else {
-        this.t2i();
+        this.t2h();
       }
     }
-    s2i() {
-      this.q2i_1 = false;
+    s2h() {
+      this.q2h_1 = false;
     }
   }
   class Tournament {
     constructor() {
       Tournament_instance = this;
-      this.t2l_1 = listOf_0(['Parker Tobin Jamboree (3 Games \u2022 No Score)', 'Georgie Bamber TOC (4 Games \u2022 No Score)', 'Timbits Jamboree (4 Games \u2022 No Score)', '8-Team Playoff Bracket (NHL / AHL / WHL / GTHL)']);
+      this.t2k_1 = listOf_0(['Parker Tobin Jamboree (3 Games \u2022 No Score)', 'Georgie Bamber TOC (4 Games \u2022 No Score)', 'Timbits Jamboree (4 Games \u2022 No Score)', '8-Team Playoff Bracket (NHL / AHL / WHL / GTHL)']);
     }
-    u2l(ctx, e) {
+    u2k(ctx, e) {
       var league = Prefs_instance.i21(ctx);
       var event = Companion_getInstance_26().e22_1.w(e);
       var from = event === '8-Team Playoff Bracket' && Companion_getInstance_23().r1p_1.w(Companion_getInstance_23().m24(league)[0]).e1y() ? 'NHL' : league;
       return toList(Companion_getInstance_26().v26(event, from));
     }
-    w2l(ctx, e, team) {
+    w2k(ctx, e, team) {
       return Prefs_instance.n21(ctx, Companion_getInstance_26().z26(team, Companion_getInstance_26().e22_1.w(e)));
     }
-    x2l(ctx) {
+    x2k(ctx) {
       var tmp0_elvis_lhs = Prefs_instance.z21(ctx);
       var tmp;
       if (tmp0_elvis_lhs == null) {
@@ -14220,7 +14035,7 @@ var game = function (_) {
       o.noScore = s.h16();
       return o;
     }
-    v2l(ctx, team) {
+    v2k(ctx, team) {
       var tmp0_elvis_lhs = Prefs_instance.z21(ctx);
       var tmp;
       if (tmp0_elvis_lhs == null) {
@@ -14297,7 +14112,7 @@ var game = function (_) {
       }
       return v;
     }
-    y2l(ctx, home, away, won) {
+    y2k(ctx, home, away, won) {
       var tmp0_elvis_lhs = Prefs_instance.z21(ctx);
       var tmp;
       if (tmp0_elvis_lhs == null) {
@@ -14381,149 +14196,149 @@ var game = function (_) {
   class Companion_41 {
     constructor() {
       Companion_instance_41 = this;
-      this.d2n_1 = mapOf_0([to('ArrowUp', 'up'), to('ArrowDown', 'down'), to('ArrowLeft', 'left'), to('ArrowRight', 'right'), to('KeyW', 'up'), to('KeyS', 'down'), to('KeyA', 'left'), to('KeyD', 'right'), to('Space', 'shoot'), to('KeyJ', 'shoot'), to('KeyK', 'pass'), to('KeyX', 'pass'), to('KeyL', 'hit'), to('KeyC', 'hit'), to('KeyV', 'deke'), to('ShiftLeft', 'deke')]);
+      this.d2m_1 = mapOf_0([to('ArrowUp', 'up'), to('ArrowDown', 'down'), to('ArrowLeft', 'left'), to('ArrowRight', 'right'), to('KeyW', 'up'), to('KeyS', 'down'), to('KeyA', 'left'), to('KeyD', 'right'), to('Space', 'shoot'), to('KeyJ', 'shoot'), to('KeyK', 'pass'), to('KeyX', 'pass'), to('KeyL', 'hit'), to('KeyC', 'hit'), to('KeyV', 'deke'), to('ShiftLeft', 'deke')]);
     }
   }
   class WebMatch {
     constructor(ctx, el, config, tournament, anthem) {
       Companion_getInstance_41();
-      this.v2i_1 = ctx;
-      this.w2i_1 = el;
-      this.x2i_1 = config;
-      this.y2i_1 = tournament;
-      this.z2i_1 = anthem;
+      this.v2h_1 = ctx;
+      this.w2h_1 = el;
+      this.x2h_1 = config;
+      this.y2h_1 = tournament;
+      this.z2h_1 = anthem;
       var tmp = this;
-      tmp.a2j_1 = WebMatch$onPause$lambda;
-      this.b2j_1 = null;
+      tmp.a2i_1 = WebMatch$onPause$lambda;
+      this.b2i_1 = null;
       var tmp_0 = this;
-      tmp_0.c2j_1 = WebMatch$onOver$lambda;
+      tmp_0.c2i_1 = WebMatch$onOver$lambda;
       var tmp_1 = this;
       // Inline function 'kotlin.apply' call
-      var this_0 = new SoundManager(this.v2i_1);
-      this_0.c1x(Prefs_instance.m20(this.v2i_1) / 100.0);
-      tmp_1.d2j_1 = this_0;
-      this.e2j_1 = Prefs_instance.y20(this.v2i_1);
-      this.f2j_1 = new PlayerInput();
+      var this_0 = new SoundManager(this.v2h_1);
+      this_0.c1x(Prefs_instance.m20(this.v2h_1) / 100.0);
+      tmp_1.d2i_1 = this_0;
+      this.e2i_1 = Prefs_instance.y20(this.v2h_1);
+      this.f2i_1 = new PlayerInput();
       var tmp_2 = this;
       // Inline function 'kotlin.arrayOf' call
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
-      tmp_2.g2j_1 = [this.f2j_1, null];
-      this.m2j_1 = 0.0;
-      this.n2j_1 = 0.0;
-      this.o2j_1 = Quality_getInstance().e2n();
-      this.p2j_1 = false;
-      this.q2j_1 = false;
-      this.r2j_1 = 0;
-      this.s2j_1 = 0.0;
+      tmp_2.g2i_1 = [this.f2i_1, null];
+      this.m2i_1 = 0.0;
+      this.n2i_1 = 0.0;
+      this.o2i_1 = Quality_getInstance().e2m();
+      this.p2i_1 = false;
+      this.q2i_1 = false;
+      this.r2i_1 = 0;
+      this.s2i_1 = 0.0;
       createWorld(this);
-      this.c2n(true);
+      this.c2m(true);
       var tmp_3 = this;
       // Inline function 'kotlin.js.unsafeCast' call
-      tmp_3.r2j_1 = window.requestAnimationFrame(WebMatch$frame$ref(this));
-      this.t2j_1 = 0;
-      this.u2j_1 = 0;
-      this.v2j_1 = 0.0;
-      this.w2j_1 = -1;
-      this.x2j_1 = 0;
-      this.y2j_1 = 0.0;
-      this.z2j_1 = 0.0;
-      this.a2k_1 = null;
+      tmp_3.r2i_1 = window.requestAnimationFrame(WebMatch$frame$ref(this));
+      this.t2i_1 = 0;
+      this.u2i_1 = 0;
+      this.v2i_1 = 0.0;
+      this.w2i_1 = -1;
+      this.x2i_1 = 0;
+      this.y2i_1 = 0.0;
+      this.z2i_1 = 0.0;
+      this.a2j_1 = null;
       var tmp_4 = this;
       // Inline function 'kotlin.intArrayOf' call
-      tmp_4.b2k_1 = new Int32Array([0, 0]);
-      this.c2k_1 = false;
-      this.d2k_1 = 0.0;
-      this.e2k_1 = 0.0;
-      this.f2k_1 = Default_getInstance().od() ? 22 : 23;
-      this.g2k_1 = false;
-      this.h2k_1 = 0;
-      this.i2k_1 = false;
-      this.j2k_1 = false;
-      this.k2k_1 = new Long(0, 0);
-      this.l2k_1 = 0;
-      this.m2k_1 = null;
-      this.n2k_1 = new Touches(this.w2i_1);
-      this.o2k_1 = HashSet.p7();
-      this.p2k_1 = false;
-      this.q2k_1 = 0.0;
-      this.r2k_1 = -1.0;
-      this.s2k_1 = false;
-      this.t2k_1 = false;
-      this.u2k_1 = false;
+      tmp_4.b2j_1 = new Int32Array([0, 0]);
+      this.c2j_1 = false;
+      this.d2j_1 = 0.0;
+      this.e2j_1 = 0.0;
+      this.f2j_1 = Default_getInstance().od() ? 22 : 23;
+      this.g2j_1 = false;
+      this.h2j_1 = 0;
+      this.i2j_1 = false;
+      this.j2j_1 = false;
+      this.k2j_1 = new Long(0, 0);
+      this.l2j_1 = 0;
+      this.m2j_1 = null;
+      this.n2j_1 = new Touches(this.w2h_1);
+      this.o2j_1 = HashSet.p7();
+      this.p2j_1 = false;
+      this.q2j_1 = 0.0;
+      this.r2j_1 = -1.0;
+      this.s2j_1 = false;
+      this.t2j_1 = false;
+      this.u2j_1 = false;
     }
-    c2n(rebuild) {
-      var r = this.w2i_1.getBoundingClientRect();
+    c2m(rebuild) {
+      var r = this.w2h_1.getBoundingClientRect();
       // Inline function 'kotlin.js.unsafeCast' call
       var w = r.width;
       // Inline function 'kotlin.js.unsafeCast' call
       var h = r.height;
-      if (w < 2 || h < 2 || (!rebuild && w === this.m2j_1 && h === this.n2j_1))
+      if (w < 2 || h < 2 || (!rebuild && w === this.m2i_1 && h === this.n2i_1))
         return Unit_instance;
-      this.m2j_1 = w;
-      this.n2j_1 = h;
-      var density = Quality_getInstance().f2n(this.o2j_1, w, h);
-      Companion_instance_30.u2d_1 = density;
-      this.w2i_1.width = numberToInt(w * density);
-      this.w2i_1.height = numberToInt(h * density);
+      this.m2i_1 = w;
+      this.n2i_1 = h;
+      var density = Quality_getInstance().f2m(this.o2i_1, w, h);
+      Companion_instance_30.u2c_1 = density;
+      this.w2h_1.width = numberToInt(w * density);
+      this.w2h_1.height = numberToInt(h * density);
       var tmp = this;
-      var tmp_0 = this.w2i_1.getContext('2d', {alpha: false});
+      var tmp_0 = this.w2h_1.getContext('2d', {alpha: false});
       // Inline function 'kotlin.js.unsafeCast' call
-      var tmp_1 = this.w2i_1.width;
+      var tmp_1 = this.w2h_1.width;
       // Inline function 'kotlin.js.unsafeCast' call
-      var tmp$ret$3 = this.w2i_1.height;
-      tmp.l2j_1 = Canvas.i2h(tmp_0, tmp_1, tmp$ret$3);
-      if (!(this.j2j_1 == null)) {
+      var tmp$ret$3 = this.w2h_1.height;
+      tmp.l2i_1 = Canvas.i2g(tmp_0, tmp_1, tmp$ret$3);
+      if (!(this.j2i_1 == null)) {
         _get_renderer__g3l3mg(this).j19();
       }
       var tmp_2 = this;
       // Inline function 'kotlin.apply' call
       var this_0 = new TouchControls(density);
-      this_0.c18_1 = this.e2j_1.equals(ViewMode_LONG_getInstance());
-      tmp_2.k2j_1 = this_0;
+      this_0.c18_1 = this.e2i_1.equals(ViewMode_LONG_getInstance());
+      tmp_2.k2i_1 = this_0;
       var tmp_3 = this;
       // Inline function 'kotlin.apply' call
       var this_1 = new Renderer(density);
-      this_1.g1q(this.e2j_1);
+      this_1.g1q(this.e2i_1);
       this_1.z1l_1 = true;
       this_1.o1q(false);
       this_1.j1b_1.dv_1 = true;
-      tmp_3.j2j_1 = this_1;
+      tmp_3.j2i_1 = this_1;
       _get_renderer__g3l3mg(this).iv(_get_canvas__o4k8ct(this).vf_1, _get_canvas__o4k8ct(this).wf_1);
       _get_controls__hz0xcl(this).qj(_get_canvas__o4k8ct(this).vf_1, _get_canvas__o4k8ct(this).wf_1);
       _get_renderer__g3l3mg(this).j1b_1.jv(_get_world__9f956p(this).un_1.hp_1, _get_world__9f956p(this).un_1.ip_1);
-      this.t2j_1 = 0;
-      this.u2j_1 = 0;
-      this.v2j_1 = 0.0;
+      this.t2i_1 = 0;
+      this.u2i_1 = 0;
+      this.v2i_1 = 0.0;
     }
-    l2l(rebuild, $super) {
+    l2k(rebuild, $super) {
       rebuild = rebuild === VOID ? false : rebuild;
       var tmp;
       if ($super === VOID) {
-        this.c2n(rebuild);
+        this.c2m(rebuild);
         tmp = Unit_instance;
       } else {
-        tmp = $super.c2n.call(this, rebuild);
+        tmp = $super.c2m.call(this, rebuild);
       }
       return tmp;
     }
-    i2l() {
-      if (this.p2j_1)
+    i2k() {
+      if (this.p2i_1)
         return Unit_instance;
-      this.p2j_1 = true;
+      this.p2i_1 = true;
       _get_controls__hz0xcl(this).tg();
-      this.o2k_1.i4();
-      this.d2j_1.j1x();
-      this.c2k_1 = false;
-      MusicManager_instance.i2l();
+      this.o2j_1.i4();
+      this.d2i_1.j1x();
+      this.c2j_1 = false;
+      MusicManager_instance.i2k();
     }
-    j2l() {
-      this.p2j_1 = false;
-      this.s2j_1 = 0.0;
-      MusicManager_instance.j2l();
+    j2k() {
+      this.p2i_1 = false;
+      this.s2i_1 = 0.0;
+      MusicManager_instance.j2k();
     }
-    k2l() {
-      window.clearTimeout(this.l2k_1);
+    k2k() {
+      window.clearTimeout(this.l2j_1);
       var w = _get_world__9f956p(this);
       var indexedObject = w.tn_1;
       var inductionVariable = 0;
@@ -14541,52 +14356,52 @@ var game = function (_) {
       w.xn_1 = w.sn_1;
       w.do_1 = null;
       _get_sim__e6gntm(this).z1s();
-      fill(this.b2k_1, 0);
-      this.j2k_1 = false;
-      this.m2k_1 = null;
-      this.g2k_1 = false;
-      this.h2k_1 = 0;
-      this.d2k_1 = 0.0;
+      fill(this.b2j_1, 0);
+      this.j2j_1 = false;
+      this.m2j_1 = null;
+      this.g2j_1 = false;
+      this.h2j_1 = 0;
+      this.d2j_1 = 0.0;
     }
     wg() {
-      this.q2j_1 = true;
-      window.cancelAnimationFrame(this.r2j_1);
-      window.clearTimeout(this.l2k_1);
-      this.d2j_1.j19();
+      this.q2i_1 = true;
+      window.cancelAnimationFrame(this.r2i_1);
+      window.clearTimeout(this.l2j_1);
+      this.d2i_1.j19();
       _get_renderer__g3l3mg(this).j19();
-      MusicManager_instance.t2i();
-      this.w2i_1.width = 1;
-      this.w2i_1.height = 1;
+      MusicManager_instance.t2h();
+      this.w2h_1.width = 1;
+      this.w2h_1.height = 1;
     }
-    h2l(v) {
-      this.d2j_1.c1x(v);
+    h2k(v) {
+      this.d2i_1.c1x(v);
     }
-    n2l() {
+    n2k() {
       return _get_world__9f956p(this).uo_1;
     }
-    o2l() {
+    o2k() {
       return _get_world__9f956p(this).no_1[0];
     }
-    p2l() {
-      return this.j2k_1;
+    p2k() {
+      return this.j2j_1;
     }
-    q2l() {
+    q2k() {
       var before = _get_world__9f956p(this).no_1[0];
       var after = _get_sim__e6gntm(this).c1s(0);
       if (!(after === before)) {
-        this.d2j_1.k1x();
+        this.d2i_1.k1x();
       }
       return after;
     }
-    s2l() {
+    s2k() {
       _get_world__9f956p(this).bp_1 = _get_world__9f956p(this).bp_1.equals(ArenaType_INDOOR_getInstance()) ? ArenaType_WINTER_POND_getInstance() : ArenaType_INDOOR_getInstance();
       return _get_world__9f956p(this).bp_1;
     }
-    r2l() {
+    r2k() {
       return _get_world__9f956p(this).bp_1;
     }
-    c2i(kind, e) {
-      var tmp0_elvis_lhs = this.n2k_1.h2i(kind, e, _get_canvas__o4k8ct(this).vf_1 / this.m2j_1);
+    c2h(kind, e) {
+      var tmp0_elvis_lhs = this.n2j_1.h2h(kind, e, _get_canvas__o4k8ct(this).vf_1 / this.m2i_1);
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return Unit_instance;
@@ -14594,15 +14409,15 @@ var game = function (_) {
         tmp = tmp0_elvis_lhs;
       }
       var ev = tmp;
-      if (this.p2j_1)
+      if (this.p2i_1)
         return Unit_instance;
       if (ev.t1x_1 === 0 || ev.t1x_1 === 5) {
         var x = ev.z1x(ev.u1x_1);
         var y = ev.a1y(ev.u1x_1);
         if (_get_world__9f956p(this).zn_1.equals(Phase_GAME_OVER_getInstance())) {
-          if (compare(subtract(SystemClock_instance.d2b(), this.k2k_1), new Long(700, 0)) > 0) {
-            window.clearTimeout(this.l2k_1);
-            var tmp1_safe_receiver = this.m2k_1;
+          if (compare(subtract(SystemClock_instance.f29(), this.k2j_1), new Long(700, 0)) > 0) {
+            window.clearTimeout(this.l2j_1);
+            var tmp1_safe_receiver = this.m2j_1;
             if (tmp1_safe_receiver == null)
               null;
             else
@@ -14611,7 +14426,7 @@ var game = function (_) {
           return Unit_instance;
         }
         if (_get_renderer__g3l3mg(this).q1q(x, y)) {
-          this.a2j_1();
+          this.a2i_1();
           return Unit_instance;
         }
         if (_get_world__9f956p(this).zn_1.equals(Phase_ANTHEM_getInstance())) {
@@ -14619,7 +14434,7 @@ var game = function (_) {
           return Unit_instance;
         }
         if (_get_renderer__g3l3mg(this).p1q(x, y, _get_world__9f956p(this), 0)) {
-          this.q2l();
+          this.q2k();
           return Unit_instance;
         }
         if (_get_renderer__g3l3mg(this).r1q(x, y, _get_world__9f956p(this), 0)) {
@@ -14629,8 +14444,8 @@ var game = function (_) {
       }
       _get_controls__hz0xcl(this).s1x(ev);
     }
-    m2l(code, down) {
-      var tmp0_elvis_lhs = Companion_getInstance_41().d2n_1.b2(code);
+    m2k(code, down) {
+      var tmp0_elvis_lhs = Companion_getInstance_41().d2m_1.b2(code);
       var tmp;
       if (tmp0_elvis_lhs == null) {
         return false;
@@ -14639,23 +14454,23 @@ var game = function (_) {
       }
       var k = tmp;
       if (!down) {
-        this.o2k_1.t7(k);
-        if (k === 'shoot' && this.p2k_1) {
-          this.p2k_1 = false;
-          this.r2k_1 = charge(this);
+        this.o2j_1.t7(k);
+        if (k === 'shoot' && this.p2j_1) {
+          this.p2j_1 = false;
+          this.r2j_1 = charge(this);
         }
         return true;
       }
-      if (this.p2j_1 || !this.o2k_1.p(k))
+      if (this.p2i_1 || !this.o2j_1.p(k))
         return true;
       if (_get_world__9f956p(this).zn_1.equals(Phase_ANTHEM_getInstance())) {
         skipAnthem(this);
         return true;
       }
       if (_get_world__9f956p(this).zn_1.equals(Phase_GAME_OVER_getInstance())) {
-        if (compare(subtract(SystemClock_instance.d2b(), this.k2k_1), new Long(700, 0)) > 0) {
-          window.clearTimeout(this.l2k_1);
-          var tmp1_safe_receiver = this.m2k_1;
+        if (compare(subtract(SystemClock_instance.f29(), this.k2j_1), new Long(700, 0)) > 0) {
+          window.clearTimeout(this.l2j_1);
+          var tmp1_safe_receiver = this.m2j_1;
           if (tmp1_safe_receiver == null)
             null;
           else
@@ -14665,17 +14480,17 @@ var game = function (_) {
       }
       switch (k) {
         case 'shoot':
-          this.p2k_1 = true;
-          this.q2k_1 = nowMs();
+          this.p2j_1 = true;
+          this.q2j_1 = nowMs();
           break;
         case 'pass':
-          this.s2k_1 = true;
+          this.s2j_1 = true;
           break;
         case 'hit':
-          this.t2k_1 = true;
+          this.t2j_1 = true;
           break;
         case 'deke':
-          this.u2k_1 = true;
+          this.u2j_1 = true;
           break;
       }
       return true;
@@ -14686,19 +14501,19 @@ var game = function (_) {
       Quality_instance = this;
       var tmp = this;
       // Inline function 'kotlin.floatArrayOf' call
-      tmp.w2m_1 = new Float32Array([1.0, 0.75, 0.55]);
-      this.x2m_1 = 2;
-      this.y2m_1 = 0.0;
-      this.z2m_1 = false;
-      this.a2n_1 = (new Context()).a20('web', 0);
+      tmp.w2l_1 = new Float32Array([1.0, 0.75, 0.55]);
+      this.x2l_1 = 2;
+      this.y2l_1 = 0.0;
+      this.z2l_1 = false;
+      this.a2m_1 = (new Context()).a20('web', 0);
     }
-    e2n() {
-      return coerceIn_0(this.a2n_1.o20('quality', 0), 0, 2);
+    e2m() {
+      return coerceIn_0(this.a2m_1.o20('quality', 0), 0, 2);
     }
-    b2n(q) {
-      return this.a2n_1.r20().t20('quality', q).u20();
+    b2m(q) {
+      return this.a2m_1.r20().t20('quality', q).u20();
     }
-    f2n(q, w, h) {
+    f2m(q, w, h) {
       // Inline function 'kotlin.js.unsafeCast' call
       var dpr = window.devicePixelRatio || 1;
       // Inline function 'kotlin.math.sqrt' call
@@ -14707,34 +14522,34 @@ var game = function (_) {
       // Inline function 'kotlin.math.max' call
       // Inline function 'kotlin.math.min' call
       var b = Math.max(1.0, cap);
-      return Math.min(dpr, b) * this.w2m_1[q];
+      return Math.min(dpr, b) * this.w2l_1[q];
     }
   }
   class Touches {
     constructor(el) {
-      this.d2i_1 = el;
-      this.e2i_1 = ArrayList.o1();
-      this.f2i_1 = ArrayList.o1();
-      this.g2i_1 = ArrayList.o1();
+      this.d2h_1 = el;
+      this.e2h_1 = ArrayList.o1();
+      this.f2h_1 = ArrayList.o1();
+      this.g2h_1 = ArrayList.o1();
     }
-    h2i(kind, e, scale) {
+    h2h(kind, e, scale) {
       // Inline function 'kotlin.js.unsafeCast' call
       var id = e.pointerId;
-      var i = this.e2i_1.l4(id);
+      var i = this.e2h_1.l4(id);
       if (!(kind === 'cancel') && !(kind === 'up') || i >= 0) {
-        var r = this.d2i_1.getBoundingClientRect();
+        var r = this.d2h_1.getBoundingClientRect();
         // Inline function 'kotlin.js.unsafeCast' call
         var x = (e.clientX - r.left) * scale;
         // Inline function 'kotlin.js.unsafeCast' call
         var y = (e.clientY - r.top) * scale;
         if (kind === 'down' && i < 0) {
-          this.e2i_1.p(id);
-          this.f2i_1.p(x);
-          this.g2i_1.p(y);
-          i = this.e2i_1.x() - 1 | 0;
+          this.e2h_1.p(id);
+          this.f2h_1.p(x);
+          this.g2h_1.p(y);
+          i = this.e2h_1.x() - 1 | 0;
         } else if (i >= 0) {
-          this.f2i_1.r1(i, x);
-          this.g2i_1.r1(i, y);
+          this.f2h_1.r1(i, x);
+          this.g2h_1.r1(i, y);
         }
       }
       if (i < 0)
@@ -14742,20 +14557,20 @@ var game = function (_) {
       var action;
       switch (kind) {
         case 'down':
-          action = this.e2i_1.x() === 1 ? 0 : 5;
+          action = this.e2h_1.x() === 1 ? 0 : 5;
           break;
         case 'move':
           action = 2;
           break;
         default:
-          action = this.e2i_1.x() === 1 ? 1 : 6;
+          action = this.e2h_1.x() === 1 ? 1 : 6;
           break;
       }
-      var ev = new MotionEvent(action, i, toIntArray(this.e2i_1), toFloatArray(this.f2i_1), toFloatArray(this.g2i_1));
+      var ev = new MotionEvent(action, i, toIntArray(this.e2h_1), toFloatArray(this.f2h_1), toFloatArray(this.g2h_1));
       if (kind === 'up' || kind === 'cancel') {
-        this.e2i_1.a4(i);
-        this.f2i_1.a4(i);
-        this.g2i_1.a4(i);
+        this.e2h_1.a4(i);
+        this.f2h_1.a4(i);
+        this.g2h_1.a4(i);
       }
       return ev;
     }
@@ -26321,30 +26136,8 @@ var game = function (_) {
       new Companion_26();
     return Companion_instance_26;
   }
-  function buildHero($this) {
-    if ($this.bi_1 <= 0)
-      return Unit_instance;
-    var tmp0_safe_receiver = $this.w27_1;
-    if (tmp0_safe_receiver == null)
-      null;
-    else {
-      tmp0_safe_receiver.rz();
-    }
-    var tmp1_safe_receiver = $this.y27_1;
-    if (tmp1_safe_receiver == null)
-      null;
-    else {
-      tmp1_safe_receiver.rz();
-    }
-    var px = coerceAtLeast_0(numberToInt($this.bi_1 * 0.62), 16);
-    $this.x27_1 = px / 100.0;
-    $this.w27_1 = TeamArt_getInstance().y28($this.l27_1, $this.k27_1.ly_1, px);
-    var gpx = coerceAtLeast_0(numberToInt(px * 0.6), 16);
-    $this.z27_1 = gpx / 100.0;
-    $this.y27_1 = TeamArt_getInstance().z28($this.l27_1, $this.k27_1.ly_1, gpx);
-  }
   function dp_2($this, v) {
-    return v * $this.j29_1;
+    return v * $this.l27_1;
   }
   function fill_2($this, c) {
     // Inline function 'kotlin.apply' call
@@ -26364,18 +26157,18 @@ var game = function (_) {
     // Inline function 'kotlin.apply' call
     var this_0 = new Paint(1);
     this_0.zg_1 = c;
-    this_0.wh(sp * $this.fi().yh_1.c2b());
+    this_0.wh(sp * $this.fi().yh_1.e29());
     this_0.nh_1 = Align_CENTER_getInstance();
     this_0.dj(Companion_getInstance_32().bj_1);
     return this_0;
   }
   function progress($this) {
     var tmp;
-    if (equalsLong($this.s29_1, new Long(0, 0))) {
+    if (equalsLong($this.u27_1, new Long(0, 0))) {
       tmp = 1.0;
     } else {
       // Inline function 'kotlin.Long.div' call
-      var this_0 = subtract(SystemClock_instance.d2b(), $this.s29_1);
+      var this_0 = subtract(SystemClock_instance.f29(), $this.u27_1);
       var tmp$ret$0 = toNumber(this_0) / 1100.0;
       tmp = coerceIn(tmp$ret$0, 0.0, 1.0);
     }
@@ -26385,16 +26178,16 @@ var game = function (_) {
     return t * t * (3.0 - 2.0 * t);
   }
   function place($this, key, t) {
-    var b = getValue(ensureNotNull($this.o29_1).p22_1, key);
-    var tmp0_elvis_lhs = $this.p29_1.b2(key);
+    var b = getValue(ensureNotNull($this.q27_1).p22_1, key);
+    var tmp0_elvis_lhs = $this.r27_1.b2(key);
     var a = tmp0_elvis_lhs == null ? b : tmp0_elvis_lhs;
     var e = ease($this, t);
-    $this.y29_1[0] = a[0] + (b[0] - a[0]) * e;
-    $this.y29_1[1] = a[1] + (b[1] - a[1]) * e;
-    return $this.y29_1;
+    $this.a28_1[0] = a[0] + (b[0] - a[0]) * e;
+    $this.a28_1[1] = a[1] + (b[1] - a[1]) * e;
+    return $this.a28_1;
   }
   function puckAt($this, t) {
-    var tmp0_safe_receiver = $this.o29_1;
+    var tmp0_safe_receiver = $this.q27_1;
     var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.q22_1;
     var tmp;
     if (tmp1_elvis_lhs == null) {
@@ -26406,20 +26199,20 @@ var game = function (_) {
     if (!(spot.i22_1 == null)) {
       var p = place($this, spot.i22_1, t);
       var side = isThem($this, spot.i22_1) ? -1.0 : 1.0;
-      $this.z29_1[0] = p[0] + side * (markerPx($this) / $this.v29_1 + 0.4);
-      $this.z29_1[1] = p[1] + 2.6;
+      $this.b28_1[0] = p[0] + side * (markerPx($this) / $this.x27_1 + 0.4);
+      $this.b28_1[1] = p[1] + 2.6;
     } else {
-      $this.z29_1[0] = spot.j22_1;
-      $this.z29_1[1] = spot.k22_1;
+      $this.b28_1[0] = spot.j22_1;
+      $this.b28_1[1] = spot.k22_1;
     }
-    var f = $this.q29_1;
-    if (!(f == null) && (spot.i22_1 == null || !(spot.i22_1 == $this.r29_1))) {
+    var f = $this.s27_1;
+    if (!(f == null) && (spot.i22_1 == null || !(spot.i22_1 == $this.t27_1))) {
       // Inline function 'kotlin.math.min' call
       var b = t / 0.7;
       var tmp$ret$0 = Math.min(1.0, b);
       var e = ease($this, tmp$ret$0);
-      $this.z29_1[0] = f[0] + ($this.z29_1[0] - f[0]) * e;
-      $this.z29_1[1] = f[1] + ($this.z29_1[1] - f[1]) * e;
+      $this.b28_1[0] = f[0] + ($this.b28_1[0] - f[0]) * e;
+      $this.b28_1[1] = f[1] + ($this.b28_1[1] - f[1]) * e;
     }
     return true;
   }
@@ -26427,95 +26220,95 @@ var game = function (_) {
     return startsWith(key, 'X');
   }
   function px($this, x) {
-    return $this.w29_1 + (x - $this.m29_1) * $this.v29_1;
+    return $this.y27_1 + (x - $this.o27_1) * $this.x27_1;
   }
   function py($this, y) {
-    return $this.x29_1 + y * $this.v29_1;
+    return $this.z27_1 + y * $this.x27_1;
   }
   function markerPx($this) {
-    var tmp0 = 4.0 * $this.v29_1;
+    var tmp0 = 4.0 * $this.x27_1;
     // Inline function 'kotlin.math.max' call
-    var b = $this.k29_1;
+    var b = $this.m27_1;
     return Math.max(tmp0, b);
   }
   function layoutRink($this) {
     if ($this.ai_1 === 0 || $this.bi_1 === 0)
       return Unit_instance;
     var pad = dp_2($this, 4.0);
-    var h = $this.bi_1 - pad * 2 - $this.l29_1;
+    var h = $this.bi_1 - pad * 2 - $this.n27_1;
     var tmp = $this;
-    var tmp0 = ($this.ai_1 - pad * 2) / ($this.n29_1 - $this.m29_1);
+    var tmp0 = ($this.ai_1 - pad * 2) / ($this.p27_1 - $this.o27_1);
     // Inline function 'kotlin.math.min' call
     var b = h / 85.0;
-    tmp.v29_1 = Math.min(tmp0, b);
-    $this.w29_1 = ($this.ai_1 - ($this.n29_1 - $this.m29_1) * $this.v29_1) / 2.0;
-    $this.x29_1 = pad + h / 2.0;
+    tmp.x27_1 = Math.min(tmp0, b);
+    $this.y27_1 = ($this.ai_1 - ($this.p27_1 - $this.o27_1) * $this.x27_1) / 2.0;
+    $this.z27_1 = pad + h / 2.0;
   }
   function drawRink($this, c, b) {
-    $this.a2a_1.jj(px($this, -100.0), py($this, -42.5), px($this, 100.0), py($this, 42.5));
-    var cr = 28.0 * $this.v29_1;
-    $this.b2a_1.tg();
-    $this.b2a_1.lj($this.a2a_1, cr, cr, Direction_CW_getInstance());
-    c.xg($this.b2a_1, $this.c2a_1);
+    $this.c28_1.jj(px($this, -100.0), py($this, -42.5), px($this, 100.0), py($this, 42.5));
+    var cr = 28.0 * $this.x27_1;
+    $this.d28_1.tg();
+    $this.d28_1.lj($this.c28_1, cr, cr, Direction_CW_getInstance());
+    c.xg($this.d28_1, $this.e28_1);
     c.mg();
-    c.mj($this.b2a_1);
+    c.mj($this.d28_1);
     var top = py($this, -42.5);
     var bottom = py($this, 42.5);
-    var indexedObject = Companion_getInstance_27().f2b_1;
+    var indexedObject = Companion_getInstance_27().h29_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
       var s = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      c.nj(px($this, s * 25.0), top, px($this, s * 25.0), bottom, $this.e2a_1);
+      c.nj(px($this, s * 25.0), top, px($this, s * 25.0), bottom, $this.g28_1);
       var gx = px($this, s * 89.0);
-      $this.a2a_1.jj(gx - 6.0 * $this.v29_1, py($this, -6.0), gx + 6.0 * $this.v29_1, py($this, 6.0));
-      c.y18($this.a2a_1, s > 0 ? 90.0 : -90.0, 180.0, true, $this.i2a_1);
-      c.nj(gx, top, gx, bottom, $this.f2a_1);
+      $this.c28_1.jj(gx - 6.0 * $this.x27_1, py($this, -6.0), gx + 6.0 * $this.x27_1, py($this, 6.0));
+      c.y18($this.c28_1, s > 0 ? 90.0 : -90.0, 180.0, true, $this.k28_1);
+      c.nj(gx, top, gx, bottom, $this.h28_1);
       var back = px($this, s * (89.0 + 4.0));
       // Inline function 'kotlin.math.min' call
       var tmp = Math.min(gx, back);
       var tmp_0 = py($this, -3.0);
       // Inline function 'kotlin.math.max' call
       var tmp$ret$1 = Math.max(gx, back);
-      $this.a2a_1.jj(tmp, tmp_0, tmp$ret$1, py($this, 3.0));
-      c.o16($this.a2a_1, $this.f2a_1);
-      var indexedObject_0 = Companion_getInstance_27().f2b_1;
+      $this.c28_1.jj(tmp, tmp_0, tmp$ret$1, py($this, 3.0));
+      c.o16($this.c28_1, $this.h28_1);
+      var indexedObject_0 = Companion_getInstance_27().h29_1;
       var inductionVariable_0 = 0;
       var last_0 = indexedObject_0.length;
       while (inductionVariable_0 < last_0) {
         var sy = indexedObject_0[inductionVariable_0];
         inductionVariable_0 = inductionVariable_0 + 1 | 0;
-        c.vh(px($this, s * 69.0), py($this, sy * 22.0), 15.0 * $this.v29_1, $this.g2a_1);
-        c.vh(px($this, s * 69.0), py($this, sy * 22.0), $this.v29_1, $this.h2a_1);
-        c.vh(px($this, s * 20.0), py($this, sy * 22.0), $this.v29_1, $this.h2a_1);
+        c.vh(px($this, s * 69.0), py($this, sy * 22.0), 15.0 * $this.x27_1, $this.i28_1);
+        c.vh(px($this, s * 69.0), py($this, sy * 22.0), $this.x27_1, $this.j28_1);
+        c.vh(px($this, s * 20.0), py($this, sy * 22.0), $this.x27_1, $this.j28_1);
       }
     }
-    c.nj(px($this, 0.0), top, px($this, 0.0), bottom, $this.f2a_1);
-    c.vh(px($this, 0.0), py($this, 0.0), 15.0 * $this.v29_1, $this.g2a_1);
+    c.nj(px($this, 0.0), top, px($this, 0.0), bottom, $this.h28_1);
+    c.vh(px($this, 0.0), py($this, 0.0), 15.0 * $this.x27_1, $this.i28_1);
     var _iterator__ex2g4s = b.s22_1.t();
     while (_iterator__ex2g4s.u()) {
       var z = _iterator__ex2g4s.v();
-      drawZone($this, c, z, $this.j2a_1);
+      drawZone($this, c, z, $this.l28_1);
     }
-    var _iterator__ex2g4s_0 = $this.t29_1.t();
+    var _iterator__ex2g4s_0 = $this.v27_1.t();
     while (_iterator__ex2g4s_0.u()) {
       var z_0 = _iterator__ex2g4s_0.v();
-      drawZone($this, c, z_0, $this.k2a_1);
-      drawZone($this, c, z_0, $this.l2a_1);
+      drawZone($this, c, z_0, $this.m28_1);
+      drawZone($this, c, z_0, $this.n28_1);
     }
     c.yg();
-    c.xg($this.b2a_1, $this.d2a_1);
+    c.xg($this.d28_1, $this.f28_1);
   }
   function drawZone($this, c, z, p) {
     if (z.length === 3) {
-      c.vh(px($this, z[0]), py($this, z[1]), z[2] * $this.v29_1, p);
+      c.vh(px($this, z[0]), py($this, z[1]), z[2] * $this.x27_1, p);
     } else {
       c.nz(px($this, z[0]), py($this, z[1]), px($this, z[2]), py($this, z[3]), p);
     }
   }
   function drawArrow($this, c, kind, a, b) {
-    var players = ensureNotNull($this.o29_1).p22_1;
+    var players = ensureNotNull($this.q27_1).p22_1;
     var tmp0_safe_receiver = a.i22_1;
     var tmp;
     if (tmp0_safe_receiver == null) {
@@ -26562,38 +26355,38 @@ var game = function (_) {
     var paint;
     switch (kind) {
       case 'pass':
-        paint = $this.x2a_1;
+        paint = $this.z28_1;
         break;
       case 'shot':
-        paint = $this.y2a_1;
+        paint = $this.a29_1;
         break;
       default:
-        paint = $this.w2a_1;
+        paint = $this.y28_1;
         break;
     }
     var hl = dp_2($this, kind === 'shot' ? 15.0 : 12.0);
     c.nj(ax, ay, bx - ux * hl, by - uy * hl, paint);
-    $this.z2a_1.zg_1 = paint.zg_1;
-    $this.b2a_1.tg();
-    $this.b2a_1.ug(bx, by);
-    $this.b2a_1.vg(bx - ux * hl - uy * hl * 0.55, by - uy * hl + ux * hl * 0.55);
-    $this.b2a_1.vg(bx - ux * hl + uy * hl * 0.55, by - uy * hl - ux * hl * 0.55);
-    $this.b2a_1.wg();
-    c.xg($this.b2a_1, $this.z2a_1);
+    $this.b29_1.zg_1 = paint.zg_1;
+    $this.d28_1.tg();
+    $this.d28_1.ug(bx, by);
+    $this.d28_1.vg(bx - ux * hl - uy * hl * 0.55, by - uy * hl + ux * hl * 0.55);
+    $this.d28_1.vg(bx - ux * hl + uy * hl * 0.55, by - uy * hl - ux * hl * 0.55);
+    $this.d28_1.wg();
+    c.xg($this.d28_1, $this.b29_1);
   }
   function drawLegend($this, c) {
     var y = $this.bi_1 - dp_2($this, 9.0);
-    var x = px($this, $this.m29_1) + dp_2($this, 4.0);
-    var _iterator__ex2g4s = $this.b2b_1.t();
+    var x = px($this, $this.o27_1) + dp_2($this, 4.0);
+    var _iterator__ex2g4s = $this.d29_1.t();
     while (_iterator__ex2g4s.u()) {
       var _destruct__k2r9zo = _iterator__ex2g4s.v();
       var name = _destruct__k2r9zo.xc();
       var paint = _destruct__k2r9zo.yc();
-      $this.a2a_1.jj(x, y - dp_2($this, 7.0), x + dp_2($this, 40.0), y + dp_2($this, 7.0));
-      c.kj($this.a2a_1, dp_2($this, 4.0), dp_2($this, 4.0), $this.c2a_1);
+      $this.c28_1.jj(x, y - dp_2($this, 7.0), x + dp_2($this, 40.0), y + dp_2($this, 7.0));
+      c.kj($this.c28_1, dp_2($this, 4.0), dp_2($this, 4.0), $this.e28_1);
       c.nj(x + dp_2($this, 6.0), y, x + dp_2($this, 34.0), y, paint);
-      c.xh(name, x + dp_2($this, 46.0), y + $this.a2b_1.qh_1 * 0.36, $this.a2b_1);
-      x = x + (dp_2($this, 46.0) + $this.a2b_1.z18(name) + dp_2($this, 20.0));
+      c.xh(name, x + dp_2($this, 46.0), y + $this.c29_1.qh_1 * 0.36, $this.c29_1);
+      x = x + (dp_2($this, 46.0) + $this.c29_1.z18(name) + dp_2($this, 20.0));
     }
   }
   var Companion_instance_27;
@@ -26606,55 +26399,55 @@ var game = function (_) {
     return Color_getInstance().ti(a, Color_getInstance().xy(c), Color_getInstance().yy(c), Color_getInstance().zy(c));
   }
   function color($this, c) {
-    $this.d28_1.ah_1 = Style_FILL_getInstance();
-    $this.d28_1.eh_1 = null;
-    $this.d28_1.zg_1 = c;
-    return $this.d28_1;
+    $this.s29_1.ah_1 = Style_FILL_getInstance();
+    $this.s29_1.eh_1 = null;
+    $this.s29_1.zg_1 = c;
+    return $this.s29_1;
   }
   function stroke($this, c, w) {
-    $this.g28_1.zg_1 = c;
-    $this.g28_1.bh_1 = w;
-    return $this.g28_1;
+    $this.v29_1.zg_1 = c;
+    $this.v29_1.bh_1 = w;
+    return $this.v29_1;
   }
   function lin($this, x0, y0, x1, y1, c0, c1) {
-    $this.f28_1.ah_1 = Style_FILL_getInstance();
-    $this.f28_1.eh_1 = LinearGradient.oz(x0, y0, x1, y1, c0, c1, TileMode_CLAMP_getInstance());
-    return $this.f28_1;
+    $this.u29_1.ah_1 = Style_FILL_getInstance();
+    $this.u29_1.eh_1 = LinearGradient.oz(x0, y0, x1, y1, c0, c1, TileMode_CLAMP_getInstance());
+    return $this.u29_1;
   }
   function linN($this, x0, y0, x1, y1, colors, pos) {
-    $this.f28_1.ah_1 = Style_FILL_getInstance();
-    $this.f28_1.eh_1 = LinearGradient.mz(x0, y0, x1, y1, colors, pos, TileMode_CLAMP_getInstance());
-    return $this.f28_1;
+    $this.u29_1.ah_1 = Style_FILL_getInstance();
+    $this.u29_1.eh_1 = LinearGradient.mz(x0, y0, x1, y1, colors, pos, TileMode_CLAMP_getInstance());
+    return $this.u29_1;
   }
   function rad($this, cx, cy, r, c0, c1) {
-    $this.f28_1.ah_1 = Style_FILL_getInstance();
-    $this.f28_1.eh_1 = RadialGradient.e19(cx, cy, r, c0, c1, TileMode_CLAMP_getInstance());
-    return $this.f28_1;
+    $this.u29_1.ah_1 = Style_FILL_getInstance();
+    $this.u29_1.eh_1 = RadialGradient.e19(cx, cy, r, c0, c1, TileMode_CLAMP_getInstance());
+    return $this.u29_1;
   }
   function radN($this, cx, cy, r, colors, pos) {
-    $this.f28_1.ah_1 = Style_FILL_getInstance();
-    $this.f28_1.eh_1 = RadialGradient.uz(cx, cy, r, colors, pos, TileMode_CLAMP_getInstance());
-    return $this.f28_1;
+    $this.u29_1.ah_1 = Style_FILL_getInstance();
+    $this.u29_1.eh_1 = RadialGradient.uz(cx, cy, r, colors, pos, TileMode_CLAMP_getInstance());
+    return $this.u29_1;
   }
   function cyl($this, xc, hw, base) {
     var tmp = xc - hw;
     var tmp_0 = xc + hw;
     // Inline function 'kotlin.intArrayOf' call
-    var tmp_1 = new Int32Array([$this.p2b(base, 0.55), $this.q2b(base, 0.22), base, $this.p2b(base, 0.58)]);
+    var tmp_1 = new Int32Array([$this.n2a(base, 0.55), $this.o2a(base, 0.22), base, $this.n2a(base, 0.58)]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$1 = new Float32Array([0.0, 0.28, 0.6, 1.0]);
     return linN($this, tmp, 0.0, tmp_0, 0.0, tmp_1, tmp$ret$1);
   }
   function poly($this, v) {
-    $this.i28_1.tg();
-    $this.i28_1.ug(v[0], v[1]);
+    $this.x29_1.tg();
+    $this.x29_1.ug(v[0], v[1]);
     var i = 2;
     while (i < v.length) {
-      $this.i28_1.vg(v[i], v[i + 1 | 0]);
+      $this.x29_1.vg(v[i], v[i + 1 | 0]);
       i = i + 2 | 0;
     }
-    $this.i28_1.wg();
-    return $this.i28_1;
+    $this.x29_1.wg();
+    return $this.x29_1;
   }
   function drawTaper($this, c, x0, y0, w0, x1, y1, w1, p) {
     var dx = x1 - x0;
@@ -26664,18 +26457,18 @@ var game = function (_) {
     var len = coerceAtLeast(tmp$ret$0, 0.001);
     var nx = -dy / len;
     var ny = dx / len;
-    $this.j28_1.tg();
-    $this.j28_1.ug(x0 + nx * w0 / 2.0, y0 + ny * w0 / 2.0);
-    $this.j28_1.vg(x1 + nx * w1 / 2.0, y1 + ny * w1 / 2.0);
-    $this.j28_1.vg(x1 - nx * w1 / 2.0, y1 - ny * w1 / 2.0);
-    $this.j28_1.vg(x0 - nx * w0 / 2.0, y0 - ny * w0 / 2.0);
-    $this.j28_1.wg();
-    c.xg($this.j28_1, p);
+    $this.y29_1.tg();
+    $this.y29_1.ug(x0 + nx * w0 / 2.0, y0 + ny * w0 / 2.0);
+    $this.y29_1.vg(x1 + nx * w1 / 2.0, y1 + ny * w1 / 2.0);
+    $this.y29_1.vg(x1 - nx * w1 / 2.0, y1 - ny * w1 / 2.0);
+    $this.y29_1.vg(x0 - nx * w0 / 2.0, y0 - ny * w0 / 2.0);
+    $this.y29_1.wg();
+    c.xg($this.y29_1, p);
     c.vh(x0, y0, w0 / 2.0, p);
     c.vh(x1, y1, w1 / 2.0, p);
   }
   function ef($this, fg, y0, y1) {
-    return Color_getInstance().wy(fg) < 255 ? color($this, fg) : lin($this, 0.0, y0, 0.0, y1, $this.q2b(fg, 0.42), $this.p2b(fg, 0.7));
+    return Color_getInstance().wy(fg) < 255 ? color($this, fg) : lin($this, 0.0, y0, 0.0, y1, $this.o2a(fg, 0.42), $this.n2a(fg, 0.7));
   }
   function ef$default($this, fg, y0, y1, $super) {
     y0 = y0 === VOID ? -1.1 : y0;
@@ -26683,7 +26476,7 @@ var game = function (_) {
     return ef($this, fg, y0, y1);
   }
   function eo($this, fg, w) {
-    return stroke($this, Color_getInstance().wy(fg) < 255 ? 0 : $this.p2b(fg, 0.42), w);
+    return stroke($this, Color_getInstance().wy(fg) < 255 ? 0 : $this.n2a(fg, 0.42), w);
   }
   function eo$default($this, fg, w, $super) {
     w = w === VOID ? 0.07 : w;
@@ -26696,17 +26489,17 @@ var game = function (_) {
     c.vz(k, k);
     switch (st.b25_1.f2_1) {
       case 0:
-        $this.h28_1.wh(abbr.length > 2 ? 1.15 : 1.5);
+        $this.w29_1.wh(abbr.length > 2 ? 1.15 : 1.5);
         if (solid) {
-          $this.h28_1.ah_1 = Style_STROKE_getInstance();
-          $this.h28_1.bh_1 = 0.1;
-          $this.h28_1.zg_1 = $this.p2b(fg, 0.4);
-          c.xh(take_0(abbr, 3), 0.0, 0.42, $this.h28_1);
+          $this.w29_1.ah_1 = Style_STROKE_getInstance();
+          $this.w29_1.bh_1 = 0.1;
+          $this.w29_1.zg_1 = $this.n2a(fg, 0.4);
+          c.xh(take_0(abbr, 3), 0.0, 0.42, $this.w29_1);
         }
 
-        $this.h28_1.ah_1 = Style_FILL_getInstance();
-        $this.h28_1.zg_1 = fg;
-        c.xh(take_0(abbr, 3), 0.0, 0.42, $this.h28_1);
+        $this.w29_1.ah_1 = Style_FILL_getInstance();
+        $this.w29_1.zg_1 = fg;
+        c.xh(take_0(abbr, 3), 0.0, 0.42, $this.w29_1);
         break;
       case 1:
         var pts = new Float32Array(20);
@@ -26736,8 +26529,8 @@ var game = function (_) {
               var o = imul(i_0, 2);
               var prev = (o + 9 | 0) % 10 | 0;
               var next = (o + 1 | 0) % 10 | 0;
-              c.xg(poly($this, new Float32Array([0.0, 0.0, pts[imul(o, 2)], pts[imul(o, 2) + 1 | 0], pts[imul(prev, 2)], pts[imul(prev, 2) + 1 | 0]])), color($this, $this.q2b(fg, 0.4)));
-              c.xg(poly($this, new Float32Array([0.0, 0.0, pts[imul(o, 2)], pts[imul(o, 2) + 1 | 0], pts[imul(next, 2)], pts[imul(next, 2) + 1 | 0]])), color($this, $this.p2b(fg, 0.72)));
+              c.xg(poly($this, new Float32Array([0.0, 0.0, pts[imul(o, 2)], pts[imul(o, 2) + 1 | 0], pts[imul(prev, 2)], pts[imul(prev, 2) + 1 | 0]])), color($this, $this.o2a(fg, 0.4)));
+              c.xg(poly($this, new Float32Array([0.0, 0.0, pts[imul(o, 2)], pts[imul(o, 2) + 1 | 0], pts[imul(next, 2)], pts[imul(next, 2) + 1 | 0]])), color($this, $this.n2a(fg, 0.72)));
             }
              while (inductionVariable_0 < 5);
           c.xg(poly($this, pts.slice()), eo$default($this, fg));
@@ -26765,7 +26558,7 @@ var game = function (_) {
       case 5:
         c.xg(poly($this, new Float32Array([-1.0, 0.7, -1.0, -0.55, -0.5, 0.1, 0.0, -0.85, 0.5, 0.1, 1.0, -0.55, 1.0, 0.7])), ef$default($this, fg));
         if (solid) {
-          c.nz(-1.0, 0.42, 1.0, 0.7, color($this, $this.p2b(fg, 0.62)));
+          c.nz(-1.0, 0.42, 1.0, 0.7, color($this, $this.n2a(fg, 0.62)));
           // Inline function 'kotlin.floatArrayOf' call
           var indexedObject = new Float32Array([-1.0, 0.0, 1.0]);
           var inductionVariable_1 = 0;
@@ -26781,21 +26574,21 @@ var game = function (_) {
 
         break;
       case 4:
-        $this.i28_1.tg();
-        $this.i28_1.ug(0.05, -1.1);
-        $this.i28_1.m16(1.0, -0.1, 0.6, 0.65);
-        $this.i28_1.m16(0.35, 1.1, 0.0, 1.05);
-        $this.i28_1.m16(-0.45, 1.1, -0.65, 0.6);
-        $this.i28_1.m16(-0.95, -0.1, -0.25, -0.5);
-        $this.i28_1.m16(-0.2, -0.8, 0.05, -1.1);
-        $this.i28_1.wg();
-        c.xg($this.i28_1, ef$default($this, fg));
+        $this.x29_1.tg();
+        $this.x29_1.ug(0.05, -1.1);
+        $this.x29_1.m16(1.0, -0.1, 0.6, 0.65);
+        $this.x29_1.m16(0.35, 1.1, 0.0, 1.05);
+        $this.x29_1.m16(-0.45, 1.1, -0.65, 0.6);
+        $this.x29_1.m16(-0.95, -0.1, -0.25, -0.5);
+        $this.x29_1.m16(-0.2, -0.8, 0.05, -1.1);
+        $this.x29_1.wg();
+        c.xg($this.x29_1, ef$default($this, fg));
         if (solid) {
-          c.xg($this.i28_1, eo$default($this, fg));
+          c.xg($this.x29_1, eo$default($this, fg));
           c.mg();
           c.ng(0.0, 0.42);
           c.vz(0.5, 0.5);
-          c.xg($this.i28_1, lin($this, 0.0, -1.1, 0.0, 1.1, -3152, $this.q2b(fg, 0.7)));
+          c.xg($this.x29_1, lin($this, 0.0, -1.1, 0.0, 1.1, -3152, $this.o2a(fg, 0.7)));
           c.yg();
         }
 
@@ -26806,24 +26599,24 @@ var game = function (_) {
           do {
             var row = inductionVariable_2;
             inductionVariable_2 = inductionVariable_2 + 1 | 0;
-            $this.i28_1.tg();
+            $this.x29_1.tg();
             var y = row * 0.62;
-            $this.i28_1.ug(-1.0, y);
-            $this.i28_1.g19(-0.6, y - 0.45, -0.35, y - 0.45, 0.0, y);
-            $this.i28_1.g19(0.35, y + 0.45, 0.6, y + 0.45, 1.0, y);
+            $this.x29_1.ug(-1.0, y);
+            $this.x29_1.g19(-0.6, y - 0.45, -0.35, y - 0.45, 0.0, y);
+            $this.x29_1.g19(0.35, y + 0.45, 0.6, y + 0.45, 1.0, y);
             if (solid) {
-              c.xg($this.i28_1, stroke($this, $this.p2b(fg, 0.45), 0.5));
+              c.xg($this.x29_1, stroke($this, $this.n2a(fg, 0.45), 0.5));
             }
-            c.xg($this.i28_1, stroke($this, solid ? $this.q2b(fg, 0.1 * (2 - row | 0)) : fg, 0.34));
+            c.xg($this.x29_1, stroke($this, solid ? $this.o2a(fg, 0.1 * (2 - row | 0)) : fg, 0.34));
           }
            while (inductionVariable_2 <= 1);
         break;
       case 7:
-        $this.l28_1.jj(-0.62, 0.0, 0.62, 0.95);
+        $this.a2a_1.jj(-0.62, 0.0, 0.62, 0.95);
         var pad = ef($this, fg, -0.9, 1.0);
-        c.l16($this.l28_1, pad);
+        c.l16($this.a2a_1, pad);
         if (solid) {
-          c.l16($this.l28_1, eo$default($this, fg));
+          c.l16($this.a2a_1, eo$default($this, fg));
         }
 
         // Inline function 'kotlin.floatArrayOf' call
@@ -26856,8 +26649,8 @@ var game = function (_) {
         }
 
         if (solid) {
-          $this.l28_1.jj(-0.4, 0.12, -0.05, 0.3);
-          c.l16($this.l28_1, color($this, 1728053247));
+          $this.a2a_1.jj(-0.4, 0.12, -0.05, 0.3);
+          c.l16($this.a2a_1, color($this, 1728053247));
         }
 
         break;
@@ -26879,7 +26672,7 @@ var game = function (_) {
               do {
                 var f = inductionVariable_5;
                 inductionVariable_5 = inductionVariable_5 + 1 | 0;
-                c.nj(s * 0.3, 0.2 + f * 0.16, s * (0.9 - f * 0.05), -0.3 + f * 0.3, stroke($this, $this.p2b(fg, 0.55), 0.05));
+                c.nj(s * 0.3, 0.2 + f * 0.16, s * (0.9 - f * 0.05), -0.3 + f * 0.3, stroke($this, $this.n2a(fg, 0.55), 0.05));
               }
                while (inductionVariable_5 <= 2);
           }
@@ -26916,25 +26709,25 @@ var game = function (_) {
   function finishLighting($this, bmp, st, u) {
     var w = bmp.cz_1;
     var h = bmp.dz_1;
-    var dark = $this.r2b(st.v24_1) < 0.3;
+    var dark = $this.p2a(st.v24_1) < 0.3;
     var c = Canvas.bz(bmp);
     var bounce = dark ? 120 : 56;
     var rim = dark ? 92 : 38;
     var cool = 10275839;
     var feetY = 112.0 * u;
-    $this.u28_1.eh_1 = LinearGradient.oz(0.0, feetY, 0.0, feetY - 46.0 * u, bounce << 24 | cool, cool, TileMode_CLAMP_getInstance());
-    c.nz(0.0, feetY - 46.0 * u, w, h, $this.u28_1);
-    $this.u28_1.eh_1 = LinearGradient.oz(w * 0.5, 0.0, w * 0.86, 0.0, cool, rim << 24 | cool, TileMode_CLAMP_getInstance());
-    c.nz(w * 0.5, 0.0, w, h, $this.u28_1);
-    $this.u28_1.eh_1 = RadialGradient.e19(w * 0.38, 12.0 * u + 30.0 * u, 48.0 * u, (dark ? 48 : 20) << 24 | 16777215, 16777215, TileMode_CLAMP_getInstance());
-    c.nz(0.0, 0.0, w, h, $this.u28_1);
-    $this.u28_1.eh_1 = null;
+    $this.j2a_1.eh_1 = LinearGradient.oz(0.0, feetY, 0.0, feetY - 46.0 * u, bounce << 24 | cool, cool, TileMode_CLAMP_getInstance());
+    c.nz(0.0, feetY - 46.0 * u, w, h, $this.j2a_1);
+    $this.j2a_1.eh_1 = LinearGradient.oz(w * 0.5, 0.0, w * 0.86, 0.0, cool, rim << 24 | cool, TileMode_CLAMP_getInstance());
+    c.nz(w * 0.5, 0.0, w, h, $this.j2a_1);
+    $this.j2a_1.eh_1 = RadialGradient.e19(w * 0.38, 12.0 * u + 30.0 * u, 48.0 * u, (dark ? 48 : 20) << 24 | 16777215, 16777215, TileMode_CLAMP_getInstance());
+    c.nz(0.0, 0.0, w, h, $this.j2a_1);
+    $this.j2a_1.eh_1 = null;
   }
   function blend($this, a, b, t) {
     return Color_getInstance().ti(255, numberToInt(Color_getInstance().xy(a) + (Color_getInstance().xy(b) - Color_getInstance().xy(a) | 0) * t), numberToInt(Color_getInstance().yy(a) + (Color_getInstance().yy(b) - Color_getInstance().yy(a) | 0) * t), numberToInt(Color_getInstance().zy(a) + (Color_getInstance().zy(b) - Color_getInstance().zy(a) | 0) * t));
   }
   function rimColor($this, base) {
-    return blend($this, $this.q2b(base, 0.35), -6501377, 0.55);
+    return blend($this, $this.o2a(base, 0.35), -6501377, 0.55);
   }
   function lit($this, ax, ay, bx, by, w, base) {
     var dx = bx - ax;
@@ -26956,7 +26749,7 @@ var game = function (_) {
     var tmp_1 = mx - nx * h;
     var tmp_2 = my - ny * h;
     // Inline function 'kotlin.intArrayOf' call
-    var tmp_3 = new Int32Array([$this.q2b(base, 0.36), $this.q2b(base, 0.1), base, $this.p2b(base, 0.56), $this.p2b(base, 0.46), rimColor($this, $this.p2b(base, 0.7))]);
+    var tmp_3 = new Int32Array([$this.o2a(base, 0.36), $this.o2a(base, 0.1), base, $this.n2a(base, 0.56), $this.n2a(base, 0.46), rimColor($this, $this.n2a(base, 0.7))]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$2 = new Float32Array([0.0, 0.28, 0.47, 0.56, 0.9, 1.0]);
     return linN($this, tmp, tmp_0, tmp_1, tmp_2, tmp_3, tmp$ret$2);
@@ -26984,14 +26777,14 @@ var game = function (_) {
     c.vh(x, y, r, rad($this, x, y, r, alpha << 24, 0));
   }
   function drawBootSide($this, c, x, y, far) {
-    $this.i28_1.tg();
-    $this.i28_1.ug(x - 5.0, y - 11.0);
-    $this.i28_1.vg(x + 3.0, y - 11.0);
-    $this.i28_1.vg(x + 4.2, y - 6.5);
-    $this.i28_1.g19(x + 9.0, y - 5.8, x + 12.5, y - 3.5, x + 12.0, y);
-    $this.i28_1.vg(x - 6.0, y);
-    $this.i28_1.vg(x - 6.6, y - 5.0);
-    $this.i28_1.wg();
+    $this.x29_1.tg();
+    $this.x29_1.ug(x - 5.0, y - 11.0);
+    $this.x29_1.vg(x + 3.0, y - 11.0);
+    $this.x29_1.vg(x + 4.2, y - 6.5);
+    $this.x29_1.g19(x + 9.0, y - 5.8, x + 12.5, y - 3.5, x + 12.0, y);
+    $this.x29_1.vg(x - 6.0, y);
+    $this.x29_1.vg(x - 6.6, y - 5.0);
+    $this.x29_1.wg();
     var tmp = x - 6.0;
     var tmp_0 = y - 11.0;
     var tmp_1 = x + 10.0;
@@ -26999,9 +26792,9 @@ var game = function (_) {
     var tmp_2 = new Int32Array([-8747112, -13551290, -15855338]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$1 = new Float32Array([0.0, 0.5, 1.0]);
-    c.xg($this.i28_1, linN($this, tmp, tmp_0, tmp_1, y, tmp_2, tmp$ret$1));
+    c.xg($this.x29_1, linN($this, tmp, tmp_0, tmp_1, y, tmp_2, tmp$ret$1));
     if (far) {
-      c.xg($this.i28_1, color($this, 1342177280));
+      c.xg($this.x29_1, color($this, 1342177280));
     }
     c.xg(poly($this, new Float32Array([x + 5.0, y - 5.0, x + 11.0, y - 3.0, x + 11.6, y - 0.6, x + 6.0, y - 0.6])), lin($this, x, y - 5.0, x, y, 2013265919, 0));
     c.nj(x - 3.0, y - 9.0, x + 2.4, y - 8.4, stroke($this, -1426063361, 0.5));
@@ -27013,49 +26806,49 @@ var game = function (_) {
     c.nj(x - 7.0, y + 2.8, x + 6.0, y + 2.8, stroke($this, -1426063361, 0.35));
   }
   function drawMitt($this, c, gx, gy, angleDeg, st, far) {
-    var base = far ? $this.p2b(st.w24_1, 0.78) : st.w24_1;
+    var base = far ? $this.n2a(st.w24_1, 0.78) : st.w24_1;
     c.mg();
     c.ng(gx, gy);
     c.og(angleDeg);
-    $this.i28_1.tg();
-    $this.i28_1.ug(-4.8, -3.6);
-    $this.i28_1.g19(-6.0, 0.5, -5.4, 4.8, -2.2, 6.2);
-    $this.i28_1.g19(0.8, 7.2, 5.0, 5.6, 5.3, 1.0);
-    $this.i28_1.g19(5.4, -2.8, 3.0, -4.7, -0.8, -4.7);
-    $this.i28_1.wg();
+    $this.x29_1.tg();
+    $this.x29_1.ug(-4.8, -3.6);
+    $this.x29_1.g19(-6.0, 0.5, -5.4, 4.8, -2.2, 6.2);
+    $this.x29_1.g19(0.8, 7.2, 5.0, 5.6, 5.3, 1.0);
+    $this.x29_1.g19(5.4, -2.8, 3.0, -4.7, -0.8, -4.7);
+    $this.x29_1.wg();
     var tmp = -2.2;
     var tmp_0 = -2.4;
     // Inline function 'kotlin.intArrayOf' call
-    var tmp_1 = new Int32Array([$this.q2b(base, 0.55), $this.q2b(base, 0.12), base, $this.p2b(base, 0.62)]);
+    var tmp_1 = new Int32Array([$this.o2a(base, 0.55), $this.o2a(base, 0.12), base, $this.n2a(base, 0.62)]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$1 = new Float32Array([0.0, 0.3, 0.6, 1.0]);
-    c.xg($this.i28_1, radN($this, tmp, tmp_0, 10.0, tmp_1, tmp$ret$1));
-    c.xg($this.i28_1, stroke($this, $this.p2b(base, 0.35), 0.45));
-    c.nj(-2.8, 1.4, -2.6, 5.8, stroke($this, $this.p2b(base, 0.4), 0.5));
-    c.nj(0.0, 1.6, 0.3, 6.2, stroke($this, $this.p2b(base, 0.4), 0.5));
-    c.nj(2.8, 1.4, 3.1, 5.6, stroke($this, $this.p2b(base, 0.4), 0.5));
-    c.nz(-4.8, -5.4, 4.4, -3.2, lit($this, 0.0, -5.0, 1.0, -5.0, 2.4, $this.r2b(base) > 0.5 ? st.x24_1 : st.v24_1));
-    $this.l28_1.jj(-6.4, -1.0, -3.4, 3.6);
-    c.l16($this.l28_1, lin($this, -6.4, 0.0, -3.4, 0.0, $this.q2b(base, 0.4), $this.p2b(base, 0.8)));
-    $this.l28_1.jj(-3.8, -3.9, 0.6, -1.7);
-    c.l16($this.l28_1, color($this, -1711276033));
+    c.xg($this.x29_1, radN($this, tmp, tmp_0, 10.0, tmp_1, tmp$ret$1));
+    c.xg($this.x29_1, stroke($this, $this.n2a(base, 0.35), 0.45));
+    c.nj(-2.8, 1.4, -2.6, 5.8, stroke($this, $this.n2a(base, 0.4), 0.5));
+    c.nj(0.0, 1.6, 0.3, 6.2, stroke($this, $this.n2a(base, 0.4), 0.5));
+    c.nj(2.8, 1.4, 3.1, 5.6, stroke($this, $this.n2a(base, 0.4), 0.5));
+    c.nz(-4.8, -5.4, 4.4, -3.2, lit($this, 0.0, -5.0, 1.0, -5.0, 2.4, $this.p2a(base) > 0.5 ? st.x24_1 : st.v24_1));
+    $this.a2a_1.jj(-6.4, -1.0, -3.4, 3.6);
+    c.l16($this.a2a_1, lin($this, -6.4, 0.0, -3.4, 0.0, $this.o2a(base, 0.4), $this.n2a(base, 0.8)));
+    $this.a2a_1.jj(-3.8, -3.9, 0.6, -1.7);
+    c.l16($this.a2a_1, color($this, -1711276033));
     c.yg();
   }
   function drawSkaterUnits($this, c, st, abbr) {
     c.mg();
     c.ng(-13.0, 0.0);
-    var darkKit = $this.r2b(st.v24_1) < 0.3;
-    var pants = darkKit ? $this.q2b($this.p2b(st.v24_1, 0.85), 0.1) : $this.p2b(st.v24_1, 0.55);
-    var pantsFar = $this.p2b(pants, 0.7);
-    var sockFar = $this.p2b(st.z24_1, 0.72);
+    var darkKit = $this.p2a(st.v24_1) < 0.3;
+    var pants = darkKit ? $this.o2a($this.n2a(st.v24_1, 0.85), 0.1) : $this.n2a(st.v24_1, 0.55);
+    var pantsFar = $this.n2a(pants, 0.7);
+    var sockFar = $this.n2a(st.z24_1, 0.72);
     drawBootSide($this, c, -5.0, 96.3, true);
     limb($this, c, -4.0, 74.0, 9.0, -5.0, 88.0, 6.8, sockFar);
-    band_0($this, c, -4.0, 74.0, 9.0, -5.0, 88.0, 6.8, 0.36, 0.5, $this.p2b(st.x24_1, 0.72));
-    band_0($this, c, -4.0, 74.0, 9.0, -5.0, 88.0, 6.8, 0.66, 0.76, $this.p2b(st.x24_1, 0.72));
+    band_0($this, c, -4.0, 74.0, 9.0, -5.0, 88.0, 6.8, 0.36, 0.5, $this.n2a(st.x24_1, 0.72));
+    band_0($this, c, -4.0, 74.0, 9.0, -5.0, 88.0, 6.8, 0.66, 0.76, $this.n2a(st.x24_1, 0.72));
     limb($this, c, -1.0, 58.0, 14.0, -4.0, 74.0, 11.0, pantsFar);
     drawBootSide($this, c, 11.0, 96.3, false);
     limb($this, c, 14.0, 73.0, 10.0, 11.5, 88.0, 7.4, st.z24_1);
-    limb($this, c, 14.4, 76.0, 7.2, 12.6, 85.0, 6.0, $this.q2b(st.z24_1, 0.16));
+    limb($this, c, 14.4, 76.0, 7.2, 12.6, 85.0, 6.0, $this.o2a(st.z24_1, 0.16));
     c.nj(12.2, 77.0, 11.2, 85.0, stroke($this, 1728053247, 0.7));
     band_0($this, c, 14.0, 73.0, 10.0, 11.5, 88.0, 7.4, 0.36, 0.5, st.x24_1);
     band_0($this, c, 14.0, 73.0, 10.0, 11.5, 88.0, 7.4, 0.74, 0.84, st.x24_1);
@@ -27071,20 +26864,20 @@ var game = function (_) {
     c.mg();
     c.ng(14.2, 73.0);
     c.og(-18.0);
-    $this.l28_1.jj(-5.4, -4.8, 5.4, 4.8);
-    c.kj($this.l28_1, 3.4, 3.4, lit($this, 0.0, -4.8, 0.0, 4.8, 9.6, $this.q2b(pants, 0.18)));
+    $this.a2a_1.jj(-5.4, -4.8, 5.4, 4.8);
+    c.kj($this.a2a_1, 3.4, 3.4, lit($this, 0.0, -4.8, 0.0, 4.8, 9.6, $this.o2a(pants, 0.18)));
     c.nj(-4.0, -3.0, 3.4, -3.6, stroke($this, -1996488705, 0.7));
-    c.kj($this.l28_1, 3.4, 3.4, stroke($this, $this.p2b(pants, 0.3), 0.4));
+    c.kj($this.a2a_1, 3.4, 3.4, stroke($this, $this.n2a(pants, 0.3), 0.4));
     c.yg();
     c.nj(10.0, 60.0, 15.0, 69.0, stroke($this, st.x24_1, 1.5));
-    limb($this, c, 12.0, 30.0, 10.0, 18.0, 45.0, 8.6, $this.p2b(st.v24_1, 0.78));
-    limb($this, c, 18.0, 45.0, 8.6, 13.5, 62.0, 7.0, $this.p2b(st.v24_1, 0.78));
-    band_0($this, c, 18.0, 45.0, 8.6, 13.5, 62.0, 7.0, 0.62, 0.8, $this.p2b(st.w24_1, 0.78));
+    limb($this, c, 12.0, 30.0, 10.0, 18.0, 45.0, 8.6, $this.n2a(st.v24_1, 0.78));
+    limb($this, c, 18.0, 45.0, 8.6, 13.5, 62.0, 7.0, $this.n2a(st.v24_1, 0.78));
+    band_0($this, c, 18.0, 45.0, 8.6, 13.5, 62.0, 7.0, 0.62, 0.8, $this.n2a(st.w24_1, 0.78));
     c.mg();
     c.ng(13.5, 28.0);
     c.og(30.0);
-    $this.l28_1.jj(-6.4, -4.4, 6.4, 4.4);
-    c.l16($this.l28_1, lit($this, 0.0, -4.4, 0.0, 4.4, 8.8, $this.p2b(st.v24_1, 0.78)));
+    $this.a2a_1.jj(-6.4, -4.4, 6.4, 4.4);
+    c.l16($this.a2a_1, lit($this, 0.0, -4.4, 0.0, 4.4, 8.8, $this.n2a(st.v24_1, 0.78)));
     c.yg();
     drawTorso3q($this, c, st, abbr);
     c.mg();
@@ -27099,8 +26892,8 @@ var game = function (_) {
     c.mg();
     c.ng(-9.4, 28.4);
     c.og(-28.0);
-    $this.l28_1.jj(-8.0, -5.2, 8.0, 5.2);
-    c.l16($this.l28_1, lit($this, 0.0, -5.2, 0.0, 5.2, 10.4, st.v24_1));
+    $this.a2a_1.jj(-8.0, -5.2, 8.0, 5.2);
+    c.l16($this.a2a_1, lit($this, 0.0, -5.2, 0.0, 5.2, 10.4, st.v24_1));
     c.xg(poly($this, new Float32Array([2.6, -4.9, 4.4, -4.5, 4.6, 4.6, 2.8, 4.9])), color($this, st.w24_1));
     c.l16(new RectF(-5.8, -4.4, -1.0, -1.8), color($this, 2013265919));
     c.yg();
@@ -27111,13 +26904,13 @@ var game = function (_) {
     var sy1 = 96.5;
     limb($this, c, sx0, sy0, 2.1, sx1, sy1, 1.8, -12959929);
     drawTaper($this, c, sx0, sy0, 2.5, 3.0, 46.5, 2.5, color($this, -920330));
-    $this.i28_1.tg();
-    $this.i28_1.ug(29.8, 94.6);
-    $this.i28_1.vg(43.0, 95.2);
-    $this.i28_1.vg(43.2, 98.6);
-    $this.i28_1.vg(31.0, 98.8);
-    $this.i28_1.wg();
-    c.xg($this.i28_1, lin($this, 0.0, 94.6, 0.0, 98.8, -10919830, -15789804));
+    $this.x29_1.tg();
+    $this.x29_1.ug(29.8, 94.6);
+    $this.x29_1.vg(43.0, 95.2);
+    $this.x29_1.vg(43.2, 98.6);
+    $this.x29_1.vg(31.0, 98.8);
+    $this.x29_1.wg();
+    c.xg($this.x29_1, lin($this, 0.0, 94.6, 0.0, 98.8, -10919830, -15789804));
     c.nj(31.0, 95.2, 42.6, 95.7, stroke($this, -1996488705, 0.6));
     c.vh(40.0, 99.3, 2.2, color($this, 1426063360));
     c.vh(40.0, 98.6, 2.2, rad($this, 39.2, 97.8, 3.0, -11841190, -16053491));
@@ -27126,30 +26919,30 @@ var game = function (_) {
     c.yg();
   }
   function drawTorso3q($this, c, st, abbr) {
-    var lift = $this.r2b(st.v24_1) < 0.3 ? 0.2 : 0.1;
+    var lift = $this.p2a(st.v24_1) < 0.3 ? 0.2 : 0.1;
     c.mg();
     c.ng(2.0, 42.0);
     c.og(-7.0);
-    $this.i28_1.tg();
-    $this.i28_1.ug(-10.0, -16.0);
-    $this.i28_1.m16(0.0, -18.0, 11.0, -16.0);
-    $this.i28_1.g19(15.0, -14.0, 14.5, -8.0, 12.6, 3.0);
-    $this.i28_1.g19(12.2, 8.0, 15.6, 12.0, 15.2, 16.0);
-    $this.i28_1.m16(1.0, 19.0, -13.2, 16.0);
-    $this.i28_1.g19(-13.4, 12.0, -10.4, 8.0, -10.8, 3.0);
-    $this.i28_1.g19(-12.5, -8.0, -13.5, -13.0, -10.0, -16.0);
-    $this.i28_1.wg();
-    $this.k28_1.s2b($this.i28_1);
-    c.xg($this.k28_1, lin($this, 0.0, -16.0, 0.0, 17.0, $this.q2b(st.v24_1, lift), $this.p2b(st.v24_1, 0.8)));
+    $this.x29_1.tg();
+    $this.x29_1.ug(-10.0, -16.0);
+    $this.x29_1.m16(0.0, -18.0, 11.0, -16.0);
+    $this.x29_1.g19(15.0, -14.0, 14.5, -8.0, 12.6, 3.0);
+    $this.x29_1.g19(12.2, 8.0, 15.6, 12.0, 15.2, 16.0);
+    $this.x29_1.m16(1.0, 19.0, -13.2, 16.0);
+    $this.x29_1.g19(-13.4, 12.0, -10.4, 8.0, -10.8, 3.0);
+    $this.x29_1.g19(-12.5, -8.0, -13.5, -13.0, -10.0, -16.0);
+    $this.x29_1.wg();
+    $this.z29_1.q2a($this.x29_1);
+    c.xg($this.z29_1, lin($this, 0.0, -16.0, 0.0, 17.0, $this.o2a(st.v24_1, lift), $this.n2a(st.v24_1, 0.8)));
     c.mg();
-    c.mj($this.k28_1);
-    $this.t2b(c, -17.0, -16.0, 17.0, 17.0, st, st.a25_1);
+    c.mj($this.z29_1);
+    $this.r2a(c, -17.0, -16.0, 17.0, 17.0, st, st.a25_1);
     c.nz(-17.0, 9.5, 17.0, 13.0, color($this, st.w24_1));
     c.nz(-17.0, 13.0, 17.0, 17.0, color($this, st.x24_1));
     c.mg();
     c.ng(4.5, -3.0);
     c.vz(0.62, 1.0);
-    $this.u2b(c, 0.0, 0.0, 6.8, st, abbr);
+    $this.s2a(c, 0.0, 0.0, 6.8, st, abbr);
     c.yg();
     var tmp = -17.0;
     var tmp_0 = -17.0;
@@ -27163,11 +26956,11 @@ var game = function (_) {
     c.vh(-5.0, -6.0, 12.0, rad($this, -5.0, -6.0, 12.0, 956301311, 0));
     c.nz(-17.0, 4.0, 17.0, 18.0, lin($this, 0.0, 4.0, 0.0, 18.0, 0, 1879048192));
     c.mg();
-    c.l2b(8.5, -17.0, 17.0, 20.0);
-    c.xg($this.k28_1, stroke($this, withAlpha($this, rimColor($this, st.v24_1), 190), 2.4));
+    c.o29(8.5, -17.0, 17.0, 20.0);
+    c.xg($this.z29_1, stroke($this, withAlpha($this, rimColor($this, st.v24_1), 190), 2.4));
     c.yg();
     c.yg();
-    c.xg(poly($this, new Float32Array([-2.0, -16.4, 4.5, -9.5, 9.5, -16.4])), lin($this, 0.0, -16.0, 0.0, -9.0, $this.p2b(st.v24_1, 0.3), $this.p2b(st.v24_1, 0.6)));
+    c.xg(poly($this, new Float32Array([-2.0, -16.4, 4.5, -9.5, 9.5, -16.4])), lin($this, 0.0, -16.0, 0.0, -9.0, $this.n2a(st.v24_1, 0.3), $this.n2a(st.v24_1, 0.6)));
     c.nj(-2.0, -16.0, 4.5, -9.5, stroke($this, st.x24_1, 1.0));
     c.nj(9.5, -16.0, 4.5, -9.5, stroke($this, st.x24_1, 1.0));
     c.yg();
@@ -27180,16 +26973,16 @@ var game = function (_) {
     c.vz(1.22, 1.22);
     c.ng(-6.0, -22.0);
     ao($this, c, 8.0, 22.5, 5.0, 112);
-    $this.l28_1.jj(-4.4, 8.6, 1.6, 18.4);
-    c.l16($this.l28_1, lit($this, -3.0, 8.6, -1.0, 18.4, 6.0, $this.p2b(h, 0.8)));
-    $this.l28_1.jj(-2.8, 11.0, 0.2, 15.6);
-    c.l16($this.l28_1, color($this, 1711276032));
-    $this.l28_1.jj(2.5, 7.5, 15.8, 20.6);
+    $this.a2a_1.jj(-4.4, 8.6, 1.6, 18.4);
+    c.l16($this.a2a_1, lit($this, -3.0, 8.6, -1.0, 18.4, 6.0, $this.n2a(h, 0.8)));
+    $this.a2a_1.jj(-2.8, 11.0, 0.2, 15.6);
+    c.l16($this.a2a_1, color($this, 1711276032));
+    $this.a2a_1.jj(2.5, 7.5, 15.8, 20.6);
     // Inline function 'kotlin.intArrayOf' call
-    var tmp = new Int32Array([$this.q2b(-1723249, 0.3), -1723249, $this.p2b(-1723249, 0.78)]);
+    var tmp = new Int32Array([$this.o2a(-1723249, 0.3), -1723249, $this.n2a(-1723249, 0.78)]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$1 = new Float32Array([0.0, 0.5, 1.0]);
-    c.kj($this.l28_1, 6.0, 6.5, radN($this, 7.0, 12.0, 15.0, tmp, tmp$ret$1));
+    c.kj($this.a2a_1, 6.0, 6.5, radN($this, 7.0, 12.0, 15.0, tmp, tmp$ret$1));
     c.nz(3.0, 10.6, 15.4, 12.5, color($this, 805306368));
     c.vh(8.0, 14.3, 0.95, color($this, -14999769));
     c.vh(12.8, 14.3, 0.7, color($this, -14999769));
@@ -27197,47 +26990,47 @@ var game = function (_) {
     c.nj(11.8, 12.4, 13.8, 12.6, stroke($this, -10798298, 0.5));
     c.nj(10.4, 14.6, 10.9, 17.4, stroke($this, 1434467360, 0.6));
     c.nj(8.4, 19.4, 12.8, 19.4, stroke($this, -5215656, 0.7));
-    $this.i28_1.tg();
-    $this.i28_1.ug(-5.5, 16.0);
-    $this.i28_1.g19(-8.0, -5.0, 18.0, -5.0, 16.8, 13.5);
-    $this.i28_1.vg(14.2, 11.4);
-    $this.i28_1.m16(6.0, 9.0, -1.5, 11.8);
-    $this.i28_1.wg();
+    $this.x29_1.tg();
+    $this.x29_1.ug(-5.5, 16.0);
+    $this.x29_1.g19(-8.0, -5.0, 18.0, -5.0, 16.8, 13.5);
+    $this.x29_1.vg(14.2, 11.4);
+    $this.x29_1.m16(6.0, 9.0, -1.5, 11.8);
+    $this.x29_1.wg();
     var tmp_0 = -0.5;
     // Inline function 'kotlin.intArrayOf' call
-    var tmp_1 = new Int32Array([$this.q2b(h, 0.62), $this.q2b(h, 0.12), h, $this.p2b(h, 0.4)]);
+    var tmp_1 = new Int32Array([$this.o2a(h, 0.62), $this.o2a(h, 0.12), h, $this.n2a(h, 0.4)]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$3 = new Float32Array([0.0, 0.28, 0.56, 1.0]);
-    c.xg($this.i28_1, radN($this, tmp_0, 3.0, 20.0, tmp_1, tmp$ret$3));
+    c.xg($this.x29_1, radN($this, tmp_0, 3.0, 20.0, tmp_1, tmp$ret$3));
     c.mg();
-    c.mj($this.i28_1);
-    c.l2b(11.0, -6.0, 20.0, 20.0);
-    c.xg($this.i28_1, stroke($this, withAlpha($this, rimColor($this, h), 210), 2.6));
+    c.mj($this.x29_1);
+    c.o29(11.0, -6.0, 20.0, 20.0);
+    c.xg($this.x29_1, stroke($this, withAlpha($this, rimColor($this, h), 210), 2.6));
     c.yg();
     c.xg(poly($this, new Float32Array([-1.5, 11.8, 14.2, 11.4, 15.2, 13.2, -2.2, 13.6])), color($this, 1073741824));
-    $this.l28_1.jj(-3.8, 9.0, 2.6, 19.6);
-    c.l16($this.l28_1, lit($this, -3.0, 9.0, 0.0, 19.6, 6.4, $this.p2b(h, 0.9)));
-    c.l16($this.l28_1, stroke($this, $this.p2b(h, 0.35), 0.5));
-    $this.l28_1.jj(-1.8, 12.2, 1.2, 16.4);
-    c.l16($this.l28_1, color($this, -2013265920));
-    c.nj(2.2, 17.4, 6.5, 21.2, stroke($this, $this.p2b(h, 0.35), 0.8));
-    $this.i28_1.tg();
-    $this.i28_1.ug(6.5, -0.6);
-    $this.i28_1.m16(9.0, 4.0, 8.6, 10.6);
-    c.xg($this.i28_1, stroke($this, st.x24_1, 2.1));
+    $this.a2a_1.jj(-3.8, 9.0, 2.6, 19.6);
+    c.l16($this.a2a_1, lit($this, -3.0, 9.0, 0.0, 19.6, 6.4, $this.n2a(h, 0.9)));
+    c.l16($this.a2a_1, stroke($this, $this.n2a(h, 0.35), 0.5));
+    $this.a2a_1.jj(-1.8, 12.2, 1.2, 16.4);
+    c.l16($this.a2a_1, color($this, -2013265920));
+    c.nj(2.2, 17.4, 6.5, 21.2, stroke($this, $this.n2a(h, 0.35), 0.8));
+    $this.x29_1.tg();
+    $this.x29_1.ug(6.5, -0.6);
+    $this.x29_1.m16(9.0, 4.0, 8.6, 10.6);
+    c.xg($this.x29_1, stroke($this, st.x24_1, 2.1));
     c.mg();
     c.ng(0.2, 2.6);
     c.og(-25.0);
     c.vz(1.7, 1.0);
     c.vh(0.0, 0.0, 2.5, rad($this, 0.0, 0.0, 2.5, -218103809, 0));
     c.yg();
-    $this.i28_1.tg();
-    $this.i28_1.ug(3.0, 10.6);
-    $this.i28_1.m16(10.0, 9.0, 16.2, 11.6);
-    $this.i28_1.vg(16.2, 17.4);
-    $this.i28_1.m16(10.0, 19.0, 3.0, 17.4);
-    $this.i28_1.wg();
-    c.xg($this.i28_1, lin($this, 3.0, 10.0, 16.0, 18.0, 1086318335, 402653184));
+    $this.x29_1.tg();
+    $this.x29_1.ug(3.0, 10.6);
+    $this.x29_1.m16(10.0, 9.0, 16.2, 11.6);
+    $this.x29_1.vg(16.2, 17.4);
+    $this.x29_1.m16(10.0, 19.0, 3.0, 17.4);
+    $this.x29_1.wg();
+    c.xg($this.x29_1, lin($this, 3.0, 10.0, 16.0, 18.0, 1086318335, 402653184));
     c.nj(4.4, 12.0, 8.6, 11.4, stroke($this, -1426063361, 0.8));
     var inductionVariable = 0;
     if (inductionVariable <= 1)
@@ -27253,10 +27046,10 @@ var game = function (_) {
             var i = inductionVariable_0;
             inductionVariable_0 = inductionVariable_0 + 1 | 0;
             var y = 14.4 + i * 2.9 + off;
-            $this.i28_1.tg();
-            $this.i28_1.ug(3.0, y);
-            $this.i28_1.m16(10.0, y + 1.6, 16.0, y - 0.2);
-            c.xg($this.i28_1, stroke($this, col, w));
+            $this.x29_1.tg();
+            $this.x29_1.ug(3.0, y);
+            $this.x29_1.m16(10.0, y + 1.6, 16.0, y - 0.2);
+            c.xg($this.x29_1, stroke($this, col, w));
           }
            while (inductionVariable_0 <= 2);
         var inductionVariable_1 = 0;
@@ -27265,22 +27058,22 @@ var game = function (_) {
             var i_0 = inductionVariable_1;
             inductionVariable_1 = inductionVariable_1 + 1 | 0;
             var x = 4.2 + i_0 * 3.4;
-            $this.i28_1.tg();
-            $this.i28_1.ug(x, 12.8);
-            $this.i28_1.m16(x + 1.4, 17.0, x + 0.2 + off, 21.6);
-            c.xg($this.i28_1, stroke($this, col, w));
+            $this.x29_1.tg();
+            $this.x29_1.ug(x, 12.8);
+            $this.x29_1.m16(x + 1.4, 17.0, x + 0.2 + off, 21.6);
+            c.xg($this.x29_1, stroke($this, col, w));
           }
            while (inductionVariable_1 <= 3);
       }
        while (inductionVariable <= 1);
-    $this.l28_1.jj(5.0, 19.8, 14.5, 23.4);
-    c.l16($this.l28_1, lin($this, 0.0, 19.8, 0.0, 23.4, -3419172, -11116176));
+    $this.a2a_1.jj(5.0, 19.8, 14.5, 23.4);
+    c.l16($this.a2a_1, lin($this, 0.0, 19.8, 0.0, 23.4, -3419172, -11116176));
     c.yg();
   }
   function drawGoalieUnits($this, c, st, abbr) {
     var pad = -920586;
     c.mg();
-    c.v2b(-3.5, 0.0, 100.0);
+    c.t2a(-3.5, 0.0, 100.0);
     // Inline function 'kotlin.intArrayOf' call
     var indexedObject = new Int32Array([-1, 1]);
     var inductionVariable = 0;
@@ -27290,20 +27083,20 @@ var game = function (_) {
       inductionVariable = inductionVariable + 1 | 0;
       var x = s * 10.5;
       c.mg();
-      c.v2b(s * 3.2, x, 56.0);
-      $this.i28_1.tg();
-      $this.i28_1.ug(x - 7.6, 55.0);
-      $this.i28_1.vg(x + 7.6, 55.0);
-      $this.i28_1.g19(x + 9.4, 66.0, x + 8.4, 76.0, x + 9.2, 86.0);
-      $this.i28_1.g19(x + 9.6, 92.0, x + 8.8, 95.0, x + 8.4, 97.5);
-      $this.i28_1.vg(x - 8.4, 97.5);
-      $this.i28_1.g19(x - 8.8, 95.0, x - 9.6, 92.0, x - 9.2, 86.0);
-      $this.i28_1.g19(x - 8.4, 76.0, x - 9.4, 66.0, x - 7.6, 55.0);
-      $this.i28_1.wg();
-      $this.k28_1.s2b($this.i28_1);
-      c.xg($this.k28_1, lit($this, x, 55.0, x, 97.0, 18.4, pad));
+      c.t2a(s * 3.2, x, 56.0);
+      $this.x29_1.tg();
+      $this.x29_1.ug(x - 7.6, 55.0);
+      $this.x29_1.vg(x + 7.6, 55.0);
+      $this.x29_1.g19(x + 9.4, 66.0, x + 8.4, 76.0, x + 9.2, 86.0);
+      $this.x29_1.g19(x + 9.6, 92.0, x + 8.8, 95.0, x + 8.4, 97.5);
+      $this.x29_1.vg(x - 8.4, 97.5);
+      $this.x29_1.g19(x - 8.8, 95.0, x - 9.6, 92.0, x - 9.2, 86.0);
+      $this.x29_1.g19(x - 8.4, 76.0, x - 9.4, 66.0, x - 7.6, 55.0);
+      $this.x29_1.wg();
+      $this.z29_1.q2a($this.x29_1);
+      c.xg($this.z29_1, lit($this, x, 55.0, x, 97.0, 18.4, pad));
       c.mg();
-      c.mj($this.k28_1);
+      c.mj($this.z29_1);
       c.nz(x - 11.0, 60.0, x + 11.0, 66.5, lit($this, x, 63.0, x + 1.0, 63.5, 18.0, st.w24_1));
       c.nz(x - 11.0, 80.0, x + 11.0, 84.2, lit($this, x, 82.0, x + 1.0, 82.5, 18.0, st.v24_1));
       c.nz(x - 11.0, 87.0, x + 11.0, 90.4, lit($this, x, 88.0, x + 1.0, 88.5, 18.0, st.v24_1));
@@ -27329,15 +27122,15 @@ var game = function (_) {
         c.nz(x + 3.4 * s - 1.5, sy - 0.5, x + 3.4 * s + 1.5, sy + 2.4, lin($this, 0.0, sy, 0.0, sy + 2.0, -1511950, -8484716));
       }
       c.yg();
-      c.xg($this.k28_1, stroke($this, -7366493, 0.7));
-      $this.l28_1.jj(x - 7.4, 96.4, x + 7.4, 99.8);
-      c.kj($this.l28_1, 1.6, 1.6, lin($this, 0.0, 96.4, 0.0, 99.8, -12958896, -15986924));
+      c.xg($this.z29_1, stroke($this, -7366493, 0.7));
+      $this.a2a_1.jj(x - 7.4, 96.4, x + 7.4, 99.8);
+      c.kj($this.a2a_1, 1.6, 1.6, lin($this, 0.0, 96.4, 0.0, 99.8, -12958896, -15986924));
       c.yg();
     }
-    var darkKit = $this.r2b(st.v24_1) < 0.3;
-    var pants = darkKit ? $this.q2b($this.p2b(st.v24_1, 0.85), 0.1) : $this.p2b(st.v24_1, 0.55);
-    $this.l28_1.jj(-16.0, 46.0, 16.0, 61.0);
-    c.kj($this.l28_1, 5.0, 5.0, lit($this, -16.0, 46.0, 16.0, 61.0, 24.0, pants));
+    var darkKit = $this.p2a(st.v24_1) < 0.3;
+    var pants = darkKit ? $this.o2a($this.n2a(st.v24_1, 0.85), 0.1) : $this.n2a(st.v24_1, 0.55);
+    $this.a2a_1.jj(-16.0, 46.0, 16.0, 61.0);
+    c.kj($this.a2a_1, 5.0, 5.0, lit($this, -16.0, 46.0, 16.0, 61.0, 24.0, pants));
     // Inline function 'kotlin.intArrayOf' call
     var indexedObject_1 = new Int32Array([-1, 1]);
     var inductionVariable_2 = 0;
@@ -27345,64 +27138,64 @@ var game = function (_) {
     while (inductionVariable_2 < last_1) {
       var s_0 = indexedObject_1[inductionVariable_2];
       inductionVariable_2 = inductionVariable_2 + 1 | 0;
-      $this.l28_1.jj(s_0 * 10.5 - 8.2, 56.0, s_0 * 10.5 + 8.2, 68.0);
-      c.kj($this.l28_1, 3.0, 3.0, lit($this, s_0 * 10.5, 56.0, s_0 * 10.5 + 1.0, 68.0, 16.0, pants));
+      $this.a2a_1.jj(s_0 * 10.5 - 8.2, 56.0, s_0 * 10.5 + 8.2, 68.0);
+      c.kj($this.a2a_1, 3.0, 3.0, lit($this, s_0 * 10.5, 56.0, s_0 * 10.5 + 1.0, 68.0, 16.0, pants));
     }
     limb($this, c, -31.0, 56.0, 2.2, -27.0, 82.0, 2.2, -13618118);
-    $this.i28_1.tg();
-    $this.i28_1.ug(-30.8, 79.0);
-    $this.i28_1.vg(-23.4, 79.0);
-    $this.i28_1.vg(-22.6, 98.6);
-    $this.i28_1.vg(-31.8, 98.6);
-    $this.i28_1.wg();
+    $this.x29_1.tg();
+    $this.x29_1.ug(-30.8, 79.0);
+    $this.x29_1.vg(-23.4, 79.0);
+    $this.x29_1.vg(-22.6, 98.6);
+    $this.x29_1.vg(-31.8, 98.6);
+    $this.x29_1.wg();
     var tmp = -31.8;
     var tmp_0 = -22.6;
     // Inline function 'kotlin.intArrayOf' call
     var tmp_1 = new Int32Array([-996464, -4617652, -9680092]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$4 = new Float32Array([0.0, 0.5, 1.0]);
-    c.xg($this.i28_1, linN($this, tmp, 0.0, tmp_0, 0.0, tmp_1, tmp$ret$4));
+    c.xg($this.x29_1, linN($this, tmp, 0.0, tmp_0, 0.0, tmp_1, tmp$ret$4));
     c.nz(-22.8, 96.4, -9.0, 98.8, lin($this, 0.0, 96.4, 0.0, 98.8, -3564965, -10862818));
-    limb($this, c, 21.0, 31.0, 14.0, 30.0, 45.0, 11.5, $this.p2b(st.v24_1, 0.85));
-    limb($this, c, 30.0, 45.0, 11.5, 32.5, 57.0, 10.0, $this.p2b(st.v24_1, 0.85));
+    limb($this, c, 21.0, 31.0, 14.0, 30.0, 45.0, 11.5, $this.n2a(st.v24_1, 0.85));
+    limb($this, c, 30.0, 45.0, 11.5, 32.5, 57.0, 10.0, $this.n2a(st.v24_1, 0.85));
     limb($this, c, -21.0, 31.0, 14.0, -29.0, 45.0, 11.5, st.v24_1);
     limb($this, c, -29.0, 45.0, 11.5, -31.5, 57.5, 10.0, st.v24_1);
     band_0($this, c, -29.0, 45.0, 11.5, -31.0, 55.0, 9.0, 0.5, 0.75, st.w24_1);
-    band_0($this, c, 30.0, 45.0, 11.5, 31.0, 55.0, 9.0, 0.5, 0.75, $this.p2b(st.w24_1, 0.85));
+    band_0($this, c, 30.0, 45.0, 11.5, 31.0, 55.0, 9.0, 0.5, 0.75, $this.n2a(st.w24_1, 0.85));
     drawJerseyTorso($this, c, st, abbr, 1.22);
     c.mg();
     c.ng(-31.5, 56.5);
     c.og(-7.0);
-    $this.l28_1.jj(-6.6, -8.5, 6.6, 8.5);
+    $this.a2a_1.jj(-6.6, -8.5, 6.6, 8.5);
     var tmp_2 = -6.6;
     var tmp_3 = -8.0;
     // Inline function 'kotlin.intArrayOf' call
     var tmp_4 = new Int32Array([-460036, -3945515, -9735040]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$6 = new Float32Array([0.0, 0.5, 1.0]);
-    c.kj($this.l28_1, 3.4, 3.4, linN($this, tmp_2, tmp_3, 6.6, 8.0, tmp_4, tmp$ret$6));
+    c.kj($this.a2a_1, 3.4, 3.4, linN($this, tmp_2, tmp_3, 6.6, 8.0, tmp_4, tmp$ret$6));
     c.nz(-6.6, -8.5, 6.6, -4.5, lit($this, 0.0, -6.5, 1.0, -6.0, 13.0, st.w24_1));
     c.nz(-3.5, -1.0, 3.5, 6.0, color($this, 570425344));
-    c.kj($this.l28_1, 3.4, 3.4, stroke($this, -9735040, 0.7));
+    c.kj($this.a2a_1, 3.4, 3.4, stroke($this, -9735040, 0.7));
     c.l16(new RectF(-4.8, -7.0, -1.0, -3.0), color($this, -1711276033));
     c.yg();
     c.mg();
     c.ng(32.5, 56.0);
     c.og(7.0);
-    $this.i28_1.tg();
-    $this.i28_1.ug(-6.4, -8.0);
-    $this.i28_1.g19(-5.5, -13.5, 4.5, -13.5, 7.0, -7.0);
-    $this.i28_1.g19(9.0, 0.0, 8.0, 8.0, 1.5, 9.0);
-    $this.i28_1.g19(-4.5, 9.0, -7.4, 4.0, -6.4, -8.0);
-    $this.i28_1.wg();
+    $this.x29_1.tg();
+    $this.x29_1.ug(-6.4, -8.0);
+    $this.x29_1.g19(-5.5, -13.5, 4.5, -13.5, 7.0, -7.0);
+    $this.x29_1.g19(9.0, 0.0, 8.0, 8.0, 1.5, 9.0);
+    $this.x29_1.g19(-4.5, 9.0, -7.4, 4.0, -6.4, -8.0);
+    $this.x29_1.wg();
     var tmp_5 = -2.0;
     var tmp_6 = -6.0;
     // Inline function 'kotlin.intArrayOf' call
-    var tmp_7 = new Int32Array([$this.q2b(st.w24_1, 0.5), st.w24_1, $this.p2b(st.w24_1, 0.55)]);
+    var tmp_7 = new Int32Array([$this.o2a(st.w24_1, 0.5), st.w24_1, $this.n2a(st.w24_1, 0.55)]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$8 = new Float32Array([0.0, 0.45, 1.0]);
-    c.xg($this.i28_1, radN($this, tmp_5, tmp_6, 17.0, tmp_7, tmp$ret$8));
-    c.xg($this.i28_1, stroke($this, $this.p2b(st.w24_1, 0.4), 0.6));
+    c.xg($this.x29_1, radN($this, tmp_5, tmp_6, 17.0, tmp_7, tmp$ret$8));
+    c.xg($this.x29_1, stroke($this, $this.n2a(st.w24_1, 0.4), 0.6));
     c.nj(-3.5, 0.0, 6.0, 0.0, stroke($this, 1711276032, 0.8));
     c.l16(new RectF(-4.0, -9.5, 0.6, -5.2), color($this, -1711276033));
     c.yg();
@@ -27415,22 +27208,22 @@ var game = function (_) {
     c.ng(0.0, 22.0);
     c.vz(1.12, 1.12);
     c.ng(0.0, -22.0);
-    c.v2b(3.5, 0.0, 22.0);
-    $this.l28_1.jj(-5.2, 20.0, 5.2, 27.0);
-    c.kj($this.l28_1, 2.4, 2.4, lit($this, 0.0, 20.0, 1.0, 27.0, 10.0, $this.p2b(h, 0.6)));
-    $this.l28_1.jj(-3.8, 18.4, 3.8, 24.5);
-    c.o16($this.l28_1, color($this, $this.p2b(-1723249, 0.7)));
-    $this.l28_1.jj(-12.0, -1.4, 12.0, 22.8);
+    c.t2a(3.5, 0.0, 22.0);
+    $this.a2a_1.jj(-5.2, 20.0, 5.2, 27.0);
+    c.kj($this.a2a_1, 2.4, 2.4, lit($this, 0.0, 20.0, 1.0, 27.0, 10.0, $this.n2a(h, 0.6)));
+    $this.a2a_1.jj(-3.8, 18.4, 3.8, 24.5);
+    c.o16($this.a2a_1, color($this, $this.n2a(-1723249, 0.7)));
+    $this.a2a_1.jj(-12.0, -1.4, 12.0, 22.8);
     var tmp = -5.5;
     // Inline function 'kotlin.intArrayOf' call
-    var tmp_0 = new Int32Array([$this.q2b(h, 0.6), $this.q2b(h, 0.1), h, $this.p2b(h, 0.38)]);
+    var tmp_0 = new Int32Array([$this.o2a(h, 0.6), $this.o2a(h, 0.1), h, $this.n2a(h, 0.38)]);
     // Inline function 'kotlin.floatArrayOf' call
     var tmp$ret$1 = new Float32Array([0.0, 0.3, 0.58, 1.0]);
-    c.l16($this.l28_1, radN($this, tmp, 3.5, 24.0, tmp_0, tmp$ret$1));
+    c.l16($this.a2a_1, radN($this, tmp, 3.5, 24.0, tmp_0, tmp$ret$1));
     c.mg();
-    $this.k28_1.tg();
-    $this.k28_1.w2b($this.l28_1, Direction_CW_getInstance());
-    c.mj($this.k28_1);
+    $this.z29_1.tg();
+    $this.z29_1.u2a($this.a2a_1, Direction_CW_getInstance());
+    c.mj($this.z29_1);
     // Inline function 'kotlin.intArrayOf' call
     var indexedObject = new Int32Array([-1, 1]);
     var inductionVariable = 0;
@@ -27438,27 +27231,27 @@ var game = function (_) {
     while (inductionVariable < last) {
       var s = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      $this.i28_1.tg();
-      $this.i28_1.ug(s * 5.5, -2.0);
-      $this.i28_1.m16(s * 12.5, 8.0, s * 7.5, 24.0);
-      c.xg($this.i28_1, stroke($this, st.w24_1, 3.2));
-      $this.i28_1.tg();
-      $this.i28_1.ug(s * 7.6, -2.0);
-      $this.i28_1.m16(s * 14.6, 8.0, s * 9.6, 24.0);
-      c.xg($this.i28_1, stroke($this, st.x24_1, 0.9));
+      $this.x29_1.tg();
+      $this.x29_1.ug(s * 5.5, -2.0);
+      $this.x29_1.m16(s * 12.5, 8.0, s * 7.5, 24.0);
+      c.xg($this.x29_1, stroke($this, st.w24_1, 3.2));
+      $this.x29_1.tg();
+      $this.x29_1.ug(s * 7.6, -2.0);
+      $this.x29_1.m16(s * 14.6, 8.0, s * 9.6, 24.0);
+      c.xg($this.x29_1, stroke($this, st.x24_1, 0.9));
     }
     c.yg();
     c.mg();
     c.ng(0.0, 3.2);
     c.vz(0.9, 1.0);
-    $this.u2b(c, 0.0, 0.0, 2.9, st, abbr);
+    $this.s2a(c, 0.0, 0.0, 2.9, st, abbr);
     c.yg();
     c.mg();
-    c.l2b(7.5, -3.0, 14.0, 25.0);
+    c.o29(7.5, -3.0, 14.0, 25.0);
     c.l16(new RectF(-12.0, -1.4, 12.0, 22.8), stroke($this, withAlpha($this, rimColor($this, h), 200), 2.4));
     c.yg();
-    $this.l28_1.jj(-6.9, 8.0, 6.9, 20.2);
-    c.kj($this.l28_1, 4.2, 4.2, rad($this, 0.0, 13.5, 9.0, -12958638, -16118768));
+    $this.a2a_1.jj(-6.9, 8.0, 6.9, 20.2);
+    c.kj($this.a2a_1, 4.2, 4.2, rad($this, 0.0, 13.5, 9.0, -12958638, -16118768));
     var inductionVariable_0 = 0;
     if (inductionVariable_0 <= 1)
       do {
@@ -27471,10 +27264,10 @@ var game = function (_) {
           do {
             var i = inductionVariable_1;
             inductionVariable_1 = inductionVariable_1 + 1 | 0;
-            $this.i28_1.tg();
-            $this.i28_1.ug(i * 2.9, 8.3);
-            $this.i28_1.m16(i * 3.2, 14.5, i * 2.7, 19.8);
-            c.xg($this.i28_1, stroke($this, col, w));
+            $this.x29_1.tg();
+            $this.x29_1.ug(i * 2.9, 8.3);
+            $this.x29_1.m16(i * 3.2, 14.5, i * 2.7, 19.8);
+            c.xg($this.x29_1, stroke($this, col, w));
           }
            while (inductionVariable_1 <= 2);
         var inductionVariable_2 = 0;
@@ -27483,10 +27276,10 @@ var game = function (_) {
             var i_0 = inductionVariable_2;
             inductionVariable_2 = inductionVariable_2 + 1 | 0;
             var y = 10.5 + i_0 * 3.6;
-            $this.i28_1.tg();
-            $this.i28_1.ug(-6.7, y);
-            $this.i28_1.m16(0.0, y + 1.5, 6.7, y);
-            c.xg($this.i28_1, stroke($this, col, w));
+            $this.x29_1.tg();
+            $this.x29_1.ug(-6.7, y);
+            $this.x29_1.m16(0.0, y + 1.5, 6.7, y);
+            c.xg($this.x29_1, stroke($this, col, w));
           }
            while (inductionVariable_2 <= 2);
       }
@@ -27501,23 +27294,23 @@ var game = function (_) {
   }
   function drawJerseyTorso($this, c, st, abbr, bulk) {
     var a = 18.5 * bulk;
-    var lift = $this.r2b(st.v24_1) < 0.3 ? 0.2 : 0.1;
-    $this.i28_1.tg();
-    $this.i28_1.ug(-14.0 * bulk, 22.0);
-    $this.i28_1.m16(0.0, 20.2, 14.0 * bulk, 22.0);
-    $this.i28_1.g19(a + 2.0, 22.0, a + 3.0, 26.0, a + 1.5, 33.0);
-    $this.i28_1.vg(16.8 * bulk + 2.2, 57.0);
-    $this.i28_1.m16(0.0, 59.6, -16.8 * bulk - 2.2, 57.0);
-    $this.i28_1.vg(-a - 1.5, 33.0);
-    $this.i28_1.g19(-a - 3.0, 26.0, -a - 2.0, 22.0, -14.0 * bulk, 22.0);
-    $this.i28_1.wg();
-    $this.k28_1.s2b($this.i28_1);
+    var lift = $this.p2a(st.v24_1) < 0.3 ? 0.2 : 0.1;
+    $this.x29_1.tg();
+    $this.x29_1.ug(-14.0 * bulk, 22.0);
+    $this.x29_1.m16(0.0, 20.2, 14.0 * bulk, 22.0);
+    $this.x29_1.g19(a + 2.0, 22.0, a + 3.0, 26.0, a + 1.5, 33.0);
+    $this.x29_1.vg(16.8 * bulk + 2.2, 57.0);
+    $this.x29_1.m16(0.0, 59.6, -16.8 * bulk - 2.2, 57.0);
+    $this.x29_1.vg(-a - 1.5, 33.0);
+    $this.x29_1.g19(-a - 3.0, 26.0, -a - 2.0, 22.0, -14.0 * bulk, 22.0);
+    $this.x29_1.wg();
+    $this.z29_1.q2a($this.x29_1);
     var l = -a - 4.0;
     var r = a + 4.0;
-    c.xg($this.k28_1, lin($this, 0.0, 22.0, 0.0, 58.0, $this.q2b(st.v24_1, lift), $this.p2b(st.v24_1, 0.8)));
+    c.xg($this.z29_1, lin($this, 0.0, 22.0, 0.0, 58.0, $this.o2a(st.v24_1, lift), $this.n2a(st.v24_1, 0.8)));
     c.mg();
-    c.mj($this.k28_1);
-    $this.t2b(c, l, 22.0, r, 57.0, st, st.a25_1);
+    c.mj($this.z29_1);
+    $this.r2a(c, l, 22.0, r, 57.0, st, st.a25_1);
     c.nz(l, 51.5, r, 54.5, color($this, st.w24_1));
     c.nz(l, 54.5, r, 58.0, color($this, st.x24_1));
     if (bulk > 1.0) {
@@ -27527,20 +27320,20 @@ var game = function (_) {
           var k = inductionVariable;
           inductionVariable = inductionVariable + 1 | 0;
           var y = 36.0 + k * 5.2;
-          $this.i28_1.tg();
-          $this.i28_1.ug(l, y);
-          $this.i28_1.m16(0.0, y + 2.4, r, y);
-          c.xg($this.i28_1, stroke($this, 1426063360, 1.1));
-          $this.i28_1.tg();
-          $this.i28_1.ug(l, y + 1.0);
-          $this.i28_1.m16(0.0, y + 3.4, r, y + 1.0);
-          c.xg($this.i28_1, stroke($this, 872415231, 0.6));
+          $this.x29_1.tg();
+          $this.x29_1.ug(l, y);
+          $this.x29_1.m16(0.0, y + 2.4, r, y);
+          c.xg($this.x29_1, stroke($this, 1426063360, 1.1));
+          $this.x29_1.tg();
+          $this.x29_1.ug(l, y + 1.0);
+          $this.x29_1.m16(0.0, y + 3.4, r, y + 1.0);
+          c.xg($this.x29_1, stroke($this, 872415231, 0.6));
         }
          while (inductionVariable <= 2);
     }
     c.mg();
     c.vz(0.92, 1.0);
-    $this.u2b(c, 1.0, 39.0, 7.4 * bulk, st, abbr);
+    $this.s2a(c, 1.0, 39.0, 7.4 * bulk, st, abbr);
     c.yg();
     // Inline function 'kotlin.intArrayOf' call
     var tmp = new Int32Array([889192447, 318767103, 0, 1845493760, 1509949440, -1207959552]);
@@ -27551,8 +27344,8 @@ var game = function (_) {
     c.vh(-6.0, 33.0, 16.0, rad($this, -6.0, 33.0, 16.0, 956301311, 0));
     c.nz(l, 46.0, r, 58.0, lin($this, 0.0, 46.0, 0.0, 58.0, 0, 1879048192));
     c.mg();
-    c.l2b(a - 3.0, 22.0, r + 2.0, 60.0);
-    c.xg($this.k28_1, stroke($this, withAlpha($this, rimColor($this, st.v24_1), 190), 2.4));
+    c.o29(a - 3.0, 22.0, r + 2.0, 60.0);
+    c.xg($this.z29_1, stroke($this, withAlpha($this, rimColor($this, st.v24_1), 190), 2.4));
     c.yg();
     c.yg();
     // Inline function 'kotlin.intArrayOf' call
@@ -27565,46 +27358,46 @@ var game = function (_) {
       c.mg();
       c.ng(s * 17.5 * bulk * 0.95, 25.2);
       c.og(s * 14.0);
-      $this.l28_1.jj(-8.4, -4.4, 8.4, 4.4);
-      c.l16($this.l28_1, lit($this, 0.0, -4.4, 0.0, 4.4, 8.8, s < 0 ? st.v24_1 : $this.p2b(st.v24_1, 0.9)));
+      $this.a2a_1.jj(-8.4, -4.4, 8.4, 4.4);
+      c.l16($this.a2a_1, lit($this, 0.0, -4.4, 0.0, 4.4, 8.8, s < 0 ? st.v24_1 : $this.n2a(st.v24_1, 0.9)));
       c.nj(-6.0, 0.4, 6.0, 0.4, stroke($this, withAlpha($this, st.w24_1, 200), 1.3));
       c.yg();
     }
-    c.xg(poly($this, new Float32Array([-5.8, 21.4, 0.0, 28.4, 5.8, 21.4])), lin($this, 0.0, 21.0, 0.0, 28.0, $this.p2b(st.v24_1, 0.3), $this.p2b(st.v24_1, 0.6)));
+    c.xg(poly($this, new Float32Array([-5.8, 21.4, 0.0, 28.4, 5.8, 21.4])), lin($this, 0.0, 21.0, 0.0, 28.0, $this.n2a(st.v24_1, 0.3), $this.n2a(st.v24_1, 0.6)));
     c.nj(-5.8, 21.8, 0.0, 28.4, stroke($this, st.x24_1, 1.0));
     c.nj(5.8, 21.8, 0.0, 28.4, stroke($this, st.x24_1, 1.0));
   }
   function drawCrest$frame($r, $st, $cx, $cy, scale) {
     var k = $r * scale;
-    TeamArt_getInstance().i28_1.tg();
+    TeamArt_getInstance().x29_1.tg();
     switch ($st.c25_1.f2_1) {
       case 0:
-        TeamArt_getInstance().i28_1.x2b($cx, $cy, k, Direction_CW_getInstance());
+        TeamArt_getInstance().x29_1.v2a($cx, $cy, k, Direction_CW_getInstance());
         break;
       case 1:
-        TeamArt_getInstance().i28_1.ug($cx - k, $cy - k);
-        TeamArt_getInstance().i28_1.vg($cx + k, $cy - k);
-        TeamArt_getInstance().i28_1.vg($cx + k, $cy + k * 0.15);
-        TeamArt_getInstance().i28_1.m16($cx + k, $cy + k * 0.8, $cx, $cy + k * 1.15);
-        TeamArt_getInstance().i28_1.m16($cx - k, $cy + k * 0.8, $cx - k, $cy + k * 0.15);
-        TeamArt_getInstance().i28_1.wg();
+        TeamArt_getInstance().x29_1.ug($cx - k, $cy - k);
+        TeamArt_getInstance().x29_1.vg($cx + k, $cy - k);
+        TeamArt_getInstance().x29_1.vg($cx + k, $cy + k * 0.15);
+        TeamArt_getInstance().x29_1.m16($cx + k, $cy + k * 0.8, $cx, $cy + k * 1.15);
+        TeamArt_getInstance().x29_1.m16($cx - k, $cy + k * 0.8, $cx - k, $cy + k * 0.15);
+        TeamArt_getInstance().x29_1.wg();
         break;
       case 2:
-        TeamArt_getInstance().i28_1.ug($cx, $cy - k * 1.2);
-        TeamArt_getInstance().i28_1.vg($cx + k * 1.05, $cy);
-        TeamArt_getInstance().i28_1.vg($cx, $cy + k * 1.2);
-        TeamArt_getInstance().i28_1.vg($cx - k * 1.05, $cy);
-        TeamArt_getInstance().i28_1.wg();
+        TeamArt_getInstance().x29_1.ug($cx, $cy - k * 1.2);
+        TeamArt_getInstance().x29_1.vg($cx + k * 1.05, $cy);
+        TeamArt_getInstance().x29_1.vg($cx, $cy + k * 1.2);
+        TeamArt_getInstance().x29_1.vg($cx - k * 1.05, $cy);
+        TeamArt_getInstance().x29_1.wg();
         break;
       case 3:
-        TeamArt_getInstance().l28_1.jj($cx - k, $cy - k * 0.95, $cx + k, $cy + k * 0.95);
-        TeamArt_getInstance().i28_1.lj(TeamArt_getInstance().l28_1, k * 0.4, k * 0.4, Direction_CW_getInstance());
+        TeamArt_getInstance().a2a_1.jj($cx - k, $cy - k * 0.95, $cx + k, $cy + k * 0.95);
+        TeamArt_getInstance().x29_1.lj(TeamArt_getInstance().a2a_1, k * 0.4, k * 0.4, Direction_CW_getInstance());
         break;
       default:
         noWhenBranchMatchedException();
         break;
     }
-    return TeamArt_getInstance().i28_1;
+    return TeamArt_getInstance().x29_1;
   }
   function TeamArt$skaterBitmap$lambda($st, $abbr) {
     return (it) => {
@@ -27627,30 +27420,30 @@ var game = function (_) {
   function rebuild($this) {
     var w = $this.ai_1;
     var h = $this.bi_1;
-    var st = $this.l2c_1;
-    var t = $this.k2c_1;
-    var tmp0_safe_receiver = $this.b2d_1;
+    var st = $this.l2b_1;
+    var t = $this.k2b_1;
+    var tmp0_safe_receiver = $this.b2c_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
       tmp0_safe_receiver.rz();
     }
-    var tmp1_safe_receiver = $this.c2d_1;
+    var tmp1_safe_receiver = $this.c2c_1;
     if (tmp1_safe_receiver == null)
       null;
     else {
       tmp1_safe_receiver.rz();
     }
-    var tmp2_safe_receiver = $this.d2d_1;
+    var tmp2_safe_receiver = $this.d2c_1;
     if (tmp2_safe_receiver == null)
       null;
     else {
       tmp2_safe_receiver.rz();
     }
-    $this.b2d_1 = null;
-    $this.c2d_1 = null;
-    $this.d2d_1 = null;
-    $this.a2d_1 = false;
+    $this.b2c_1 = null;
+    $this.c2c_1 = null;
+    $this.d2c_1 = null;
+    $this.a2c_1 = false;
     var tmp = $this;
     var tmp4_safe_receiver = t == null ? null : t.i19();
     var tmp_0;
@@ -27662,7 +27455,7 @@ var game = function (_) {
       tmp_0 = tmp4_safe_receiver.toUpperCase();
     }
     var tmp5_elvis_lhs = tmp_0;
-    tmp.z2c_1 = tmp5_elvis_lhs == null ? '' : tmp5_elvis_lhs;
+    tmp.z2b_1 = tmp5_elvis_lhs == null ? '' : tmp5_elvis_lhs;
     if (w <= 0 || h <= 0 || st == null || t == null)
       return Unit_instance;
     var goalieScale = 0.84;
@@ -27673,18 +27466,18 @@ var game = function (_) {
     var uByHeight = h * (0.88 - 0.03) / 108.0;
     // Inline function 'kotlin.math.min' call
     var u = Math.min(uByWidth, uByHeight);
-    $this.i2d_1 = u;
-    $this.j2d_1 = u * goalieScale;
-    $this.e2d_1 = 0.36 * w;
-    $this.f2d_1 = 0.68 * w;
-    $this.g2d_1 = h * 0.88;
-    $this.h2d_1 = h * 0.8;
+    $this.i2c_1 = u;
+    $this.j2c_1 = u * goalieScale;
+    $this.e2c_1 = 0.36 * w;
+    $this.f2c_1 = 0.68 * w;
+    $this.g2c_1 = h * 0.88;
+    $this.h2c_1 = h * 0.8;
     var sPx = coerceAtLeast_0(numberToInt(u * 100.0), 8);
-    var gPx = coerceAtLeast_0(numberToInt($this.j2d_1 * 100.0), 8);
-    $this.i2d_1 = sPx / 100.0;
-    $this.j2d_1 = gPx / 100.0;
-    $this.b2d_1 = TeamArt_getInstance().y28(st, t.ly_1, sPx);
-    $this.c2d_1 = TeamArt_getInstance().z28(st, t.ly_1, gPx);
+    var gPx = coerceAtLeast_0(numberToInt($this.j2c_1 * 100.0), 8);
+    $this.i2c_1 = sPx / 100.0;
+    $this.j2c_1 = gPx / 100.0;
+    $this.b2c_1 = TeamArt_getInstance().z2a(st, t.ly_1, sPx);
+    $this.c2c_1 = TeamArt_getInstance().a2b(st, t.ly_1, gPx);
   }
   var Companion_instance_28;
   function Companion_getInstance_28() {
@@ -27694,7 +27487,7 @@ var game = function (_) {
     return 'pph.' + $this.n20_1 + '.' + k;
   }
   function raw_0($this, k) {
-    return Store_getInstance().q2d(key($this, k));
+    return Store_getInstance().q2c(key($this, k));
   }
   var Store_instance;
   function Store_getInstance() {
@@ -27748,19 +27541,19 @@ var game = function (_) {
   }
   function AudioEngine$load$lambda($id) {
     return (it) => {
-      AudioEngine_getInstance().f2e_1.t7($id);
+      AudioEngine_getInstance().f2d_1.t7($id);
       return Unit_instance;
     };
   }
   function AudioEngine$load$lambda_0($id) {
     return (b) => {
-      AudioEngine_getInstance().f2e_1.t7($id);
-      var tmp0 = AudioEngine_getInstance().d2e_1;
+      AudioEngine_getInstance().f2d_1.t7($id);
+      var tmp0 = AudioEngine_getInstance().d2d_1;
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.collections.set' call
       var key = $id;
       tmp0.e5(key, b);
-      var tmp0_safe_receiver = AudioEngine_getInstance().e2e_1.f5($id);
+      var tmp0_safe_receiver = AudioEngine_getInstance().e2d_1.f5($id);
       if (tmp0_safe_receiver == null)
         null;
       else {
@@ -28109,7 +27902,7 @@ var game = function (_) {
     $this.uf_1.setTransform(1, 0, 0, 1, 0, 0);
     $this.uf_1.globalAlpha = 1;
     $this.uf_1.globalCompositeOperation = 'source-over';
-    $this.uf_1.drawImage(MeshGl_getInstance().v2g(), 0, 0);
+    $this.uf_1.drawImage(MeshGl_getInstance().v2f(), 0, 0);
     $this.uf_1.restore();
     forget($this);
   }
@@ -28118,8 +27911,8 @@ var game = function (_) {
       flushMeshes($this);
     }
     var tmp0_safe_receiver = p.fh_1;
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.h2f_1;
-    var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.g2f_1;
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.h2e_1;
+    var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.g2e_1;
     var op = tmp2_elvis_lhs == null ? 'source-over' : tmp2_elvis_lhs;
     if (!(op === $this.dg_1)) {
       $this.dg_1 = op;
@@ -28128,7 +27921,7 @@ var game = function (_) {
     var f = p.gh_1;
     var tmp;
     if (f instanceof ColorMatrixColorFilter) {
-      tmp = extra * f.d2f_1;
+      tmp = extra * f.d2e_1;
     } else {
       tmp = extra;
     }
@@ -28144,10 +27937,10 @@ var game = function (_) {
       common($this, p, 1.0);
       if (!equals($this.xf_1, p.zg_1)) {
         $this.xf_1 = p.zg_1;
-        $this.uf_1.fillStyle = Color_getInstance().r2e(p.zg_1);
+        $this.uf_1.fillStyle = Color_getInstance().r2d(p.zg_1);
       }
     } else {
-      common($this, p, p.c2g() / 255.0);
+      common($this, p, p.c2f() / 255.0);
       if (!($this.xf_1 === sh)) {
         $this.xf_1 = sh;
         $this.uf_1.fillStyle = sh.e1m_1;
@@ -28160,10 +27953,10 @@ var game = function (_) {
       common($this, p, 1.0);
       if (!equals($this.yf_1, p.zg_1)) {
         $this.yf_1 = p.zg_1;
-        $this.uf_1.strokeStyle = Color_getInstance().r2e(p.zg_1);
+        $this.uf_1.strokeStyle = Color_getInstance().r2d(p.zg_1);
       }
     } else {
-      common($this, p, p.c2g() / 255.0);
+      common($this, p, p.c2f() / 255.0);
       if (!($this.yf_1 === sh)) {
         $this.yf_1 = sh;
         $this.uf_1.strokeStyle = sh.e1m_1;
@@ -28176,19 +27969,19 @@ var game = function (_) {
     }
     if (!p.ch_1.equals($this.eg_1)) {
       $this.eg_1 = p.ch_1;
-      $this.uf_1.lineCap = p.ch_1.p2f_1;
+      $this.uf_1.lineCap = p.ch_1.p2e_1;
     }
     if (!p.dh_1.equals($this.fg_1)) {
       $this.fg_1 = p.dh_1;
-      $this.uf_1.lineJoin = p.dh_1.s2f_1;
+      $this.uf_1.lineJoin = p.dh_1.s2e_1;
       $this.uf_1.miterLimit = 4;
     }
     var e = p.hh_1;
     if (!(e === $this.gg_1)) {
       $this.gg_1 = e;
       if (e instanceof DashPathEffect) {
-        $this.uf_1.setLineDash(toTypedArray(e.i2f_1));
-        $this.uf_1.lineDashOffset = e.j2f_1;
+        $this.uf_1.setLineDash(toTypedArray(e.i2e_1));
+        $this.uf_1.lineDashOffset = e.j2e_1;
       } else {
         $this.uf_1.setLineDash([]);
       }
@@ -28207,7 +28000,7 @@ var game = function (_) {
         $this.uf_1.restore();
       } else {
         var tmp1_safe_receiver = p.fh_1;
-        if (equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.h2f_1, Mode_DST_IN_getInstance())) {
+        if (equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.h2e_1, Mode_DST_IN_getInstance())) {
           $this.uf_1.save();
           $this.uf_1.clip();
           $this.uf_1.fill();
@@ -28294,7 +28087,7 @@ var game = function (_) {
     // Inline function 'kotlin.math.max' call
     var b_5 = y1 - y0 | 0;
     var h = Math.max(1, b_5);
-    var tmp0_elvis_lhs = removeLastOrNull(Companion_getInstance_36().e2h_1);
+    var tmp0_elvis_lhs = removeLastOrNull(Companion_getInstance_36().e2g_1);
     var tmp;
     if (tmp0_elvis_lhs == null) {
       // Inline function 'kotlin.js.unsafeCast' call
@@ -28322,16 +28115,16 @@ var game = function (_) {
   function image($this, b, x, y, w, h, p) {
     if (b.jz_1 || !(w > 0.0 && h > 0.0))
       return Unit_instance;
-    var tmp = p == null ? Companion_getInstance_36().d2h_1 : p;
-    var tmp2_elvis_lhs = p == null ? null : p.c2g();
+    var tmp = p == null ? Companion_getInstance_36().d2g_1 : p;
+    var tmp2_elvis_lhs = p == null ? null : p.c2f();
     common($this, tmp, (tmp2_elvis_lhs == null ? 255 : tmp2_elvis_lhs) / 255.0);
     var f = p == null ? null : p.gh_1;
     if (f instanceof PorterDuffColorFilter) {
       var t = newCanvas(b.cz_1, b.dz_1);
       var c = t.getContext('2d');
       c.drawImage(b.ez_1, 0, 0);
-      c.globalCompositeOperation = f.z2e_1.g2f_1;
-      c.fillStyle = Color_getInstance().r2e(f.y2e_1);
+      c.globalCompositeOperation = f.z2d_1.g2e_1;
+      c.fillStyle = Color_getInstance().r2d(f.y2d_1);
       c.fillRect(0, 0, b.cz_1, b.dz_1);
       $this.uf_1.drawImage(t, x, y, w, h);
       t.width = 0;
@@ -28341,18 +28134,18 @@ var game = function (_) {
     }
   }
   function mesh($this, b, repeat, v, t, n, idx, ni, mul) {
-    if (!MeshGl_getInstance().f2h()) {
+    if (!MeshGl_getInstance().f2g()) {
       triangles($this, b, repeat, v, t, n, idx, ni);
       return Unit_instance;
     }
     if (!$this.hg_1) {
-      MeshGl_getInstance().g2h($this.vf_1, $this.wf_1);
+      MeshGl_getInstance().g2g($this.vf_1, $this.wf_1);
       $this.hg_1 = true;
     }
-    MeshGl_getInstance().h2h(b, repeat, v, t, n, idx, ni, mul);
+    MeshGl_getInstance().h2g(b, repeat, v, t, n, idx, ni, mul);
   }
   function triangles($this, b, repeat, v, t, n, idx, ni) {
-    common($this, Companion_getInstance_36().d2h_1, 1.0);
+    common($this, Companion_getInstance_36().d2g_1, 1.0);
     var count = !(idx == null) ? ni : n / 2 | 0;
     var k = 0;
     $l$loop: while ((k + 2 | 0) < count) {
@@ -28458,7 +28251,7 @@ var game = function (_) {
     var x_0 = h / 1.6777216E7;
     tmp.r16_1 = h - Math.floor(x_0) * 1.6777216E7;
     // Inline function 'kotlin.math.floor' call
-    var x_1 = ($this.r16_1 * 1.6777216E7 + $this.s16_1) / Companion_getInstance_38().p2h_1[48 - bits | 0];
+    var x_1 = ($this.r16_1 * 1.6777216E7 + $this.s16_1) / Companion_getInstance_38().p2g_1[48 - bits | 0];
     return Math.floor(x_1);
   }
   var Companion_instance_38;
@@ -28479,11 +28272,11 @@ var game = function (_) {
       // Inline function 'kotlin.js.unsafeCast' call
       if (Array.isArray(v)) {
         // Inline function 'kotlin.js.unsafeCast' call
-        tmp = JSONArray.v2h(v);
+        tmp = JSONArray.v2g(v);
       } else {
         if (typeof v === 'object') {
           // Inline function 'kotlin.js.unsafeCast' call
-          tmp = JSONObject.u2h(v);
+          tmp = JSONObject.u2g(v);
         } else {
           // Inline function 'kotlin.js.unsafeCast' call
           tmp = v;
@@ -28518,7 +28311,7 @@ var game = function (_) {
       var tmp_0;
       if ($p instanceof Error) {
         var e = $p;
-        throw JSONException.t2h('bad JSON');
+        throw JSONException.t2g('bad JSON');
       } else {
         throw $p;
       }
@@ -28623,11 +28416,11 @@ var game = function (_) {
     return copyToArray(destination);
   }
   function loop($this, t) {
-    if (!$this.z2h_1)
+    if (!$this.z2g_1)
       return Unit_instance;
     window.requestAnimationFrame(ViewHost$loop$ref($this));
-    var r = $this.x2h_1.getBoundingClientRect();
-    var d = Companion_instance_30.u2d_1;
+    var r = $this.x2g_1.getBoundingClientRect();
+    var d = Companion_instance_30.u2c_1;
     // Inline function 'kotlin.js.unsafeCast' call
     var tmp$ret$0 = r.width * d;
     var w = numberToInt(tmp$ret$0);
@@ -28636,17 +28429,17 @@ var game = function (_) {
     var h = numberToInt(tmp$ret$1);
     if (w < 2 || h < 2)
       return Unit_instance;
-    if ($this.a2i_1 == null || $this.x2h_1.width != w || $this.x2h_1.height != h) {
-      $this.x2h_1.width = w;
-      $this.x2h_1.height = h;
-      $this.a2i_1 = Canvas.i2h($this.x2h_1.getContext('2d'), w, h);
-      $this.y2h_1.qj(w, h);
+    if ($this.a2h_1 == null || $this.x2g_1.width != w || $this.x2g_1.height != h) {
+      $this.x2g_1.width = w;
+      $this.x2g_1.height = h;
+      $this.a2h_1 = Canvas.i2g($this.x2g_1.getContext('2d'), w, h);
+      $this.y2g_1.qj(w, h);
     }
-    if ($this.y2h_1.ei_1) {
-      var c = ensureNotNull($this.a2i_1);
-      $this.x2h_1.getContext('2d').clearRect(0, 0, w, h);
-      $this.y2h_1.rj(c);
-      c.j2h();
+    if ($this.y2g_1.ei_1) {
+      var c = ensureNotNull($this.a2h_1);
+      $this.x2g_1.getContext('2d').clearRect(0, 0, w, h);
+      $this.y2g_1.rj(c);
+      c.j2g();
     }
   }
   function ViewHost$loop$ref(p0) {
@@ -28661,11 +28454,11 @@ var game = function (_) {
   function teamObj(i) {
     _init_properties_web_Main_kt__hqtuzg();
     var t = Companion_getInstance_23().k24(i);
-    return obj([to('i', i), to('name', t.i19()), to('nick', t.ky_1), to('abbr', t.ly_1), to('league', t.py_1), to('u7', t.e1y()), to('primary', Color_getInstance().r2e(t.my_1)), to('secondary', Color_getInstance().r2e(t.ny_1)), to('text', Color_getInstance().r2e(t.oy_1))]);
+    return obj([to('i', i), to('name', t.i19()), to('city', t.jy_1), to('nick', t.ky_1), to('abbr', t.ly_1), to('league', t.py_1), to('u7', t.e1y()), to('primary', Color_getInstance().r2d(t.my_1)), to('secondary', Color_getInstance().r2d(t.ny_1)), to('text', Color_getInstance().r2d(t.oy_1))]);
   }
   function startMatch(o) {
     _init_properties_web_Main_kt__hqtuzg();
-    Companion_instance_30.u2d_1 = 1.0;
+    Companion_instance_30.u2c_1 = 1.0;
     var tournament = o.tournament == true;
     var tmp0_elvis_lhs = o.mode;
     // Inline function 'kotlin.js.unsafeCast' call
@@ -28698,16 +28491,16 @@ var game = function (_) {
     }
     var first = tmp_6;
     var anthem = Prefs_instance.g21(get_ctx()) && Prefs_instance.p20(get_ctx()) > 0 && !config.r1z_1.equals(GameMode_SHOOTOUT_getInstance()) && first;
-    MusicManager_instance.s2i();
-    MusicManager_instance.t2i();
-    MusicManager_instance.u2i(get_ctx(), Prefs_instance.p20(get_ctx()) / 100.0);
+    MusicManager_instance.s2h();
+    MusicManager_instance.t2h();
+    MusicManager_instance.u2h(get_ctx(), Prefs_instance.p20(get_ctx()) / 100.0);
     var m = new WebMatch(get_ctx(), o.canvas, config, tournament, anthem);
     var tmp_7 = m;
-    tmp_7.a2j_1 = startMatch$lambda(o);
+    tmp_7.a2i_1 = startMatch$lambda(o);
     var tmp_8 = m;
-    tmp_8.b2j_1 = startMatch$lambda_0(o);
+    tmp_8.b2i_1 = startMatch$lambda_0(o);
     var tmp_9 = m;
-    tmp_9.c2j_1 = startMatch$lambda_1(config, o);
+    tmp_9.c2i_1 = startMatch$lambda_1(config, o);
     set_match(m);
     return m;
   }
@@ -28749,95 +28542,96 @@ var game = function (_) {
     var tmp_11 = to('toggleArena', main$lambda_27);
     h.match = obj([tmp, tmp_0, tmp_1, tmp_2, tmp_3, tmp_4, tmp_5, tmp_6, tmp_7, tmp_8, tmp_9, tmp_10, tmp_11, to('stats', main$lambda_28)]);
     h.crest = main$lambda_29;
-    h.backdrop = main$lambda_30;
-    h.controlsDiagram = main$lambda_31;
-    h.events = main$lambda_32;
-    h.eventTeams = main$lambda_33;
-    var tmp_12 = to('view', main$lambda_34);
-    var tmp_13 = to('create', main$lambda_35);
-    var tmp_14 = to('clear', main$lambda_36);
-    var tmp_15 = to('next', main$lambda_37);
-    h.tournament = obj([tmp_12, tmp_13, tmp_14, tmp_15, to('result', main$lambda_38)]);
-    h.school = main$lambda_39;
-    h.lessons = main$lambda_40;
-    h.saveStars = main$lambda_41;
-    h.readAloud = main$lambda_42;
-    h.setReadAloud = main$lambda_43;
-    h.customise = main$lambda_44;
+    h.kit = main$lambda_30;
+    h.badge = main$lambda_31;
+    h.controlsDiagram = main$lambda_32;
+    h.events = main$lambda_33;
+    h.eventTeams = main$lambda_34;
+    var tmp_12 = to('view', main$lambda_35);
+    var tmp_13 = to('create', main$lambda_36);
+    var tmp_14 = to('clear', main$lambda_37);
+    var tmp_15 = to('next', main$lambda_38);
+    h.tournament = obj([tmp_12, tmp_13, tmp_14, tmp_15, to('result', main$lambda_39)]);
+    h.school = main$lambda_40;
+    h.lessons = main$lambda_41;
+    h.saveStars = main$lambda_42;
+    h.readAloud = main$lambda_43;
+    h.setReadAloud = main$lambda_44;
+    h.customise = main$lambda_45;
     window.dispatchEvent(new Event('hockeyready'));
   }
   function _get_base__d46q3e($this) {
-    return Companion_getInstance_23().r1p_1.w($this.y2k_1);
+    return Companion_getInstance_23().r1p_1.w($this.y2j_1);
   }
   function stash($this) {
-    if ($this.a2l_1.equals(TeamStyleStore_getInstance().o25(_get_base__d46q3e($this))))
-      $this.b2l_1.f5($this.y2k_1);
+    if ($this.a2k_1.equals(TeamStyleStore_getInstance().o25(_get_base__d46q3e($this))))
+      $this.b2k_1.f5($this.y2j_1);
     else {
-      var tmp0 = $this.b2l_1;
-      var tmp2 = $this.y2k_1;
+      var tmp0 = $this.b2k_1;
+      var tmp2 = $this.y2j_1;
       // Inline function 'kotlin.collections.set' call
-      var value = $this.a2l_1;
+      var value = $this.a2k_1;
       tmp0.e5(tmp2, value);
     }
   }
   function colour($this, k) {
     switch (k) {
       case 'primary':
-        return $this.a2l_1.v24_1;
+        return $this.a2k_1.v24_1;
       case 'secondary':
-        return $this.a2l_1.w24_1;
+        return $this.a2k_1.w24_1;
       case 'trim':
-        return $this.a2l_1.x24_1;
+        return $this.a2k_1.x24_1;
       case 'helmet':
-        return $this.a2l_1.y24_1;
+        return $this.a2k_1.y24_1;
       case 'sock':
-        return $this.a2l_1.z24_1;
+        return $this.a2k_1.z24_1;
       case 'crestFg':
-        return $this.a2l_1.d25_1;
+        return $this.a2k_1.d25_1;
       case 'crestBg':
-        return $this.a2l_1.e25_1;
+        return $this.a2k_1.e25_1;
       default:
-        return $this.a2l_1.f25_1;
+        return $this.a2k_1.f25_1;
     }
   }
   function setColour($this, k, c) {
     var tmp = $this;
     switch (k) {
       case 'primary':
-        tmp.a2l_1 = $this.a2l_1.f26(c);
+        tmp.a2k_1 = $this.a2k_1.f26(c);
         break;
       case 'secondary':
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, c);
         break;
       case 'trim':
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, VOID, c);
         break;
       case 'helmet':
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, VOID, VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, VOID, VOID, c);
         break;
       case 'sock':
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, VOID, VOID, VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, VOID, VOID, VOID, c);
         break;
       case 'crestFg':
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, c);
         break;
       case 'crestBg':
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, c);
         break;
       default:
-        tmp.a2l_1 = $this.a2l_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, c);
+        tmp.a2k_1 = $this.a2k_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, c);
         break;
     }
   }
   function state($this) {
-    $this.w2k_1.k2d(_get_base__d46q3e($this));
-    $this.w2k_1.l2d($this.a2l_1);
+    $this.w2j_1.k2c(_get_base__d46q3e($this));
+    $this.w2j_1.l2c($this.a2k_1);
     var tmp;
     var tmp_0;
-    if (!$this.a2l_1.equals(TeamStyleStore_getInstance().o25(_get_base__d46q3e($this)))) {
+    if (!$this.a2k_1.equals(TeamStyleStore_getInstance().o25(_get_base__d46q3e($this)))) {
       tmp_0 = true;
     } else {
-      var tmp0 = $this.b2l_1.c2();
+      var tmp0 = $this.b2k_1.c2();
       var tmp$ret$0;
       $l$block_0: {
         // Inline function 'kotlin.collections.any' call
@@ -28854,7 +28648,7 @@ var game = function (_) {
         var _iterator__ex2g4s = tmp0.t();
         while (_iterator__ex2g4s.u()) {
           var element = _iterator__ex2g4s.v();
-          if (!(element === $this.y2k_1)) {
+          if (!(element === $this.y2j_1)) {
             tmp$ret$0 = true;
             break $l$block_0;
           }
@@ -28866,22 +28660,22 @@ var game = function (_) {
     if (tmp_0) {
       tmp = true;
     } else {
-      tmp = !($this.z2k_1 === TeamStyleStore_getInstance().l26($this.v2k_1));
+      tmp = !($this.z2j_1 === TeamStyleStore_getInstance().l26($this.v2j_1));
     }
     var unsaved = tmp;
-    $this.w2k_1.m2d(unsaved ? 'UNSAVED CHANGES - PRESS CONFIRM' : TeamStyleStore_getInstance().i26(_get_base__d46q3e($this)) ? 'CUSTOM KIT' : 'STOCK KIT');
-    var tmp_2 = to('i', $this.y2k_1);
-    var tmp_3 = to('fav', $this.z2k_1 === $this.y2k_1);
-    var tmp_4 = to('pattern', $this.a2l_1.a25_1.e2_1);
-    var tmp_5 = to('crest', $this.a2l_1.b25_1.e2_1);
-    var tmp_6 = to('frame', $this.a2l_1.c25_1.e2_1);
+    $this.w2j_1.m2c(unsaved ? 'UNSAVED CHANGES - PRESS CONFIRM' : TeamStyleStore_getInstance().i26(_get_base__d46q3e($this)) ? 'CUSTOM KIT' : 'STOCK KIT');
+    var tmp_2 = to('i', $this.y2j_1);
+    var tmp_3 = to('fav', $this.z2j_1 === $this.y2j_1);
+    var tmp_4 = to('pattern', $this.a2k_1.a25_1.e2_1);
+    var tmp_5 = to('crest', $this.a2k_1.b25_1.e2_1);
+    var tmp_6 = to('frame', $this.a2k_1.c25_1.e2_1);
     // Inline function 'kotlin.collections.toTypedArray' call
-    var this_0 = distinct(plus(listOf_0([_get_base__d46q3e($this).my_1, _get_base__d46q3e($this).ny_1]), Companion_getInstance_39().d2l_1));
+    var this_0 = distinct(plus(listOf_0([_get_base__d46q3e($this).my_1, _get_base__d46q3e($this).ny_1]), Companion_getInstance_39().d2k_1));
     var tmp$ret$2 = copyToArray(this_0);
     return obj([tmp_2, tmp_3, tmp_4, tmp_5, tmp_6, to('swatches', tmp$ret$2)]);
   }
   function tile($this, el, kind, v) {
-    var d = Companion_instance_30.u2d_1;
+    var d = Companion_instance_30.u2c_1;
     // Inline function 'kotlin.js.unsafeCast' call
     var tmp$ret$0 = el.clientWidth * d;
     var w = numberToInt(tmp$ret$0);
@@ -28892,7 +28686,7 @@ var game = function (_) {
       return Unit_instance;
     el.width = w;
     el.height = h;
-    var c = Canvas.i2h(el.getContext('2d'), w, h);
+    var c = Canvas.i2g(el.getContext('2d'), w, h);
     var cx = w / 2.0;
     var cy = h / 2.0;
     // Inline function 'kotlin.comparisons.minOf' call
@@ -28901,41 +28695,41 @@ var game = function (_) {
       case 'pattern':
         var tmp = TeamArt_getInstance();
         var tmp_0 = r * 0.86;
-        var tmp_1 = $this.a2l_1;
+        var tmp_1 = $this.a2k_1;
         // Inline function 'kotlin.js.unsafeCast' call
 
-        tmp.z2b(c, cx, cy, tmp_0, tmp_1, valueOf_3(v));
+        tmp.x2a(c, cx, cy, tmp_0, tmp_1, valueOf_3(v));
         break;
       case 'crest':
         var tmp_2 = TeamArt_getInstance();
         var tmp_3 = r * 0.92;
-        var tmp1_$this = $this.a2l_1;
+        var tmp1_$this = $this.a2k_1;
         // Inline function 'kotlin.js.unsafeCast' call
 
         var tmp2_crest = valueOf_4(v);
-        tmp_2.u2b(c, cx, cy, tmp_3, tmp1_$this.f26(VOID, VOID, VOID, VOID, VOID, VOID, tmp2_crest, VOID, VOID, VOID, VOID, ''), _get_base__d46q3e($this).ly_1);
+        tmp_2.s2a(c, cx, cy, tmp_3, tmp1_$this.f26(VOID, VOID, VOID, VOID, VOID, VOID, tmp2_crest, VOID, VOID, VOID, VOID, ''), _get_base__d46q3e($this).ly_1);
         break;
       case 'frame':
         var tmp_4 = TeamArt_getInstance();
         var tmp_5 = r * 0.92;
-        var tmp3_$this = $this.a2l_1;
+        var tmp3_$this = $this.a2k_1;
         // Inline function 'kotlin.js.unsafeCast' call
 
         var tmp4_frame = valueOf_5(v);
-        tmp_4.u2b(c, cx, cy, tmp_5, tmp3_$this.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, tmp4_frame, VOID, VOID, VOID, ''), _get_base__d46q3e($this).ly_1);
+        tmp_4.s2a(c, cx, cy, tmp_5, tmp3_$this.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, tmp4_frame, VOID, VOID, VOID, ''), _get_base__d46q3e($this).ly_1);
         break;
       case 'jersey':
-        TeamArt_getInstance().b2c(c, cx, cy, r * 0.86, $this.a2l_1, _get_base__d46q3e($this).ly_1);
+        TeamArt_getInstance().b2b(c, cx, cy, r * 0.86, $this.a2k_1, _get_base__d46q3e($this).ly_1);
         break;
       case 'helmet':
-        TeamArt_getInstance().c2c(c, cx, cy, r * 0.86, $this.a2l_1);
+        TeamArt_getInstance().c2b(c, cx, cy, r * 0.86, $this.a2k_1);
         break;
       case 'socks':
-        TeamArt_getInstance().d2c(c, cx, cy, r * 0.86, $this.a2l_1);
+        TeamArt_getInstance().d2b(c, cx, cy, r * 0.86, $this.a2k_1);
         break;
       default:
-        $this.c2l_1.ah_1 = Style_FILL_getInstance();
-        var tmp_6 = $this.c2l_1;
+        $this.c2k_1.ah_1 = Style_FILL_getInstance();
+        var tmp_6 = $this.c2k_1;
         var tmp_7;
         if (kind === 'swatch') {
           // Inline function 'kotlin.js.unsafeCast' call
@@ -28946,14 +28740,14 @@ var game = function (_) {
         }
 
         tmp_6.zg_1 = tmp_7;
-        c.vh(cx, cy, r * 0.84, $this.c2l_1);
-        $this.c2l_1.ah_1 = Style_STROKE_getInstance();
-        $this.c2l_1.bh_1 = 1.5 * d;
-        $this.c2l_1.zg_1 = 1140850688;
-        c.vh(cx, cy, r * 0.84, $this.c2l_1);
+        c.vh(cx, cy, r * 0.84, $this.c2k_1);
+        $this.c2k_1.ah_1 = Style_STROKE_getInstance();
+        $this.c2k_1.bh_1 = 1.5 * d;
+        $this.c2k_1.zg_1 = 1140850688;
+        c.vh(cx, cy, r * 0.84, $this.c2k_1);
         break;
     }
-    c.j2h();
+    c.j2g();
   }
   var Companion_instance_39;
   function Companion_getInstance_39() {
@@ -28967,10 +28761,10 @@ var game = function (_) {
   function Customise$api$lambda_0(this$0) {
     return (i) => {
       stash(this$0);
-      this$0.y2k_1 = i;
+      this$0.y2j_1 = i;
       var tmp = this$0;
-      var tmp0_elvis_lhs = this$0.b2l_1.b2(i);
-      tmp.a2l_1 = tmp0_elvis_lhs == null ? TeamStyleStore_getInstance().o25(_get_base__d46q3e(this$0)) : tmp0_elvis_lhs;
+      var tmp0_elvis_lhs = this$0.b2k_1.b2(i);
+      tmp.a2k_1 = tmp0_elvis_lhs == null ? TeamStyleStore_getInstance().o25(_get_base__d46q3e(this$0)) : tmp0_elvis_lhs;
       return state(this$0);
     };
   }
@@ -28985,31 +28779,31 @@ var game = function (_) {
   }
   function Customise$api$lambda_3(this$0) {
     return (v) => {
-      this$0.a2l_1 = this$0.a2l_1.f26(VOID, VOID, VOID, VOID, VOID, valueOf_3(v));
+      this$0.a2k_1 = this$0.a2k_1.f26(VOID, VOID, VOID, VOID, VOID, valueOf_3(v));
       return state(this$0);
     };
   }
   function Customise$api$lambda_4(this$0) {
     return (v) => {
-      this$0.a2l_1 = this$0.a2l_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, valueOf_4(v), VOID, VOID, VOID, VOID, '');
+      this$0.a2k_1 = this$0.a2k_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, valueOf_4(v), VOID, VOID, VOID, VOID, '');
       return state(this$0);
     };
   }
   function Customise$api$lambda_5(this$0) {
     return (v) => {
-      this$0.a2l_1 = this$0.a2l_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, valueOf_5(v), VOID, VOID, VOID, '');
+      this$0.a2k_1 = this$0.a2k_1.f26(VOID, VOID, VOID, VOID, VOID, VOID, VOID, valueOf_5(v), VOID, VOID, VOID, '');
       return state(this$0);
     };
   }
   function Customise$api$lambda_6(this$0) {
     return () => {
-      this$0.a2l_1 = Companion_instance_24.u24(_get_base__d46q3e(this$0));
+      this$0.a2k_1 = Companion_instance_24.u24(_get_base__d46q3e(this$0));
       return state(this$0);
     };
   }
   function Customise$api$lambda_7(this$0) {
     return () => {
-      this$0.z2k_1 = this$0.y2k_1;
+      this$0.z2j_1 = this$0.y2j_1;
       return state(this$0);
     };
   }
@@ -29023,7 +28817,7 @@ var game = function (_) {
     return () => {
       stash(this$0);
       // Inline function 'kotlin.collections.iterator' call
-      var _iterator__ex2g4s = this$0.b2l_1.d2().t();
+      var _iterator__ex2g4s = this$0.b2k_1.d2().t();
       while (_iterator__ex2g4s.u()) {
         var _destruct__k2r9zo = _iterator__ex2g4s.v();
         // Inline function 'kotlin.collections.component1' call
@@ -29032,18 +28826,18 @@ var game = function (_) {
         var st = _destruct__k2r9zo.y1();
         var club = Companion_getInstance_23().r1p_1.w(i);
         if (st.equals(Companion_instance_24.u24(club))) {
-          TeamStyleStore_getInstance().k26(this$0.v2k_1, club);
+          TeamStyleStore_getInstance().k26(this$0.v2j_1, club);
         } else {
-          TeamStyleStore_getInstance().j26(this$0.v2k_1, club, st);
+          TeamStyleStore_getInstance().j26(this$0.v2j_1, club, st);
         }
       }
-      TeamStyleStore_getInstance().m26(this$0.v2k_1, this$0.z2k_1);
+      TeamStyleStore_getInstance().m26(this$0.v2j_1, this$0.z2j_1);
       return Unit_instance;
     };
   }
   function Customise$api$lambda_10(this$0) {
     return () => {
-      this$0.x2k_1.wg();
+      this$0.x2j_1.wg();
       return Unit_instance;
     };
   }
@@ -29080,17 +28874,17 @@ var game = function (_) {
   }
   function main$lambda_0(d) {
     _init_properties_web_Main_kt__hqtuzg();
-    Companion_instance_30.u2d_1 = d;
+    Companion_instance_30.u2c_1 = d;
     return Unit_instance;
   }
   function main$lambda_1() {
     _init_properties_web_Main_kt__hqtuzg();
-    AudioEngine_getInstance().j2e();
+    AudioEngine_getInstance().j2d();
     return Unit_instance;
   }
   function main$lambda_2(on) {
     _init_properties_web_Main_kt__hqtuzg();
-    AudioEngine_getInstance().k2e(on);
+    AudioEngine_getInstance().k2d(on);
     return Unit_instance;
   }
   function main$lambda_3() {
@@ -29102,19 +28896,19 @@ var game = function (_) {
       // Inline function 'kotlin.collections.containsKey' call
       var this_0 = raw_getInstance().vl_1;
       if (!(isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).z1(id)) {
-        AudioEngine_getInstance().o2e(id);
+        AudioEngine_getInstance().o2d(id);
       }
     }
     return Unit_instance;
   }
   function main$lambda_4() {
     _init_properties_web_Main_kt__hqtuzg();
-    MusicManager_instance.f2l(get_ctx());
+    MusicManager_instance.f2k(get_ctx());
     return Unit_instance;
   }
   function main$lambda_5(level, ms) {
     _init_properties_web_Main_kt__hqtuzg();
-    MusicManager_instance.g2l(level, fromInt(ms));
+    MusicManager_instance.g2k(level, fromInt(ms));
     return Unit_instance;
   }
   function main$lambda_6($clicks) {
@@ -29212,7 +29006,7 @@ var game = function (_) {
           null;
         else {
           // Inline function 'kotlin.js.unsafeCast' call
-          tmp1_safe_receiver.h2l(v / 100.0);
+          tmp1_safe_receiver.h2k(v / 100.0);
         }
 
         break;
@@ -29226,7 +29020,7 @@ var game = function (_) {
         var tmp_14 = get_ctx();
         // Inline function 'kotlin.js.unsafeCast' call
 
-        tmp_13.u2i(tmp_14, v / 100.0);
+        tmp_13.u2h(tmp_14, v / 100.0);
         break;
     }
     return Unit_instance;
@@ -29243,7 +29037,7 @@ var game = function (_) {
     if (tmp0_safe_receiver == null) {
       tmp = null;
     } else {
-      tmp0_safe_receiver.i2l();
+      tmp0_safe_receiver.i2k();
       tmp = Unit_instance;
     }
     return tmp;
@@ -29255,7 +29049,7 @@ var game = function (_) {
     if (tmp0_safe_receiver == null) {
       tmp = null;
     } else {
-      tmp0_safe_receiver.j2l();
+      tmp0_safe_receiver.j2k();
       tmp = Unit_instance;
     }
     return tmp;
@@ -29267,7 +29061,7 @@ var game = function (_) {
     if (tmp0_safe_receiver == null) {
       tmp = null;
     } else {
-      tmp0_safe_receiver.k2l();
+      tmp0_safe_receiver.k2k();
       tmp = Unit_instance;
     }
     return tmp;
@@ -29290,7 +29084,7 @@ var game = function (_) {
     if (tmp0_safe_receiver == null) {
       tmp = null;
     } else {
-      tmp0_safe_receiver.l2l();
+      tmp0_safe_receiver.l2k();
       tmp = Unit_instance;
     }
     return tmp;
@@ -29302,7 +29096,7 @@ var game = function (_) {
     if (tmp0_safe_receiver == null) {
       tmp = null;
     } else {
-      tmp0_safe_receiver.c2i(k, e);
+      tmp0_safe_receiver.c2h(k, e);
       tmp = Unit_instance;
     }
     return tmp;
@@ -29310,42 +29104,42 @@ var game = function (_) {
   function main$lambda_21(code, down) {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.m2l(code, down);
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.m2k(code, down);
     return tmp1_elvis_lhs == null ? false : tmp1_elvis_lhs;
   }
   function main$lambda_22() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.n2l();
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.n2k();
     return tmp1_elvis_lhs == null ? false : tmp1_elvis_lhs;
   }
   function main$lambda_23() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.o2l();
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.o2k();
     return tmp1_elvis_lhs == null ? false : tmp1_elvis_lhs;
   }
   function main$lambda_24() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.p2l();
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.p2k();
     return tmp1_elvis_lhs == null ? false : tmp1_elvis_lhs;
   }
   function main$lambda_25() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    return tmp0_safe_receiver == null ? null : tmp0_safe_receiver.q2l();
+    return tmp0_safe_receiver == null ? null : tmp0_safe_receiver.q2k();
   }
   function main$lambda_26() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.r2l();
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.r2k();
     return tmp1_safe_receiver == null ? null : tmp1_safe_receiver.e2_1;
   }
   function main$lambda_27() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    var a = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.s2l();
+    var a = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.s2k();
     if (!(a == null)) {
       Prefs_instance.m21(get_ctx(), a);
     }
@@ -29354,11 +29148,11 @@ var game = function (_) {
   function main$lambda_28() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp0_safe_receiver = get_match();
-    return tmp0_safe_receiver == null ? null : tmp0_safe_receiver.a2k_1;
+    return tmp0_safe_receiver == null ? null : tmp0_safe_receiver.a2j_1;
   }
   function main$lambda_29(el, i) {
     _init_properties_web_Main_kt__hqtuzg();
-    var d = Companion_instance_30.u2d_1;
+    var d = Companion_instance_30.u2c_1;
     // Inline function 'kotlin.js.unsafeCast' call
     var tmp$ret$0 = el.clientWidth * d;
     var w = numberToInt(tmp$ret$0);
@@ -29369,35 +29163,47 @@ var game = function (_) {
       el.width = w;
       el.height = hh;
       var t = Companion_getInstance_23().k24(i);
-      var c = Canvas.i2h(el.getContext('2d'), w, hh);
+      var c = Canvas.i2g(el.getContext('2d'), w, hh);
       var tmp = TeamArt_getInstance();
       var tmp_0 = w / 2.0;
       var tmp_1 = hh / 2.0;
       // Inline function 'kotlin.comparisons.minOf' call
       var tmp$ret$2 = Math.min(w, hh);
-      tmp.u2b(c, tmp_0, tmp_1, tmp$ret$2 * 0.46, TeamStyleStore_getInstance().o25(t), t.ly_1);
-      c.j2h();
+      tmp.s2a(c, tmp_0, tmp_1, tmp$ret$2 * 0.46, TeamStyleStore_getInstance().o25(t), t.ly_1);
+      c.j2g();
     }
     return Unit_instance;
   }
-  function main$lambda_30(el) {
+  function main$lambda_30(i) {
     _init_properties_web_Main_kt__hqtuzg();
-    var v = new MenuBackdropView(get_ctx());
-    v.a29(TeamStyleStore_getInstance().l26(get_ctx()));
-    return main$host(el, v);
+    // Inline function 'kotlin.let' call
+    var it = TeamStyleStore_getInstance().o25(Companion_getInstance_23().k24(i));
+    return obj([to('primary', it.v24_1), to('secondary', it.w24_1), to('helmet', it.y24_1)]);
   }
-  function main$lambda_31(el) {
+  function main$lambda_31(el, i, r) {
+    _init_properties_web_Main_kt__hqtuzg();
+    // Inline function 'kotlin.js.unsafeCast' call
+    var w = el.width;
+    // Inline function 'kotlin.js.unsafeCast' call
+    var hh = el.height;
+    var t = Companion_getInstance_23().k24(i);
+    var c = Canvas.i2g(el.getContext('2d'), w, hh);
+    TeamArt_getInstance().s2a(c, w / 2.0, hh / 2.0, r, TeamStyleStore_getInstance().o25(t), t.ly_1);
+    c.j2g();
+    return Unit_instance;
+  }
+  function main$lambda_32(el) {
     _init_properties_web_Main_kt__hqtuzg();
     return main$host(el, new ControlsDiagramView(get_ctx()));
   }
-  function main$lambda_32() {
+  function main$lambda_33() {
     _init_properties_web_Main_kt__hqtuzg();
-    return arr(Tournament_getInstance().t2l_1);
+    return arr(Tournament_getInstance().t2k_1);
   }
-  function main$lambda_33(e) {
+  function main$lambda_34(e) {
     _init_properties_web_Main_kt__hqtuzg();
     // Inline function 'kotlin.collections.map' call
-    var this_0 = Tournament_getInstance().u2l(get_ctx(), e);
+    var this_0 = Tournament_getInstance().u2k(get_ctx(), e);
     // Inline function 'kotlin.collections.mapTo' call
     var destination = ArrayList.o(collectionSizeOrDefault(this_0, 10));
     var _iterator__ex2g4s = this_0.t();
@@ -29409,40 +29215,40 @@ var game = function (_) {
     // Inline function 'kotlin.collections.toTypedArray' call
     return copyToArray(destination);
   }
-  function main$lambda_34() {
+  function main$lambda_35() {
     _init_properties_web_Main_kt__hqtuzg();
     var tmp = Tournament_getInstance();
     var tmp_0 = get_ctx();
-    return tmp.v2l(tmp_0, teamObj$ref());
+    return tmp.v2k(tmp_0, teamObj$ref());
   }
   function teamObj$ref() {
     var l = (p0) => teamObj(p0);
     l.callableName = 'teamObj';
     return l;
   }
-  function main$lambda_35(e, t) {
+  function main$lambda_36(e, t) {
     _init_properties_web_Main_kt__hqtuzg();
-    Tournament_getInstance().w2l(get_ctx(), e, t);
-    return Unit_instance;
-  }
-  function main$lambda_36() {
-    _init_properties_web_Main_kt__hqtuzg();
-    Prefs_instance.g22(get_ctx());
+    Tournament_getInstance().w2k(get_ctx(), e, t);
     return Unit_instance;
   }
   function main$lambda_37() {
     _init_properties_web_Main_kt__hqtuzg();
-    return Tournament_getInstance().x2l(get_ctx());
-  }
-  function main$lambda_38(a, b, won) {
-    _init_properties_web_Main_kt__hqtuzg();
-    Tournament_getInstance().y2l(get_ctx(), a, b, won);
+    Prefs_instance.g22(get_ctx());
     return Unit_instance;
   }
-  function main$lambda_39(el, onTap) {
+  function main$lambda_38() {
+    _init_properties_web_Main_kt__hqtuzg();
+    return Tournament_getInstance().x2k(get_ctx());
+  }
+  function main$lambda_39(a, b, won) {
+    _init_properties_web_Main_kt__hqtuzg();
+    Tournament_getInstance().y2k(get_ctx(), a, b, won);
+    return Unit_instance;
+  }
+  function main$lambda_40(el, onTap) {
     _init_properties_web_Main_kt__hqtuzg();
     var v = new StrategyBoardView(get_ctx());
-    v.h2b(Companion_getInstance_23().k24(TeamStyleStore_getInstance().l26(get_ctx())));
+    v.j29(Companion_getInstance_23().k24(TeamStyleStore_getInstance().l26(get_ctx())));
     var lessons = StrategyLessons_instance.x23(get_ctx());
     var o = main$host(el, v);
     o.step = main$lambda$lambda(v, lessons);
@@ -29454,10 +29260,10 @@ var game = function (_) {
   }
   function main$lambda$lambda($v, $lessons) {
     return (l, p, glide) => {
-      $v.i29_1 = null;
+      $v.k27_1 = null;
       // Inline function 'kotlin.let' call
       var it = $lessons.w(l);
-      $v.j2b(it.e23_1.w(p), it.c23_1, it.d23_1, glide);
+      $v.m29(it.e23_1.w(p), it.c23_1, it.d23_1, glide);
       return Unit_instance;
     };
   }
@@ -29465,17 +29271,17 @@ var game = function (_) {
     return (l, q) => {
       // Inline function 'kotlin.let' call
       var it = $lessons.w(l);
-      $v.j2b(it.f23_1.w(q).u22_1, it.c23_1, it.d23_1, false);
-      $v.i29_1 = $onTap;
+      $v.m29(it.f23_1.w(q).u22_1, it.c23_1, it.d23_1, false);
+      $v.k27_1 = $onTap;
       return Unit_instance;
     };
   }
   function main$lambda$lambda_1($v, $lessons) {
     return (l, q) => {
-      $v.i29_1 = null;
+      $v.k27_1 = null;
       // Inline function 'kotlin.let' call
       var it = $lessons.w(l);
-      $v.i2b(it.f23_1.w(q).w22_1, it.c23_1, it.d23_1, true, it.f23_1.w(q).v22_1);
+      $v.l29(it.f23_1.w(q).w22_1, it.c23_1, it.d23_1, true, it.f23_1.w(q).v22_1);
       return Unit_instance;
     };
   }
@@ -29484,11 +29290,11 @@ var game = function (_) {
   }
   function main$lambda$lambda_3($v) {
     return (x, y) => {
-      $v.k2b(x, y);
+      $v.n29(x, y);
       return Unit_instance;
     };
   }
-  function main$lambda_40() {
+  function main$lambda_41() {
     _init_properties_web_Main_kt__hqtuzg();
     // Inline function 'kotlin.collections.map' call
     var this_0 = StrategyLessons_instance.x23(get_ctx());
@@ -29532,26 +29338,26 @@ var game = function (_) {
     // Inline function 'kotlin.collections.toTypedArray' call
     return copyToArray(destination);
   }
-  function main$lambda_41(id, misses) {
+  function main$lambda_42(id, misses) {
     _init_properties_web_Main_kt__hqtuzg();
     var n = SchoolProgress_instance.a24(misses);
     SchoolProgress_instance.z23(get_ctx(), id, n);
     return n;
   }
-  function main$lambda_42() {
+  function main$lambda_43() {
     _init_properties_web_Main_kt__hqtuzg();
     return SchoolProgress_instance.b24(get_ctx());
   }
-  function main$lambda_43(on) {
+  function main$lambda_44(on) {
     _init_properties_web_Main_kt__hqtuzg();
     SchoolProgress_instance.c24(get_ctx(), on);
     return Unit_instance;
   }
-  function main$lambda_44(el) {
+  function main$lambda_45(el) {
     _init_properties_web_Main_kt__hqtuzg();
     var c = new Customise(get_ctx(), el);
     set_customise(c);
-    return c.e2l();
+    return c.e2k();
   }
   function main$host$lambda($vh) {
     return () => {
@@ -29561,7 +29367,7 @@ var game = function (_) {
   }
   function main$host$lambda_0($vh) {
     return (k, e) => {
-      $vh.c2i(k, e);
+      $vh.c2h(k, e);
       return Unit_instance;
     };
   }
@@ -29602,7 +29408,7 @@ var game = function (_) {
     };
   }
   function _get_started__e3clzk($this) {
-    var tmp0 = $this.t2g_1;
+    var tmp0 = $this.t2f_1;
     var tmp = KProperty1;
     // Inline function 'kotlin.getValue' call
     getPropertyCallableRef('started', 1, tmp, MeshGl$_get_started_$ref_fav6b7(), null);
@@ -29613,19 +29419,19 @@ var game = function (_) {
     try {
       var c = newCanvas(16, 16);
       var opts = {alpha: true, premultipliedAlpha: true, antialias: true, depth: false, stencil: false};
-      $this.h2g_1 = c.getContext('webgl2', opts);
-      $this.i2g_1 = $this.h2g_1 != null;
-      if ($this.h2g_1 == null)
-        $this.h2g_1 = c.getContext('webgl', opts);
+      $this.h2f_1 = c.getContext('webgl2', opts);
+      $this.i2f_1 = $this.h2f_1 != null;
+      if ($this.h2f_1 == null)
+        $this.h2f_1 = c.getContext('webgl', opts);
       var tmp_0 = $this;
       // Inline function 'kotlin.js.unsafeCast' call
-      tmp_0.g2g_1 = c;
+      tmp_0.g2f_1 = c;
       c.addEventListener('webglcontextlost', MeshGl$init$lambda);
       c.addEventListener('webglcontextrestored', MeshGl$init$lambda_0);
-      if ($this.h2g_1 != null) {
+      if ($this.h2f_1 != null) {
         setup($this);
       }
-      tmp = $this.h2g_1 != null;
+      tmp = $this.h2f_1 != null;
     } catch ($p) {
       var tmp_1;
       if ($p instanceof Error) {
@@ -29639,53 +29445,53 @@ var game = function (_) {
     return tmp;
   }
   function shader($this, type, src) {
-    var s = $this.h2g_1.createShader(type);
-    $this.h2g_1.shaderSource(s, src);
-    $this.h2g_1.compileShader(s);
+    var s = $this.h2f_1.createShader(type);
+    $this.h2f_1.shaderSource(s, src);
+    $this.h2f_1.compileShader(s);
     return s;
   }
   function setup($this) {
-    var prog = $this.h2g_1.createProgram();
-    $this.h2g_1.attachShader(prog, shader($this, $this.h2g_1.VERTEX_SHADER, 'attribute vec2 p;attribute vec2 t;uniform vec2 res;uniform vec2 ts;varying vec2 uv;void main(){uv=t/ts;gl_Position=vec4(p.x/res.x*2.-1.,1.-p.y/res.y*2.,0.,1.);}'));
-    $this.h2g_1.attachShader(prog, shader($this, $this.h2g_1.FRAGMENT_SHADER, 'precision mediump float;varying highp vec2 uv;uniform sampler2D s;uniform vec4 mul;uniform float rep;void main(){highp vec2 q=uv;if(rep>.5)q.x=fract(q.x);gl_FragColor=texture2D(s,q)*mul;}'));
-    $this.h2g_1.bindAttribLocation(prog, 0, 'p');
-    $this.h2g_1.bindAttribLocation(prog, 1, 't');
-    $this.h2g_1.linkProgram(prog);
-    $this.h2g_1.useProgram(prog);
-    $this.m2g_1 = $this.h2g_1.getUniformLocation(prog, 'res');
-    $this.n2g_1 = $this.h2g_1.getUniformLocation(prog, 'ts');
-    $this.o2g_1 = $this.h2g_1.getUniformLocation(prog, 'mul');
-    $this.p2g_1 = $this.h2g_1.getUniformLocation(prog, 'rep');
-    $this.j2g_1 = $this.h2g_1.createBuffer();
-    $this.k2g_1 = $this.h2g_1.createBuffer();
-    $this.l2g_1 = $this.h2g_1.createBuffer();
-    $this.h2g_1.enableVertexAttribArray(0);
-    $this.h2g_1.enableVertexAttribArray(1);
-    $this.h2g_1.enable($this.h2g_1.BLEND);
-    $this.h2g_1.blendFunc($this.h2g_1.ONE, $this.h2g_1.ONE_MINUS_SRC_ALPHA);
-    $this.h2g_1.pixelStorei($this.h2g_1.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
-    $this.q2g_1 = $this.h2g_1.getExtension('EXT_texture_filter_anisotropic');
+    var prog = $this.h2f_1.createProgram();
+    $this.h2f_1.attachShader(prog, shader($this, $this.h2f_1.VERTEX_SHADER, 'attribute vec2 p;attribute vec2 t;uniform vec2 res;uniform vec2 ts;varying vec2 uv;void main(){uv=t/ts;gl_Position=vec4(p.x/res.x*2.-1.,1.-p.y/res.y*2.,0.,1.);}'));
+    $this.h2f_1.attachShader(prog, shader($this, $this.h2f_1.FRAGMENT_SHADER, 'precision mediump float;varying highp vec2 uv;uniform sampler2D s;uniform vec4 mul;uniform float rep;void main(){highp vec2 q=uv;if(rep>.5)q.x=fract(q.x);gl_FragColor=texture2D(s,q)*mul;}'));
+    $this.h2f_1.bindAttribLocation(prog, 0, 'p');
+    $this.h2f_1.bindAttribLocation(prog, 1, 't');
+    $this.h2f_1.linkProgram(prog);
+    $this.h2f_1.useProgram(prog);
+    $this.m2f_1 = $this.h2f_1.getUniformLocation(prog, 'res');
+    $this.n2f_1 = $this.h2f_1.getUniformLocation(prog, 'ts');
+    $this.o2f_1 = $this.h2f_1.getUniformLocation(prog, 'mul');
+    $this.p2f_1 = $this.h2f_1.getUniformLocation(prog, 'rep');
+    $this.j2f_1 = $this.h2f_1.createBuffer();
+    $this.k2f_1 = $this.h2f_1.createBuffer();
+    $this.l2f_1 = $this.h2f_1.createBuffer();
+    $this.h2f_1.enableVertexAttribArray(0);
+    $this.h2f_1.enableVertexAttribArray(1);
+    $this.h2f_1.enable($this.h2f_1.BLEND);
+    $this.h2f_1.blendFunc($this.h2f_1.ONE, $this.h2f_1.ONE_MINUS_SRC_ALPHA);
+    $this.h2f_1.pixelStorei($this.h2f_1.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+    $this.q2f_1 = $this.h2f_1.getExtension('EXT_texture_filter_anisotropic');
   }
   function bind($this, b, repeat) {
-    if (b.hz_1 == null || !(b.iz_1 === (b.gz_1 + imul($this.r2g_1, 100000) | 0))) {
-      if (b.hz_1 == null || !((b.iz_1 / 100000 | 0) === $this.r2g_1))
-        b.hz_1 = $this.h2g_1.createTexture();
-      b.iz_1 = b.gz_1 + imul($this.r2g_1, 100000) | 0;
-      $this.h2g_1.bindTexture($this.h2g_1.TEXTURE_2D, b.hz_1);
-      $this.h2g_1.texImage2D($this.h2g_1.TEXTURE_2D, 0, $this.h2g_1.RGBA, $this.h2g_1.RGBA, $this.h2g_1.UNSIGNED_BYTE, b.ez_1);
-      $this.h2g_1.texParameteri($this.h2g_1.TEXTURE_2D, $this.h2g_1.TEXTURE_WRAP_S, repeat && $this.i2g_1 ? $this.h2g_1.REPEAT : $this.h2g_1.CLAMP_TO_EDGE);
-      $this.h2g_1.texParameteri($this.h2g_1.TEXTURE_2D, $this.h2g_1.TEXTURE_WRAP_T, $this.h2g_1.CLAMP_TO_EDGE);
-      $this.h2g_1.texParameteri($this.h2g_1.TEXTURE_2D, $this.h2g_1.TEXTURE_MAG_FILTER, $this.h2g_1.LINEAR);
-      if ($this.i2g_1) {
-        $this.h2g_1.generateMipmap($this.h2g_1.TEXTURE_2D);
-        $this.h2g_1.texParameteri($this.h2g_1.TEXTURE_2D, $this.h2g_1.TEXTURE_MIN_FILTER, $this.h2g_1.LINEAR_MIPMAP_LINEAR);
-        if ($this.q2g_1 != null) {
-          $this.h2g_1.texParameterf($this.h2g_1.TEXTURE_2D, $this.q2g_1.TEXTURE_MAX_ANISOTROPY_EXT, 4);
+    if (b.hz_1 == null || !(b.iz_1 === (b.gz_1 + imul($this.r2f_1, 100000) | 0))) {
+      if (b.hz_1 == null || !((b.iz_1 / 100000 | 0) === $this.r2f_1))
+        b.hz_1 = $this.h2f_1.createTexture();
+      b.iz_1 = b.gz_1 + imul($this.r2f_1, 100000) | 0;
+      $this.h2f_1.bindTexture($this.h2f_1.TEXTURE_2D, b.hz_1);
+      $this.h2f_1.texImage2D($this.h2f_1.TEXTURE_2D, 0, $this.h2f_1.RGBA, $this.h2f_1.RGBA, $this.h2f_1.UNSIGNED_BYTE, b.ez_1);
+      $this.h2f_1.texParameteri($this.h2f_1.TEXTURE_2D, $this.h2f_1.TEXTURE_WRAP_S, repeat && $this.i2f_1 ? $this.h2f_1.REPEAT : $this.h2f_1.CLAMP_TO_EDGE);
+      $this.h2f_1.texParameteri($this.h2f_1.TEXTURE_2D, $this.h2f_1.TEXTURE_WRAP_T, $this.h2f_1.CLAMP_TO_EDGE);
+      $this.h2f_1.texParameteri($this.h2f_1.TEXTURE_2D, $this.h2f_1.TEXTURE_MAG_FILTER, $this.h2f_1.LINEAR);
+      if ($this.i2f_1) {
+        $this.h2f_1.generateMipmap($this.h2f_1.TEXTURE_2D);
+        $this.h2f_1.texParameteri($this.h2f_1.TEXTURE_2D, $this.h2f_1.TEXTURE_MIN_FILTER, $this.h2f_1.LINEAR_MIPMAP_LINEAR);
+        if ($this.q2f_1 != null) {
+          $this.h2f_1.texParameterf($this.h2f_1.TEXTURE_2D, $this.q2f_1.TEXTURE_MAX_ANISOTROPY_EXT, 4);
         }
       } else
-        $this.h2g_1.texParameteri($this.h2g_1.TEXTURE_2D, $this.h2g_1.TEXTURE_MIN_FILTER, $this.h2g_1.LINEAR);
+        $this.h2f_1.texParameteri($this.h2f_1.TEXTURE_2D, $this.h2f_1.TEXTURE_MIN_FILTER, $this.h2f_1.LINEAR);
     } else
-      $this.h2g_1.bindTexture($this.h2g_1.TEXTURE_2D, b.hz_1);
+      $this.h2f_1.bindTexture($this.h2f_1.TEXTURE_2D, b.hz_1);
   }
   function MeshGl$started$delegate$lambda() {
     return init(MeshGl_getInstance());
@@ -29695,14 +29501,14 @@ var game = function (_) {
   }
   function MeshGl$init$lambda(e) {
     e.preventDefault();
-    MeshGl_getInstance().s2g_1 = true;
+    MeshGl_getInstance().s2f_1 = true;
     return Unit_instance;
   }
   function MeshGl$init$lambda_0(_unused_var__etf5q3) {
-    var _unary__edvuaz = MeshGl_getInstance().r2g_1;
-    MeshGl_getInstance().r2g_1 = _unary__edvuaz + 1 | 0;
+    var _unary__edvuaz = MeshGl_getInstance().r2f_1;
+    MeshGl_getInstance().r2f_1 = _unary__edvuaz + 1 | 0;
     setup(MeshGl_getInstance());
-    MeshGl_getInstance().s2g_1 = false;
+    MeshGl_getInstance().s2f_1 = false;
     return Unit_instance;
   }
   var MeshGl_instance;
@@ -29714,9 +29520,9 @@ var game = function (_) {
   function MusicManager$Track$start$lambda(this$0, $s) {
     return () => {
       var tmp;
-      if (this$0.j2m_1 === $s) {
-        this$0.j2m_1 = null;
-        var tmp0_safe_receiver = this$0.o2m_1;
+      if (this$0.j2l_1 === $s) {
+        this$0.j2l_1 = null;
+        var tmp0_safe_receiver = this$0.o2l_1;
         if (tmp0_safe_receiver == null)
           null;
         else
@@ -29730,15 +29536,15 @@ var game = function (_) {
     return raw_getInstance().vl_1;
   }
   function target($this, t) {
-    return !($this.m2i_1 == null) ? 0.0 : coerceIn(t.h2m_1 * $this.o2i_1 * $this.r2i_1, 0.0, 1.0);
+    return !($this.m2h_1 == null) ? 0.0 : coerceIn(t.h2l_1 * $this.o2h_1 * $this.r2h_1, 0.0, 1.0);
   }
   function apply($this, seconds) {
-    var tmp0_safe_receiver = $this.l2i_1;
+    var tmp0_safe_receiver = $this.l2h_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      tmp0_safe_receiver.p2m(target(MusicManager_instance, tmp0_safe_receiver), seconds);
+      tmp0_safe_receiver.p2l(target(MusicManager_instance, tmp0_safe_receiver), seconds);
     }
   }
   function apply$default($this, seconds, $super) {
@@ -29746,30 +29552,30 @@ var game = function (_) {
     return apply($this, seconds);
   }
   function change($this, resId, volume, fade) {
-    if (!$this.c1w() || AudioEngine_getInstance().i2e() == null)
+    if (!$this.c1w() || AudioEngine_getInstance().i2d() == null)
       return Unit_instance;
-    var old = $this.l2i_1;
-    if (!(old == null) && old.g2m_1 === resId) {
-      if (!(old.h2m_1 === volume)) {
-        old.h2m_1 = volume;
+    var old = $this.l2h_1;
+    if (!(old == null) && old.g2l_1 === resId) {
+      if (!(old.h2l_1 === volume)) {
+        old.h2l_1 = volume;
         apply$default($this);
       }
-      $this.n2i_1 = false;
+      $this.n2h_1 = false;
       old.l1m();
       return Unit_instance;
     }
     var next = new Track(resId, volume, true);
-    $this.l2i_1 = next;
-    $this.n2i_1 = false;
+    $this.l2h_1 = next;
+    $this.n2h_1 = false;
     var tmp = AudioEngine_getInstance();
-    tmp.p2e(resId, MusicManager$change$lambda(next, fade, old));
+    tmp.p2d(resId, MusicManager$change$lambda(next, fade, old));
   }
   function fadeOut($this, t, seconds) {
-    t.p2m(0.0, seconds);
+    t.p2l(0.0, seconds);
     window.setTimeout(MusicManager$fadeOut$lambda(t), numberToInt(seconds * 1300));
   }
   function endAnthem($this) {
-    var tmp0_elvis_lhs = $this.m2i_1;
+    var tmp0_elvis_lhs = $this.m2h_1;
     var tmp;
     if (tmp0_elvis_lhs == null) {
       return Unit_instance;
@@ -29777,22 +29583,22 @@ var game = function (_) {
       tmp = tmp0_elvis_lhs;
     }
     var t = tmp;
-    $this.m2i_1 = null;
-    t.q2m();
+    $this.m2h_1 = null;
+    t.q2l();
     apply($this, 0.4);
   }
   function MusicManager$change$lambda($next, $fade, $old) {
     return () => {
       var tmp;
-      if ($next.n2m_1) {
+      if ($next.n2l_1) {
         return Unit_instance;
       }
       var tmp_0;
-      if (!MusicManager_instance.n2i_1) {
+      if (!MusicManager_instance.n2h_1) {
         $next.l1m();
         tmp_0 = Unit_instance;
       }
-      $next.p2m(target(MusicManager_instance, $next), $fade);
+      $next.p2l(target(MusicManager_instance, $next), $fade);
       var tmp_1;
       if (!($old == null)) {
         fadeOut(MusicManager_instance, $old, $fade);
@@ -29803,30 +29609,30 @@ var game = function (_) {
   }
   function MusicManager$fadeOut$lambda($t) {
     return () => {
-      $t.q2m();
+      $t.q2l();
       var tmp;
-      var tmp0_safe_receiver = MusicManager_instance.l2i_1;
-      if (!((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.g2m_1) === $t.g2m_1)) {
-        AudioEngine_getInstance().q2e($t.g2m_1);
+      var tmp0_safe_receiver = MusicManager_instance.l2h_1;
+      if (!((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.g2l_1) === $t.g2l_1)) {
+        AudioEngine_getInstance().q2d($t.g2l_1);
         tmp = Unit_instance;
       }
       return Unit_instance;
     };
   }
   function MusicManager$duck$lambda() {
-    MusicManager_instance.o2i_1 = 1.0;
+    MusicManager_instance.o2h_1 = 1.0;
     apply(MusicManager_instance, 0.4);
     return Unit_instance;
   }
   function MusicManager$playAnthem$lambda() {
-    if (!MusicManager_instance.n2i_1) {
+    if (!MusicManager_instance.n2h_1) {
       endAnthem(MusicManager_instance);
     }
     return Unit_instance;
   }
   function MusicManager$stopAnthem$lambda($t) {
     return () => {
-      $t.q2m();
+      $t.q2l();
       return Unit_instance;
     };
   }
@@ -29876,7 +29682,7 @@ var game = function (_) {
     return Tournament_instance;
   }
   function _get_world__9f956p($this) {
-    var tmp = $this.h2j_1;
+    var tmp = $this.h2i_1;
     if (!(tmp == null))
       return tmp;
     else {
@@ -29884,7 +29690,7 @@ var game = function (_) {
     }
   }
   function _get_sim__e6gntm($this) {
-    var tmp = $this.i2j_1;
+    var tmp = $this.i2i_1;
     if (!(tmp == null))
       return tmp;
     else {
@@ -29892,7 +29698,7 @@ var game = function (_) {
     }
   }
   function _get_renderer__g3l3mg($this) {
-    var tmp = $this.j2j_1;
+    var tmp = $this.j2i_1;
     if (!(tmp == null))
       return tmp;
     else {
@@ -29900,7 +29706,7 @@ var game = function (_) {
     }
   }
   function _get_controls__hz0xcl($this) {
-    var tmp = $this.k2j_1;
+    var tmp = $this.k2i_1;
     if (!(tmp == null))
       return tmp;
     else {
@@ -29908,7 +29714,7 @@ var game = function (_) {
     }
   }
   function _get_canvas__o4k8ct($this) {
-    var tmp = $this.l2j_1;
+    var tmp = $this.l2i_1;
     if (!(tmp == null))
       return tmp;
     else {
@@ -29916,11 +29722,11 @@ var game = function (_) {
     }
   }
   function createWorld($this) {
-    var kits = Companion_getInstance_23().j24($this.x2i_1.s1z_1, $this.x2i_1.t1z_1);
-    var w = new World(kits[0], kits[1], $this.x2i_1.u1z_1);
-    w.uo_1 = $this.x2i_1.r1z_1.equals(GameMode_SHOOTOUT_getInstance());
-    w.to_1 = $this.x2i_1.z1z_1;
-    w.bp_1 = $this.x2i_1.y1z_1;
+    var kits = Companion_getInstance_23().j24($this.x2h_1.s1z_1, $this.x2h_1.t1z_1);
+    var w = new World(kits[0], kits[1], $this.x2h_1.u1z_1);
+    w.uo_1 = $this.x2h_1.r1z_1.equals(GameMode_SHOOTOUT_getInstance());
+    w.to_1 = $this.x2h_1.z1z_1;
+    w.bp_1 = $this.x2h_1.y1z_1;
     if (!w.uo_1 && kits[0].e1y()) {
       w.d1y();
     }
@@ -29929,93 +29735,93 @@ var game = function (_) {
     w.ho_1[1] = false;
     w.go_1[0] = 0;
     w.go_1[1] = -1;
-    $this.i2j_1 = new Simulation(w, Companion_instance_20.c1y($this.x2i_1.v1z_1));
-    _get_sim__e6gntm($this).vq_1 = $this.y2i_1;
-    w.vn_1 = (!w.uo_1 && !w.qo_1 && Prefs_instance.c21($this.v2i_1));
-    _get_sim__e6gntm($this).w1s($this.z2i_1 && !w.uo_1);
-    $this.h2j_1 = w;
+    $this.i2i_1 = new Simulation(w, Companion_instance_20.c1y($this.x2h_1.v1z_1));
+    _get_sim__e6gntm($this).vq_1 = $this.y2h_1;
+    w.vn_1 = (!w.uo_1 && !w.qo_1 && Prefs_instance.c21($this.v2h_1));
+    _get_sim__e6gntm($this).w1s($this.z2h_1 && !w.uo_1);
+    $this.h2i_1 = w;
   }
   function watchSpeed($this, ms) {
-    if (_get_world__9f956p($this).zn_1.equals(Phase_FACEOFF_getInstance()) && $this.w2j_1 >= 0) {
-      $this.o2j_1 = $this.w2j_1;
-      $this.w2j_1 = -1;
-      Quality_getInstance().b2n($this.o2j_1);
-      $this.c2n(true);
+    if (_get_world__9f956p($this).zn_1.equals(Phase_FACEOFF_getInstance()) && $this.w2i_1 >= 0) {
+      $this.o2i_1 = $this.w2i_1;
+      $this.w2i_1 = -1;
+      Quality_getInstance().b2m($this.o2i_1);
+      $this.c2m(true);
       return Unit_instance;
     }
-    if (!_get_world__9f956p($this).zn_1.equals(Phase_PLAY_getInstance()) || ms > 250 || $this.w2j_1 >= 0 || Quality_getInstance().z2m_1)
+    if (!_get_world__9f956p($this).zn_1.equals(Phase_PLAY_getInstance()) || ms > 250 || $this.w2i_1 >= 0 || Quality_getInstance().z2l_1)
       return Unit_instance;
-    $this.u2j_1 = $this.u2j_1 + 1 | 0;
-    $this.v2j_1 = $this.v2j_1 + ms;
+    $this.u2i_1 = $this.u2i_1 + 1 | 0;
+    $this.v2i_1 = $this.v2i_1 + ms;
     if (ms > 24) {
-      $this.t2j_1 = $this.t2j_1 + 1 | 0;
+      $this.t2i_1 = $this.t2i_1 + 1 | 0;
     }
-    if ($this.u2j_1 < 240)
+    if ($this.u2i_1 < 240)
       return Unit_instance;
-    var average = $this.v2j_1 / $this.u2j_1;
-    if ($this.t2j_1 > 110) {
-      if ($this.o2j_1 === 0)
-        Quality_getInstance().y2m_1 = average;
-      if ($this.o2j_1 < 2)
-        $this.w2j_1 = $this.o2j_1 + 1 | 0;
-      else if (Quality_getInstance().y2m_1 > 0 && average > 0.85 * Quality_getInstance().y2m_1) {
-        Quality_getInstance().z2m_1 = true;
-        $this.w2j_1 = 0;
+    var average = $this.v2i_1 / $this.u2i_1;
+    if ($this.t2i_1 > 110) {
+      if ($this.o2i_1 === 0)
+        Quality_getInstance().y2l_1 = average;
+      if ($this.o2i_1 < 2)
+        $this.w2i_1 = $this.o2i_1 + 1 | 0;
+      else if (Quality_getInstance().y2l_1 > 0 && average > 0.85 * Quality_getInstance().y2l_1) {
+        Quality_getInstance().z2l_1 = true;
+        $this.w2i_1 = 0;
       }
     }
-    $this.u2j_1 = 0;
-    $this.t2j_1 = 0;
-    $this.v2j_1 = 0.0;
+    $this.u2i_1 = 0;
+    $this.t2i_1 = 0;
+    $this.v2i_1 = 0.0;
   }
   function frame($this, t) {
-    if ($this.q2j_1)
+    if ($this.q2i_1)
       return Unit_instance;
     var tmp = $this;
     // Inline function 'kotlin.js.unsafeCast' call
-    tmp.r2j_1 = window.requestAnimationFrame(WebMatch$frame$ref_0($this));
+    tmp.r2i_1 = window.requestAnimationFrame(WebMatch$frame$ref_0($this));
     var now = nowMs();
-    var ms = $this.s2j_1 === 0.0 ? 16.0 : t - $this.s2j_1;
+    var ms = $this.s2i_1 === 0.0 ? 16.0 : t - $this.s2i_1;
     if (ms < 10.0)
       return Unit_instance;
-    $this.s2j_1 = t;
+    $this.s2i_1 = t;
     // Inline function 'kotlin.math.min' call
     var a = ms / 1000;
     var dt = Math.min(a, 0.05);
-    if (!$this.p2j_1) {
+    if (!$this.p2i_1) {
       watchSpeed($this, ms);
       update($this, dt);
     }
-    _get_renderer__g3l3mg($this).o1b_1 = $this.p2j_1;
+    _get_renderer__g3l3mg($this).o1b_1 = $this.p2i_1;
     _get_renderer__g3l3mg($this).h1q(_get_canvas__o4k8ct($this), _get_world__9f956p($this), 0, _get_controls__hz0xcl($this), dt);
-    _get_canvas__o4k8ct($this).j2h();
-    var tmp0_safe_receiver = $this.b2j_1;
+    _get_canvas__o4k8ct($this).j2g();
+    var tmp0_safe_receiver = $this.b2i_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      $this.b2j_1 = null;
-      $this.s2j_1 = 0.0;
+      $this.b2i_1 = null;
+      $this.s2i_1 = 0.0;
       tmp0_safe_receiver();
     }
-    $this.x2j_1 = $this.x2j_1 + 1 | 0;
-    $this.z2j_1 = $this.z2j_1 + (nowMs() - now);
-    if (now - $this.y2j_1 > 5000) {
-      Log_instance.a1s('PowerPlay', 'fps=' + numberToInt(imul($this.x2j_1, 1000) / (now - $this.y2j_1)) + ' script=' + numberToInt($this.z2j_1 / $this.x2j_1 * 10) / 10.0 + 'ms ' + _get_canvas__o4k8ct($this).vf_1 + 'x' + _get_canvas__o4k8ct($this).wf_1 + ' q' + $this.o2j_1 + ' ' + _get_sim__e6gntm($this).z1r());
-      $this.a2k_1 = {};
-      $this.a2k_1.fps = imul($this.x2j_1, 1000) / (now - $this.y2j_1);
-      $this.a2k_1.ms = $this.z2j_1 / $this.x2j_1;
-      $this.a2k_1.w = _get_canvas__o4k8ct($this).vf_1;
-      $this.a2k_1.h = _get_canvas__o4k8ct($this).wf_1;
-      $this.a2k_1.quality = $this.o2j_1;
-      $this.x2j_1 = 0;
-      $this.z2j_1 = 0.0;
-      $this.y2j_1 = now;
+    $this.x2i_1 = $this.x2i_1 + 1 | 0;
+    $this.z2i_1 = $this.z2i_1 + (nowMs() - now);
+    if (now - $this.y2i_1 > 5000) {
+      Log_instance.a1s('PowerPlay', 'fps=' + numberToInt(imul($this.x2i_1, 1000) / (now - $this.y2i_1)) + ' script=' + numberToInt($this.z2i_1 / $this.x2i_1 * 10) / 10.0 + 'ms ' + _get_canvas__o4k8ct($this).vf_1 + 'x' + _get_canvas__o4k8ct($this).wf_1 + ' q' + $this.o2i_1 + ' ' + _get_sim__e6gntm($this).z1r());
+      $this.a2j_1 = {};
+      $this.a2j_1.fps = imul($this.x2i_1, 1000) / (now - $this.y2i_1);
+      $this.a2j_1.ms = $this.z2i_1 / $this.x2i_1;
+      $this.a2j_1.w = _get_canvas__o4k8ct($this).vf_1;
+      $this.a2j_1.h = _get_canvas__o4k8ct($this).wf_1;
+      $this.a2j_1.quality = $this.o2i_1;
+      $this.x2i_1 = 0;
+      $this.z2i_1 = 0.0;
+      $this.y2i_1 = now;
     }
   }
   function update($this, dt) {
-    _get_controls__hz0xcl($this).q1x($this.f2j_1);
+    _get_controls__hz0xcl($this).q1x($this.f2i_1);
     keyboard($this);
-    _get_sim__e6gntm($this).a1t(dt, $this.g2j_1);
+    _get_sim__e6gntm($this).a1t(dt, $this.g2i_1);
     handleEvents($this, _get_world__9f956p($this).fp_1);
     checkMatchOver($this);
     updateAmbience($this, dt);
@@ -30024,14 +29830,14 @@ var game = function (_) {
   }
   function handleEvents($this, events) {
     var w = _get_world__9f956p($this);
-    $this.d2j_1.q1v_1 = 0;
+    $this.d2i_1.q1v_1 = 0;
     var _iterator__ex2g4s = events.t();
     while (_iterator__ex2g4s.u()) {
       var e = _iterator__ex2g4s.v();
       var about;
       switch (e.f2_1) {
         case 4:
-          about = w.tn_1[0].bq_1 > $this.b2k_1[0] ? 0 : w.tn_1[1].bq_1 > $this.b2k_1[1] ? 1 : -1;
+          about = w.tn_1[0].bq_1 > $this.b2j_1[0] ? 0 : w.tn_1[1].bq_1 > $this.b2j_1[1] ? 1 : -1;
           break;
         case 16:
           about = w.ko_1;
@@ -30040,17 +29846,17 @@ var game = function (_) {
           about = -1;
           break;
       }
-      $this.d2j_1.d1x(e, about);
+      $this.d2i_1.d1x(e, about);
       switch (e.f2_1) {
         case 4:
-          MusicManager_instance.g2l(0.2, new Long(4000, 0));
+          MusicManager_instance.g2k(0.2, new Long(4000, 0));
           _get_renderer__g3l3mg($this).j1b_1.kv(0.75);
           break;
         case 12:
-          MusicManager_instance.g2l(0.25, new Long(3500, 0));
+          MusicManager_instance.g2k(0.25, new Long(3500, 0));
           break;
         case 13:
-          MusicManager_instance.t2i();
+          MusicManager_instance.t2h();
           break;
         case 15:
           _get_renderer__g3l3mg($this).j1b_1.kv(0.6);
@@ -30065,22 +29871,22 @@ var game = function (_) {
           break;
       }
     }
-    $this.b2k_1[0] = w.tn_1[0].bq_1;
-    $this.b2k_1[1] = w.tn_1[1].bq_1;
+    $this.b2j_1[0] = w.tn_1[0].bq_1;
+    $this.b2j_1[1] = w.tn_1[1].bq_1;
   }
   function updateAmbience($this, dt) {
     var w = _get_world__9f956p($this);
-    $this.d2j_1.e1x(w, _get_renderer__g3l3mg($this).j1b_1, dt);
-    if (!$this.c2k_1 && !w.zn_1.equals(Phase_GAME_OVER_getInstance()) && !w.zn_1.equals(Phase_ANTHEM_getInstance())) {
-      $this.d2j_1.i1x();
-      $this.c2k_1 = true;
+    $this.d2i_1.e1x(w, _get_renderer__g3l3mg($this).j1b_1, dt);
+    if (!$this.c2j_1 && !w.zn_1.equals(Phase_GAME_OVER_getInstance()) && !w.zn_1.equals(Phase_ANTHEM_getInstance())) {
+      $this.d2i_1.i1x();
+      $this.c2j_1 = true;
     }
-    $this.d2k_1 = $this.d2k_1 - dt;
-    if ($this.d2k_1 <= 0.0) {
-      $this.d2k_1 = 1.0;
+    $this.d2j_1 = $this.d2j_1 - dt;
+    if ($this.d2j_1 <= 0.0) {
+      $this.d2j_1 = 1.0;
       if (w.zn_1.equals(Phase_GAME_OVER_getInstance())) {
-        $this.g2k_1 = false;
-        $this.h2k_1 = 0;
+        $this.g2j_1 = false;
+        $this.h2j_1 = 0;
       } else {
         var close = !w.h16() && abs_0(w.tn_1[0].bq_1 - w.tn_1[1].bq_1 | 0) <= 1;
         var tmp;
@@ -30105,15 +29911,15 @@ var game = function (_) {
           tmp = tmp_0;
         }
         if (tmp)
-          $this.g2k_1 = true;
-        var wanted = $this.g2k_1 ? 21 : $this.f2k_1;
-        if ($this.h2k_1 === 0)
-          $this.h2k_1 = wanted;
-        if (!(wanted === $this.h2k_1) && !w.zn_1.equals(Phase_PLAY_getInstance())) {
-          $this.h2k_1 = wanted;
-          MusicManager_instance.t2m($this.v2i_1, wanted, MusicManager_instance.r2m(wanted));
+          $this.g2j_1 = true;
+        var wanted = $this.g2j_1 ? 21 : $this.f2j_1;
+        if ($this.h2j_1 === 0)
+          $this.h2j_1 = wanted;
+        if (!(wanted === $this.h2j_1) && !w.zn_1.equals(Phase_PLAY_getInstance())) {
+          $this.h2j_1 = wanted;
+          MusicManager_instance.t2l($this.v2h_1, wanted, MusicManager_instance.r2l(wanted));
         } else {
-          MusicManager_instance.s2m($this.v2i_1, $this.h2k_1, MusicManager_instance.r2m($this.h2k_1));
+          MusicManager_instance.s2l($this.v2h_1, $this.h2j_1, MusicManager_instance.r2l($this.h2j_1));
         }
       }
     }
@@ -30122,93 +29928,93 @@ var game = function (_) {
       var tmp1_elvis_lhs = s == null ? null : s.hs();
       var speed = tmp1_elvis_lhs == null ? 0.0 : tmp1_elvis_lhs;
       if (!(s == null) && speed > 8.0 && s.km_1 <= 0.0) {
-        $this.e2k_1 = $this.e2k_1 - dt;
-        if ($this.e2k_1 <= 0.0) {
+        $this.e2j_1 = $this.e2j_1 - dt;
+        if ($this.e2j_1 <= 0.0) {
           var k = coerceIn(speed / 25.0, 0.0, 1.0);
-          $this.d2j_1.g1x(k, _get_renderer__g3l3mg($this).j1b_1.yt_1 ? s.gm_1 : s.fm_1);
-          $this.e2k_1 = 0.44 - 0.14 * k;
+          $this.d2i_1.g1x(k, _get_renderer__g3l3mg($this).j1b_1.yt_1 ? s.gm_1 : s.fm_1);
+          $this.e2j_1 = 0.44 - 0.14 * k;
         }
       } else
-        $this.e2k_1 = 0.1;
+        $this.e2j_1 = 0.1;
     }
   }
   function updateAnthem($this) {
     var w = _get_world__9f956p($this);
     if (w.zn_1.equals(Phase_ANTHEM_getInstance())) {
-      if (!$this.i2k_1) {
-        $this.i2k_1 = true;
-        if ($this.z2i_1 && !MusicManager_instance.u2m($this.v2i_1) && w.ao_1 > 2.0)
+      if (!$this.i2j_1) {
+        $this.i2j_1 = true;
+        if ($this.z2h_1 && !MusicManager_instance.u2l($this.v2h_1) && w.ao_1 > 2.0)
           w.ao_1 = 2.0;
       }
-    } else if ($this.i2k_1) {
-      $this.i2k_1 = false;
-      MusicManager_instance.v2m();
+    } else if ($this.i2j_1) {
+      $this.i2j_1 = false;
+      MusicManager_instance.v2l();
     }
   }
   function checkMatchOver($this) {
     var w = _get_world__9f956p($this);
-    if (!w.zn_1.equals(Phase_GAME_OVER_getInstance()) || $this.j2k_1)
+    if (!w.zn_1.equals(Phase_GAME_OVER_getInstance()) || $this.j2j_1)
       return Unit_instance;
-    $this.j2k_1 = true;
+    $this.j2j_1 = true;
     var home = w.tn_1[0].bq_1;
     var away = w.tn_1[1].bq_1;
     var won = w.h16() || home === away ? null : home > away;
-    $this.d2j_1.j1x();
-    $this.c2k_1 = false;
-    MusicManager_instance.t2i();
-    $this.d2j_1.h1x(w.h16() ? true : won);
-    $this.k2k_1 = SystemClock_instance.d2b();
+    $this.d2i_1.j1x();
+    $this.c2j_1 = false;
+    MusicManager_instance.t2h();
+    $this.d2i_1.h1x(w.h16() ? true : won);
+    $this.k2j_1 = SystemClock_instance.f29();
     var tmp = $this;
-    tmp.m2k_1 = WebMatch$checkMatchOver$lambda($this, home, away, won);
+    tmp.m2j_1 = WebMatch$checkMatchOver$lambda($this, home, away, won);
     var tmp_0 = $this;
     // Inline function 'kotlin.js.unsafeCast' call
-    tmp_0.l2k_1 = window.setTimeout(WebMatch$checkMatchOver$lambda_0($this), 3800);
+    tmp_0.l2j_1 = window.setTimeout(WebMatch$checkMatchOver$lambda_0($this), 3800);
   }
   function skipAnthem($this) {
     _get_sim__e6gntm($this).c1t();
-    MusicManager_instance.v2m();
+    MusicManager_instance.v2l();
   }
   function charge($this) {
-    return coerceIn((nowMs() - $this.q2k_1) / 1000 / 0.75, 0.0, 1.0);
+    return coerceIn((nowMs() - $this.q2j_1) / 1000 / 0.75, 0.0, 1.0);
   }
   function keyboard($this) {
-    var dx = ($this.o2k_1.v1('right') ? 1.0 : 0.0) - ($this.o2k_1.v1('left') ? 1.0 : 0.0);
-    var dy = ($this.o2k_1.v1('down') ? 1.0 : 0.0) - ($this.o2k_1.v1('up') ? 1.0 : 0.0);
+    var dx = ($this.o2j_1.v1('right') ? 1.0 : 0.0) - ($this.o2j_1.v1('left') ? 1.0 : 0.0);
+    var dy = ($this.o2j_1.v1('down') ? 1.0 : 0.0) - ($this.o2j_1.v1('up') ? 1.0 : 0.0);
     if (!(dx === 0.0) || !(dy === 0.0)) {
       // Inline function 'kotlin.math.hypot' call
       // Inline function 'kotlin.math.max' call
       var b = hypot(dx, dy);
       var m = Math.max(1.0, b);
-      if ($this.e2j_1.equals(ViewMode_LONG_getInstance())) {
-        $this.f2j_1.e1s_1 = -dy / m;
-        $this.f2j_1.f1s_1 = dx / m;
+      if ($this.e2i_1.equals(ViewMode_LONG_getInstance())) {
+        $this.f2i_1.e1s_1 = -dy / m;
+        $this.f2i_1.f1s_1 = dx / m;
       } else {
-        $this.f2j_1.e1s_1 = dx / m;
-        $this.f2j_1.f1s_1 = dy / m;
+        $this.f2i_1.e1s_1 = dx / m;
+        $this.f2i_1.f1s_1 = dy / m;
       }
     }
-    if ($this.p2k_1) {
-      $this.f2j_1.g1s_1 = true;
-      $this.f2j_1.i1s_1 = charge($this);
+    if ($this.p2j_1) {
+      $this.f2i_1.g1s_1 = true;
+      $this.f2i_1.i1s_1 = charge($this);
     }
-    if ($this.r2k_1 >= 0.0) {
-      $this.f2j_1.h1s_1 = true;
-      $this.f2j_1.i1s_1 = $this.r2k_1;
-      $this.f2j_1.g1s_1 = false;
-      $this.r2k_1 = -1.0;
+    if ($this.r2j_1 >= 0.0) {
+      $this.f2i_1.h1s_1 = true;
+      $this.f2i_1.i1s_1 = $this.r2j_1;
+      $this.f2i_1.g1s_1 = false;
+      $this.r2j_1 = -1.0;
     }
-    if ($this.s2k_1) {
-      $this.f2j_1.j1s_1 = true;
-      $this.s2k_1 = false;
+    if ($this.s2j_1) {
+      $this.f2i_1.j1s_1 = true;
+      $this.s2j_1 = false;
     }
-    if ($this.t2k_1) {
-      $this.f2j_1.k1s_1 = true;
-      $this.t2k_1 = false;
+    if ($this.t2j_1) {
+      $this.f2i_1.k1s_1 = true;
+      $this.t2j_1 = false;
     }
-    if ($this.u2k_1) {
-      $this.f2j_1.l1s_1 = true;
-      $this.f2j_1.m1s_1 = 0.0;
-      $this.u2k_1 = false;
+    if ($this.u2j_1) {
+      $this.f2i_1.l1s_1 = true;
+      $this.f2i_1.m1s_1 = 0.0;
+      $this.u2j_1 = false;
     }
   }
   var Companion_instance_41;
@@ -30243,14 +30049,14 @@ var game = function (_) {
   }
   function WebMatch$checkMatchOver$lambda(this$0, $home, $away, $won) {
     return () => {
-      this$0.m2k_1 = null;
-      this$0.c2j_1($home, $away, $won);
+      this$0.m2j_1 = null;
+      this$0.c2i_1($home, $away, $won);
       return Unit_instance;
     };
   }
   function WebMatch$checkMatchOver$lambda_0(this$0) {
     return () => {
-      var tmp0_safe_receiver = this$0.m2k_1;
+      var tmp0_safe_receiver = this$0.m2j_1;
       return tmp0_safe_receiver == null ? null : tmp0_safe_receiver();
     };
   }
@@ -30443,7 +30249,6 @@ var game = function (_) {
   initMetadataForClass(TournamentMatch, 'TournamentMatch');
   initMetadataForCompanion(Companion_26);
   initMetadataForClass(TournamentState, 'TournamentState');
-  initMetadataForClass(MenuBackdropView, 'MenuBackdropView');
   initMetadataForCompanion(Companion_27);
   initMetadataForClass(StrategyBoardView, 'StrategyBoardView');
   initMetadataForObject(TeamArt, 'TeamArt');
@@ -30471,7 +30276,7 @@ var game = function (_) {
   initMetadataForClass(Rect, 'Rect', Rect);
   initMetadataForClass(Matrix, 'Matrix', Matrix);
   initMetadataForClass(TileMode, 'TileMode');
-  initMetadataForClass(Shader, 'Shader', Shader.w2e);
+  initMetadataForClass(Shader, 'Shader', Shader.w2d);
   initMetadataForClass(LinearGradient, 'LinearGradient');
   initMetadataForClass(RadialGradient, 'RadialGradient');
   initMetadataForClass(BitmapShader, 'BitmapShader');
