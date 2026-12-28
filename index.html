@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Power Play Hockey for Android tablets</title>
-<meta name="description" content="5-on-5 arcade ice hockey for Android and Amazon Fire tablets. Free download, no ads, no sign-in.">
+<title>Power Play Hockey for tablets</title>
+<meta name="description" content="5-on-5 arcade ice hockey for tablets. Play it in your browser, or download it for Android and Amazon Fire. Free, no ads, no sign-in.">
 <meta property="og:title" content="Power Play Hockey">
-<meta property="og:description" content="5-on-5 arcade ice hockey for Android and Amazon Fire tablets. Free download.">
+<meta property="og:description" content="5-on-5 arcade ice hockey for tablets. Play it in your browser, or download it for Android and Amazon Fire.">
 <meta property="og:image" content="https://alexcch-byte.github.io/power-play-hockey/img/gameplay.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='40' rx='26' ry='12' fill='%23111'/%3E%3Crect x='6' y='26' width='52' height='14' fill='%23111'/%3E%3Cellipse cx='32' cy='26' rx='26' ry='12' fill='%23333'/%3E%3C/svg%3E">
@@ -44,6 +44,9 @@
     border-radius: 12px; box-shadow: 0 5px 0 var(--yellow-dark), 0 10px 24px rgba(0,0,0,.35);
   }
   .download:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--yellow-dark); }
+  .download.second { background: var(--panel-2); color: var(--text); box-shadow: 0 5px 0 #0e1d33, 0 10px 24px rgba(0,0,0,.35); }
+  .buttons { display: flex; flex-wrap: wrap; margin: -8px; }
+  .buttons .download { margin: 8px; }
   .download svg { width: 26px; height: 26px; }
   .meta { margin: 14px 0 0; color: var(--muted); font-size: 15px; }
   .shots { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin: 30px 0 8px; }
@@ -76,13 +79,20 @@
 <header>
   <div class="wrap">
     <h1 class="logo"><span class="pp">POWER PLAY</span><span class="hk">HOCKEY</span></h1>
-    <p class="tagline">5-on-5 arcade ice hockey for Android and Amazon Fire tablets. No ads, no sign-in.</p>
-    <a class="download" id="download"
+    <p class="tagline">5-on-5 arcade ice hockey for iPads, Android and Amazon Fire tablets. No ads, no sign-in.</p>
+    <div class="buttons">
+    <a class="download" href="play/">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l15-8.5z"/></svg>
+      Play in your browser
+    </a>
+    <a class="download second" id="download"
        href="https://github.com/alexcch-byte/power-play-hockey/releases/latest/download/PowerPlayHockey.apk">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
       Download for Android
     </a>
-    <p class="meta" id="meta">Android 8.0 or newer &middot; about 16 MB</p>
+    </div>
+    <p class="meta">In the browser: any tablet, nothing to install, works offline once loaded</p>
+    <p class="meta" id="meta">Download: Android 8.0 or newer &middot; about 16 MB</p>
     <div class="shots">
       <img src="img/gameplay.jpg" width="1280" height="800" alt="A game in progress: two teams of skaters on a rink, with the joystick and Pass, Shoot and Hit buttons">
       <img src="img/menu.jpg" width="1280" height="733" alt="Main menu: Play Now, Tournament Playoffs, Shootout Showdown, Multiplayer, Customise Team, How to Play">
@@ -101,7 +111,7 @@
         <li>Tournaments, playoffs and jamborees</li>
         <li>Shootout Showdown</li>
         <li>Hockey School: ten animated strategy lessons for young players, with questions to tap and stars to earn</li>
-        <li>Two-tablet multiplayer over WiFi or Bluetooth</li>
+        <li>Two-tablet multiplayer over WiFi or Bluetooth (downloaded app only)</li>
         <li>Customise your team's colours and crest</li>
         <li>Long view or side view of the rink</li>
       </ul>
@@ -109,7 +119,19 @@
   </section>
 
   <section>
-    <h2>How to install</h2>
+    <h2>Play in the browser</h2>
+    <div class="card">
+      <ul>
+        <li>Open <a href="play/">the web version</a> on any tablet, hold it sideways and tap <strong>Play Now</strong>.</li>
+        <li><strong>iPad:</strong> for full screen, tap <kbd>Share</kbd>, then <kbd>Add to Home Screen</kbd>, and start it from there.</li>
+        <li><strong>Android and Fire:</strong> it switches to full screen by itself. To keep it handy, choose <kbd>Add to Home screen</kbd> in the browser's menu.</li>
+        <li>It has everything except two-tablet multiplayer, which needs the downloaded app.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to install the Android app</h2>
     <p>The game isn't in the Amazon Appstore or Google Play, so you install it from this page.
        Open this page <strong>on the tablet</strong>.</p>
     <div class="cols">
@@ -167,7 +189,7 @@
         { year: "numeric", month: "long", day: "numeric" });
       var mb = Math.round(apk.size / 1048576);
       document.getElementById("meta").textContent =
-        "Updated " + date + " · " + mb + " MB · Android 8.0 or newer";
+        "Download: updated " + date + " · " + mb + " MB · Android 8.0 or newer";
     })
     .catch(function () {});
 </script>
