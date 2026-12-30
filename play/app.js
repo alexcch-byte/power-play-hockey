@@ -12,6 +12,8 @@
   var installed = navigator.standalone || (window.matchMedia && matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches);
   var touch = navigator.maxTouchPoints > 0;
   var screenName = 'menu', closers = [], playing = null;
+  // Online games meet at relay-server/local.mjs: on this computer while testing, else through its Tailscale address.
+  var SERVER = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'ws://127.0.0.1:8944' : 'wss://i7.tail7a235b.ts.net:10000';
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function all(root, q) { return Array.prototype.slice.call(root.querySelectorAll(q)); }
@@ -33,7 +35,7 @@
 
   // Two fingers must never zoom or scroll the rink, whatever the browser thinks of touch-action.
   ['touchstart', 'touchmove'].forEach(function (e) { play.addEventListener(e, function (ev) { if (ev.cancelable) ev.preventDefault(); }, { passive: false }); });
-  ['gesturestart', 'contextmenu', 'dblclick'].forEach(function (e) { document.addEventListener(e, function (ev) { ev.preventDefault(); }); });
+  ['gesturestart', 'contextmenu', 'dblclick'].forEach(function (e) { document.addEventListener(e, function (ev) { if (ev.target.id !== 'code') ev.preventDefault(); }); });
 
   // ------------------------------------------------------------ screens
 
@@ -43,6 +45,7 @@
     hush();
     density();
     screenName = name;
+    if (name !== 'waiting') rest();
     ui.hidden = false;
     ui.className = name === 'menu' ? '' : 'inside';
     ui.innerHTML = html;
@@ -97,6 +100,7 @@
   // The app's home icons (res/drawable/ic_home_*.xml).
   var ICONS = {
     tournament: 'M3 5h6v5h6M3 19h6v-5h6M15 12h6M15 10v4',
+    online: 'M4.5 8a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M14.2 9a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0M1.5 20c0-4 3-6.5 6.5-6.5s6.5 2.5 6.5 6.5M16.5 14.5c3.3 0 6 2 6 5.5',
     shootout: 'M3.5 12a8.5 8.5 0 1 0 17 0a8.5 8.5 0 1 0-17 0M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0M12 1.5v5M12 17.5v5M1.5 12h5M17.5 12h5',
     school: 'M2.5 4h19v13h-19zM6 8l3 3M9 8l-3 3M12 12c2-4 4-3 6-4M8 21l2-4M16 21l-2-4',
     customise: 'M8 3L2 6.5l2 6 3-1.2V21h10v-9.7l3 1.2 2-6L16 3c-1 2-7 2-8 0zM7 17h10',
@@ -117,7 +121,7 @@
       '<div class="corner"><button class="club" data-go="customise"><canvas></canvas><span>' + (fav.city ? '<small>' + esc(fav.city) + '</small>' : '') + '<b>' + esc(fav.nick) + '</b></span></button><div>' +
       '<button data-go="sound" aria-label="' + S.home_sound + '">' + icon('sound') + '</button>' +
       (full ? '<button data-go="full" aria-label="Full screen">' + icon('full') + '</button>' : '') + '</div></div><nav>' +
-      [['tournament', S.home_tournament], ['shootout', S.home_shootout], ['school', S.menu_school], ['customise', S.home_customise], ['help', S.home_how_to_play]]
+      [['tournament', S.home_tournament], ['online', 'Play a friend'], ['shootout', S.home_shootout], ['school', S.menu_school], ['customise', S.home_customise], ['help', S.home_how_to_play]]
         .map(function (b) { return '<button data-go="' + b[0] + '">' + icon(b[0]) + '<span>' + b[1] + '</span></button>'; }).join('') +
       '</nav></div>');
     crest(ui.querySelector('.club canvas'), fav.i);
@@ -129,7 +133,7 @@
       else if (go === 'shootout') {
         var f = H.favourite();
         start({ mode: 'SHOOTOUT', home: f, away: H.shootoutRival(f), arena: H.settings().arena });
-      } else ({ play: setup, tournament: tournament, school: school, customise: customise, help: help, sound: sound })[go]();
+      } else ({ play: setup, online: online, tournament: tournament, school: school, customise: customise, help: help, sound: sound })[go]();
     });
   }
 
@@ -176,13 +180,18 @@
     return '<div class="panel" id="' + id + '"><span class="label">' + label + '</span><div class="pick"><canvas></canvas><button aria-label="Previous team">‹</button><select aria-label="' + label + '"></select><button aria-label="Next team">›</button></div></div>';
   }
 
+  function leaguePanel(value) {
+    return '<div class="panel" id="league" style="margin-bottom:12px"><span class="label">' + S.settings_league + '</span>' + choices(H.leagues().map(function (l) { return [l, leagueName(l)]; }), value, 'wrap') + '</div>';
+  }
+  function periodChoices() { return choices([['60', S.period_1], ['120', S.period_2], ['180', S.period_3], ['300', S.period_5]], String(pick.period)); }
+
   function setup() {
     var s = H.settings();
     show('setup',
       '<div class="bar"><h2>' + S.settings_title + '</h2><button class="btn" id="back">Menu</button><button class="btn yellow" id="go">' + S.settings_start + '</button></div>' +
-      '<div class="panel" id="league" style="margin-bottom:12px"><span class="label">' + S.settings_league + '</span>' + choices(H.leagues().map(function (l) { return [l, leagueName(l)]; }), s.league, 'wrap') + '</div>' +
+      leaguePanel(s.league) +
       '<div class="grid2">' + teamPicker('home', S.settings_your_team) + teamPicker('away', S.settings_opponent) +
-      '<div class="panel" id="period"><span class="label">' + S.settings_period_length + '</span>' + choices([['60', S.period_1], ['120', S.period_2], ['180', S.period_3], ['300', S.period_5]], String(pick.period)) + '</div>' +
+      '<div class="panel" id="period"><span class="label">' + S.settings_period_length + '</span>' + periodChoices() + '</div>' +
       '<div class="panel" id="difficulty"><span class="label">' + S.settings_difficulty + '</span>' + choices([['EASY', S.difficulty_easy], ['MEDIUM', S.difficulty_medium], ['HARD', S.difficulty_hard]], pick.difficulty) + '</div>' +
       '<div class="panel" id="view"><span class="label">' + S.settings_view + '</span>' + choices([['LONG', S.view_long], ['SIDE', S.view_side]], s.view) + '</div>' +
       '<div class="panel" id="arena"><span class="label">' + S.settings_arena + '</span>' + choices([['INDOOR', S.arena_indoor], ['WINTER_POND', S.arena_winter_pond]], s.arena) + '</div>' +
@@ -228,6 +237,112 @@
     return { 'Timbits U7': S.league_timbits, 'GTHL': S.league_gthl, 'Parker Tobin U7 Memorial Jamboree': S.league_parker_tobin }[l] || l;
   }
 
+  // ------------------------------------------------------------ playing a friend online
+
+  var LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';   // none that look alike
+  var WHY = {
+    unreachable: 'Can\'t reach the game server right now. Check your internet, or try again later.',
+    nocode: 'No game has that code. Check the letters with your friend.',
+    taken: 'Two players are already in that game.',
+    busy: 'The game server is busy. Try again in a minute.',
+    idle: 'Nobody joined, so the game was closed.',
+    old: 'One of you has an older version of the game. Both close it, open it again and retry.',
+    left: 'Your friend left the game.',
+    dropped: 'The connection was lost.'
+  };
+
+  function online(note, code) {
+    var s = H.settings();
+    show('online', '<div class="bar"><h2>Play a Friend</h2><button class="btn" id="back">Menu</button></div>' +
+      (note ? '<p class="note" role="alert">' + esc(note) + '</p>' : '') +
+      '<div class="grid2"><div class="panel"><span class="label">Join a friend\'s game</span><p>Type the code on your friend\'s screen.</p><div class="join">' +
+      '<input id="code" maxlength="5" placeholder="CODE" aria-label="Game code" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false">' + btn('join', S.wifi_join, 'yellow') + '</div></div>' +
+      '<div class="panel" id="period"><span class="label">Or host a game</span>' + periodChoices() + '<div class="join">' + btn('host', S.wifi_host, 'yellow') + '</div></div></div>' +
+      '<div style="margin:12px 0">' + teamPicker('mine', S.settings_your_team) + '</div>' + leaguePanel(s.league));
+    var ids = [], sel = $('mine').querySelector('select'), input = $('code');
+    if (pick.mine === undefined) pick.mine = H.favourite();
+    function set(i) { pick.mine = i; sel.value = i; crest($('mine').querySelector('canvas'), i); }
+    function fill() {
+      var teams = H.teams(H.settings().league);
+      ids = teams.map(function (t) { return t.i; });
+      sel.innerHTML = teams.map(function (t) { return '<option value="' + t.i + '">' + esc(t.name) + '</option>'; }).join('');
+      set(ids.indexOf(pick.mine) >= 0 ? pick.mine : ids[0]);
+    }
+    sel.addEventListener('change', function () { set(+sel.value); });
+    all($('mine'), 'button').forEach(function (b, n) { b.addEventListener('click', function () { set(ids[(ids.indexOf(pick.mine) + (n ? 1 : ids.length - 1)) % ids.length]); }); });
+    bindChoices($('league'), function (v) { H.set('league', v); fill(); });
+    bindChoices($('period'), function (v) { pick.period = +v; });
+    function typed() { input.value = input.value.toUpperCase().replace(/[^A-Z0-9]/g, ''); $('join').disabled = input.value.length !== 5; }
+    input.addEventListener('input', typed);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !$('join').disabled) $('join').click(); });
+    input.value = code || '';
+    typed();
+    $('join').onclick = function () { input.blur(); goFull(); connect(input.value); };
+    $('host').onclick = function () { goFull(); connect(); };
+    $('back').onclick = home;
+    fill();
+  }
+
+  /** Joins the game with this code, or hosts a new one. */
+  function connect(join, tries) {
+    var code = join || '', started = false, i;
+    if (!join) for (i = 0; i < 5; i++) code += LETTERS.charAt(Math.floor(Math.random() * LETTERS.length));
+    show('waiting', '<div class="waiting"><p id="what">' + S.wifi_connecting_status + '</p><div id="mycode"></div><p id="hint"></p><div id="shareBox"></div>' + btn('cancel', S.wifi_cancel) + '</div>');
+    $('cancel').onclick = function () { online('', join); };
+    closers.push(function () { if (!started) H.disconnect(); });
+    stayAwake(true);
+    H.connect({
+      url: SERVER + '/room/' + code + '?role=' + (join ? 'guest' : 'host'), host: !join, team: pick.mine, period: pick.period, arena: H.settings().arena,
+      onOpen: function () {
+        if (join) return;
+        $('what').textContent = 'Your game code';
+        $('mycode').textContent = code;
+        $('hint').textContent = 'Your friend opens the game, taps Play a friend and types this code. The game starts when they join.';
+        share(code);
+      },
+      onStart: function (o) { started = true; start(o); },
+      onLost: function (why) {
+        if (started) return lost(why);
+        if (!join && why === 'taken' && !(tries > 3)) return connect(null, (tries || 0) + 1);   // that code was in use
+        online(WHY[why] || WHY.dropped, join);
+      }
+    });
+  }
+
+  function share(code) {
+    var url = location.origin + location.pathname + '?join=' + code;
+    if (!navigator.share && !(navigator.clipboard && navigator.clipboard.writeText)) return;
+    $('shareBox').innerHTML = btn('share', navigator.share ? 'Send a link' : 'Copy a link', 'yellow');
+    $('share').onclick = function () {
+      var b = this;
+      if (navigator.share) navigator.share({ title: 'Power Play Hockey', text: 'Play hockey with me! Code: ' + code, url: url }).catch(function () {});
+      else navigator.clipboard.writeText(url).then(function () { b.textContent = 'Link copied'; }).catch(function () {});
+    };
+  }
+
+  function lost(why) {
+    if (!playing) return;
+    $('drop').hidden = true;
+    var text = WHY[why] || WHY.dropped;
+    // After the final whistle the result stays up.
+    if (!dialog.hidden && $('next')) { $('next').textContent = text; if ($('again')) $('again').hidden = true; return; }
+    H.match.pause();
+    box('<h2>' + S.opponent_disconnected + '</h2><p>' + text + '</p>' + btn('quit', S.game_quit, 'yellow'));
+    $('quit').onclick = function () { leave(); };
+  }
+
+  var peerPaused = false;
+  function peerPause(on) {
+    peerPaused = on;
+    if (on) { if (dialog.hidden) peerBox(); return; }
+    if ($('peer')) dialog.hidden = true;
+    if (document.hidden || !turn.hidden) pauseGame();
+  }
+  function peerBox() {
+    box('<h2>' + S.game_paused + '</h2><p id="peer">Your friend paused the game. It goes on when they come back.</p>' + btn('quit', S.game_quit, 'red'));
+    $('quit').onclick = function () { leave(); };
+  }
+
   // ------------------------------------------------------------ the match
 
   function start(o) {
@@ -243,6 +358,9 @@
     playing = o;
     play.hidden = false;
     $('drop').hidden = false;
+    $('drop').firstChild.textContent = 'Getting the ice ready…';
+    dialog.innerHTML = '';
+    peerPaused = false;
     checkTurn();
     stayAwake();
     // Building the players and the rink takes a moment: let the message appear first.
@@ -251,13 +369,17 @@
       o.canvas = rink;
       o.onPause = pauseGame;
       o.onOver = over;
-      o.onReady = function () { $('drop').hidden = true; if (document.hidden || !turn.hidden) pauseGame(); };
+      o.onBothReady = function () { $('drop').hidden = true; if (document.hidden || !turn.hidden) pauseGame(); };
+      o.onReady = function () { if (o.net) $('drop').firstChild.textContent = 'Waiting for your friend…'; else o.onBothReady(); };
+      o.onPeerPause = peerPause;
+      o.onRematch = function () { dialog.hidden = true; };
       try { H.start(o); } catch (e) { console.error(e); leave(); }
     }, 60);
   }
 
   function leave(then) {
     H.match.close();
+    H.disconnect();
     playing = null;
     dialog.hidden = true;
     play.hidden = true;
@@ -274,12 +396,13 @@
   function pauseGame() {
     if (!playing || !dialog.hidden || !$('drop').hidden || H.match.isOver()) return;
     H.match.pause();
+    var guest = playing.net && !playing.host;
     var pull = function () { return H.match.isPulled() ? 'Return goalie to crease' : 'Pull goalie (extra attacker)'; };
     var arena = function () { return 'Arena: ' + (H.match.arena() === 'WINTER_POND' ? S.arena_winter_pond : S.arena_indoor); };
     box('<h2>' + S.game_paused + '</h2>' + sliders() + btn('resume', S.game_resume, 'yellow') +
-      (H.match.isShootout() ? '' : btn('pull', pull(), 'small')) + btn('arenaBtn', arena(), 'small') +
+      (H.match.isShootout() || guest ? '' : btn('pull', pull(), 'small')) + btn('arenaBtn', arena(), 'small') +
       (canFull() && !apple && !installed ? btn('fullBtn', isFull() ? 'Leave full screen' : 'Full screen', 'small') : '') +
-      '<div class="row">' + (playing.tournament ? '' : btn('restart', S.game_restart)) + btn('quit', S.game_quit, 'red') + '</div>');
+      '<div class="row">' + (playing.tournament || guest ? '' : btn('restart', S.game_restart)) + btn('quit', S.game_quit, 'red') + '</div>');
     bindSliders(dialog);
     $('resume').onclick = resume;
     if ($('pull')) $('pull').onclick = function () { H.match.togglePull(); this.textContent = pull(); };
@@ -288,15 +411,15 @@
     if ($('restart')) $('restart').onclick = function () { H.match.restart(); resume(); };
     $('quit').onclick = function () { leave(playing.tournament ? tournament : menu); };
   }
-  function resume() { dialog.hidden = true; H.match.resume(); stayAwake(); checkTurn(); }
+  function resume() { dialog.hidden = true; H.match.resume(); stayAwake(); checkTurn(); if (peerPaused && dialog.hidden) peerBox(); }
 
   function over(r) {
-    var t = playing.tournament;
+    var t = playing.tournament, guest = playing.net && !playing.host;
     box('<h2>' + (r.noScore ? 'Great game!' : r.won === true ? S.you_win : r.won === false ? S.you_lose : S.game_over) + '</h2><p>' +
-      (r.noScore ? esc(r.homeName) + ' &amp; ' + esc(r.awayName) : esc(r.homeName) + '  ' + r.home + '\n' + esc(r.awayName) + '  ' + r.away) + '</p>' +
-      btn('again', t ? (r.noScore ? 'Continue to jamboree' : 'Continue to bracket') : r.noScore ? 'Play again' : S.rematch, 'yellow') + btn('quit', t ? 'Exit tournament' : S.game_quit));
+      (r.noScore ? esc(r.homeName) + ' &amp; ' + esc(r.awayName) : esc(r.homeName) + '  ' + r.home + '\n' + esc(r.awayName) + '  ' + r.away) + '</p>' + (playing.net ? '<p id="next">' + (guest ? 'Your friend can start another game.' : '') + '</p>' : '') +
+      (guest ? '' : btn('again', t ? (r.noScore ? 'Continue to jamboree' : 'Continue to bracket') : r.noScore ? 'Play again' : S.rematch, 'yellow')) + btn('quit', t ? 'Exit tournament' : S.game_quit));
     if (t) H.tournament.result(r.home, r.away, r.won === true);
-    $('again').onclick = function () { if (t) leave(tournament); else { dialog.hidden = true; H.match.restart(); H.match.resume(); } };
+    if ($('again')) $('again').onclick = function () { if (t) leave(tournament); else { dialog.hidden = true; H.match.restart(); H.match.resume(); } };
     $('quit').onclick = function () { leave(); };
   }
 
@@ -319,7 +442,7 @@
     if (dialog.hidden && H.match.key(e.code, true)) e.preventDefault();
   });
   window.addEventListener('keyup', function (e) { if (playing) H.match.key(e.code, false); });
-  window.addEventListener('blur', function () { if (playing) pauseGame(); });
+  window.addEventListener('blur', function () { if (!playing) return; if (playing.net) H.match.letGo(); else pauseGame(); });
 
   // ------------------------------------------------------------ screen: size, direction, staying on
 
@@ -331,9 +454,9 @@
   window.addEventListener('resize', function () { checkTurn(); fitTitle(); if (playing) H.match.fit(); });
 
   var lock = null;
-  function stayAwake() {
-    if (!navigator.wakeLock || !playing) return;
-    navigator.wakeLock.request('screen').then(function (l) { if (playing) lock = l; else l.release(); }).catch(function () {});
+  function stayAwake(waiting) {
+    if (!navigator.wakeLock || !(playing || waiting) || lock && !lock.released) return;
+    navigator.wakeLock.request('screen').then(function (l) { if (playing || screenName === 'waiting') lock = l; else l.release(); }).catch(function () {});
   }
   function rest() { if (lock) lock.release(); lock = null; }
 
@@ -563,6 +686,9 @@
   history.replaceState(null, '');
   drawCover();
   menu();
+  // A link from a friend: everything is filled in, one tap to go (which is also what lets the sound play).
+  var invite = /[?&]join=([A-Za-z0-9]{5})(&|$)/.exec(location.search);
+  if (invite) { history.replaceState(null, '', location.pathname); online('', invite[1].toUpperCase()); }
   // Keeps a copy on the tablet, so the game also starts without internet.
   if ('serviceWorker' in navigator && (location.protocol === 'https:' && !/[?&]nosw/.test(location.search) || /[?&]sw/.test(location.search)))
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
