@@ -3,7 +3,7 @@
    (red = jersey, green = trim and gloves, blue = helmet). */
 window.Cover = (function () {
   'use strict';
-  var TINT_MAX = 1.5, TINT_FLOOR = 6, BADGE_X = 1062, BADGE_Y = 584, BADGE_R = 112, CHEST_LIGHT = 0.62;
+  var TINT_MAX = 1.5, TINT_FLOOR = 6, BADGE_X = 1100, BADGE_Y = 488, BADGE_R = 94, CHEST_LIGHT = 0.66;
   var HALF = Math.floor(BADGE_R * 13 / 10);
   var photos = null;
 
